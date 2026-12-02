@@ -35,10 +35,10 @@ export default function Footer() {
                 <Link to="/training" className="footer-link">Training</Link>
               </li>
               <li>
-                <Link to="/workshop" className="footer-link">Workshop</Link>
+                <Link to="/course" className="footer-link">Holistic Transformation Program</Link>
               </li>
               <li>
-                <Link to="/course" className="footer-link">Courses on Wellness</Link>
+                <Link to="/workshop" className="footer-link">Workshops</Link>
               </li>
               <li>
                 <Link to="/ame-crystals" className="footer-link">Âme Crystals</Link>
@@ -47,7 +47,7 @@ export default function Footer() {
                 <Link to="/shamaa" className="footer-link">SHAMAA</Link>
               </li>
               <li>
-                <Link to="/customersstories" className="footer-link">Customer Stories</Link>
+                <Link to="/customersstories" className="footer-link">Client Story</Link>
               </li>
               <li>
                 <Link to="/contact" className="footer-link">Contact Us</Link>
@@ -82,7 +82,17 @@ export default function Footer() {
         {/* 6. Bottom Copyright Bar */}
         <div className="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
           <div className="footer-copyright">© {new Date().getFullYear()} SS Healing Rays. All rights reserved.</div>
-          <div className="footer-credit">Design @Domain dude</div>
+          <div className="footer-credit">
+            Design{' '}
+            <a
+              href="https://domaindude.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-credit-link"
+            >
+              @Domain Dude
+            </a>
+          </div>
         </div>
       </div>
     </footer>

@@ -21,7 +21,7 @@ export const NAV_ITEMS = [
     label: 'Services',
     url: '/services',
     children: [
-      { label: 'Healings', url: '/services' },
+      { label: 'Healing Services', url: '/services' },
       { label: 'Training', url: '/training' },
       { label: 'Holistic Transformation Program', url: '/course' },
       { label: 'Workshops', url: '/workshop' },

@@ -4,10 +4,13 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
+    <!-- Canonical URLs only (first entry of each page's `paths` in src/config/site.js).
+         Aliases and redirects such as /about, /courses and /gallery are left out. -->
+
     <!-- 1. Homepage -->
     <url>
         <loc>https://sshealingrays.com/</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -15,95 +18,87 @@
     <!-- 2. About Us -->
     <url>
         <loc>https://sshealingrays.com/aboutus</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
-    <!-- 3. Holistic Healing Services (Pillar I) -->
+    <!-- 3. Services: Healings -->
     <url>
         <loc>https://sshealingrays.com/services</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
-    <!-- 4. Certified Training Programs (Pillar II) -->
+    <!-- 4. Services: Training -->
     <url>
         <loc>https://sshealingrays.com/training</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
-    <!-- 5. Courses on Wellness (Pillar III) -->
+    <!-- 5. Services: Holistic Transformation Program -->
     <url>
         <loc>https://sshealingrays.com/course</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
-    <!-- 6. Experiential Workshops (Pillar IV) -->
+    <!-- 6. Services: Workshops -->
     <url>
         <loc>https://sshealingrays.com/workshop</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
 
-    <!-- 7. Âme Crystals -->
+    <!-- 7. Products: Âme Crystals -->
     <url>
         <loc>https://sshealingrays.com/ame-crystals</loc>
-        <lastmod>2026-11-03</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
 
-    <!-- 8. SHAMAA -->
+    <!-- 8. Products: SHAMAA -->
     <url>
         <loc>https://sshealingrays.com/shamaa</loc>
-        <lastmod>2026-11-03</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
 
-    <!-- 9. Sacred Photo Gallery -->
-    <url>
-        <loc>https://sshealingrays.com/gallery</loc>
-        <lastmod>2026-10-27</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- 10. Customer Stories & Testimonials -->
+    <!-- 9. Client Stories -->
     <url>
         <loc>https://sshealingrays.com/customersstories</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
 
-    <!-- 9. Contact Us & Consultation Booking -->
+    <!-- 10. Contact -->
     <url>
         <loc>https://sshealingrays.com/contact</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
-    <!-- 10. Healer Profile: Sreeparvathy -->
+    <!-- 11. Healer Profile: Sreeparvathy -->
     <url>
         <loc>https://sshealingrays.com/sreeparvathy</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
 
-    <!-- 11. Healer Profile: Sravanti -->
+    <!-- 12. Healer Profile: Sravanti -->
     <url>
         <loc>https://sshealingrays.com/sravanti</loc>
-        <lastmod>2026-10-27</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
