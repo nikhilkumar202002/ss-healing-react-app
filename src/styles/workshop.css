@@ -1,0 +1,407 @@
+/* ==========================================================================
+   Homepage Workshop Component Styles - SS Healing Rays
+   Dedicated to: home/workshop.php
+   Class Prefix: .workshop-*
+   Layout:
+     - Top Section Header: Brand Seal, Pretitle, Balanced Unbroken Headline
+     - Left Column: Parabolic Arch Image Card (workshop-healing-circle.png)
+     - Right Column: Workshop Content, Pinwheel Badge, Heading, Copy, Button
+   ========================================================================== */
+
+/* 1. Section Wrapper */
+.workshop-section {
+    position: relative;
+    padding: clamp(3.5rem, 6vw, 6rem) 0 clamp(3.5rem, 6vw, 6rem);
+    background-color: #ffffff;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* 2. Top Header Component (Full Length & Balanced) */
+.workshop-top-header {
+    text-align: center;
+    max-width: 1040px;
+    margin: 0 auto clamp(2.25rem, 4.5vw, 4.75rem);
+    padding: 0 1.25rem;
+}
+
+.workshop-brand-seal-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: clamp(14px, 2.2vw, 24px);
+}
+
+.workshop-brand-seal {
+    width: clamp(75px, 8.5vw, 115px);
+    height: auto;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.workshop-brand-seal:hover {
+    transform: scale(1.06);
+}
+
+.workshop-pretitle {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 35px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--heading-color, #111133);
+    margin-bottom: clamp(12px, 1.8vw, 20px);
+    line-height: 1.4;
+}
+
+/* Fluid Unbroken Welcome Headline */
+.workshop-welcome-text {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--heading-color, #111133);
+    margin: 0 auto;
+    letter-spacing: -0.015em;
+    max-width: 840px;
+    width: 100%;
+    text-wrap: balance;
+}
+
+/* 3. Main Content Grid Row */
+.workshop-grid-row {
+    row-gap: 2.5rem;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Desktop Column Widths & Spacing */
+@media (min-width: 1400px) {
+    .workshop-grid-row {
+        column-gap: 90px !important;
+        --bs-gutter-x: 0px !important;
+    }
+    .col-workshop-image {
+        flex: 0 0 450px;
+        max-width: 450px;
+    }
+    .col-workshop-content {
+        flex: 0 1 580px;
+        max-width: 580px;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .workshop-grid-row {
+        column-gap: 60px !important;
+        --bs-gutter-x: 0px !important;
+    }
+    .col-workshop-image {
+        flex: 0 0 420px;
+        max-width: 420px;
+    }
+    .col-workshop-content {
+        flex: 1 1 520px;
+        max-width: 560px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .workshop-grid-row {
+        column-gap: 36px !important;
+        --bs-gutter-x: 0px !important;
+    }
+    .col-workshop-image {
+        flex: 0 0 370px;
+        max-width: 370px;
+    }
+    .col-workshop-content {
+        flex: 1 1 480px;
+        max-width: 520px;
+    }
+}
+
+/* 4. Parabolic Arch Image Card Container */
+.workshop-image-card {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    height: 560px;
+    margin: 0 auto;
+    border-radius: 44px 44px 250px 250px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px -10px rgba(17, 17, 51, 0.08);
+    background-color: #f8fafc;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.workshop-image-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 24px 50px -12px rgba(130, 56, 122, 0.22);
+}
+
+.workshop-image-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 20%;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.workshop-image-card:hover img {
+    transform: scale(1.03);
+}
+
+/* 5. Right Column Content Container */
+.workshop-content {
+    max-width: 580px;
+    width: 100%;
+}
+
+/* Sacred Workshop Lotus Badge */
+.workshop-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: clamp(0.78rem, 1vw, 0.85rem);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--heading-color, #111133);
+    margin-bottom: clamp(1rem, 2vw, 1.35rem);
+}
+
+.workshop-badge-icon {
+    color: var(--secondary-color, #ba436c) !important;
+    flex-shrink: 0;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.workshop-badge:hover .workshop-badge-icon {
+    transform: scale(1.15);
+}
+
+/* 6. Typography */
+.workshop-heading {
+    margin-bottom: clamp(1rem, 2vw, 1.45rem);
+}
+
+.workshop-heading .title-line-1,
+.workshop-heading .workshop-title-line-1 {
+    display: block;
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(2rem, 3.4vw, 3.4rem);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--heading-color, #111133);
+    letter-spacing: -0.015em;
+}
+
+.workshop-heading .title-line-2,
+.workshop-heading .workshop-title-line-2 {
+    display: block;
+    line-height: 1.18;
+    margin-top: 0.2rem;
+}
+
+.workshop-heading .title-highlight,
+.workshop-heading .workshop-title-highlight {
+    display: inline;
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(2rem, 3.4vw, 3.4rem);
+    line-height: 1.2;
+    color: var(--secondary-color, #ba436c);
+    letter-spacing: 0.01em;
+}
+
+/* Description Text */
+.workshop-description {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: clamp(0.95rem, 1.1vw, 1.08rem);
+    font-weight: 400;
+    line-height: 1.75;
+    color: #475569;
+    max-width: 580px;
+    margin-bottom: clamp(1.5rem, 2.8vw, 2.35rem);
+}
+
+/* Action Button Wrapper */
+.workshop-actions {
+    display: flex;
+    align-items: center;
+}
+
+/* Specific styling & smooth interactive hover animation for Workshop CTA button */
+.workshop-actions .Btn-Workshop-Primary,
+.Btn-Workshop-Primary {
+    background-color: #ffffff !important;
+    border: 1.5px solid rgba(130, 56, 122, 0.35) !important;
+    box-shadow: 0 4px 14px rgba(17, 17, 51, 0.05);
+    padding: 3px 3px 3px 22px !important;
+    gap: 16px;
+    height: 50px;
+    border-radius: 50px !important;
+    box-sizing: border-box;
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none !important;
+}
+
+.Btn-Workshop-Primary .text {
+    color: var(--heading-color, #111133) !important;
+    font-family: var(--brand-font-btn, 'Outfit', 'Lato', sans-serif);
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.Btn-Workshop-Primary .icon-Container {
+    width: 42px;
+    height: 42px;
+    background-color: var(--primary-color, #82387a) !important;
+    border-radius: 50% !important;
+    border: none !important;
+    color: #ffffff !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 0 !important;
+    font-size: 0 !important;
+    flex-shrink: 0;
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.Btn-Workshop-Primary .icon-Container .btn-arrow-svg {
+    width: 18px;
+    height: 18px;
+    color: #ffffff !important;
+    stroke: #ffffff !important;
+    fill: none !important;
+    display: block !important;
+    margin: 0 auto !important;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.3s ease, color 0.3s ease;
+}
+
+/* Hover state: Smooth background fill, text inversion, icon inversion & diagonal arrow glide */
+.Btn-Workshop-Primary:hover {
+    background-color: var(--primary-color, #82387a) !important;
+    border-color: var(--primary-color, #82387a) !important;
+    box-shadow: 0 8px 24px rgba(130, 56, 122, 0.28) !important;
+    transform: translateY(-2px);
+}
+
+.Btn-Workshop-Primary:hover .text {
+    color: #ffffff !important;
+}
+
+.Btn-Workshop-Primary:hover .icon-Container {
+    background-color: #ffffff !important;
+    transform: scale(1.04);
+}
+
+.Btn-Workshop-Primary:hover .icon-Container .btn-arrow-svg {
+    color: var(--primary-color, #82387a) !important;
+    stroke: var(--primary-color, #82387a) !important;
+    transform: translate(2.5px, -2.5px);
+}
+
+.Btn-Workshop-Primary:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints for Workshop
+   ========================================================================== */
+
+/* Tablets (Portrait 768px - 991.98px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .workshop-section {
+        padding: 4.5rem 0 4rem;
+    }
+    .workshop-top-header {
+        margin-bottom: 3.25rem;
+    }
+    .workshop-grid-row {
+        row-gap: 2.5rem;
+    }
+    .workshop-image-card {
+        max-width: 380px;
+        height: 480px;
+        border-radius: 36px 36px 200px 200px;
+        margin: 0 auto;
+    }
+    .workshop-content {
+        max-width: 580px;
+        margin: 0 auto;
+        text-align: center;
+        padding-left: 0 !important;
+    }
+    .workshop-badge {
+        justify-content: center;
+    }
+    .workshop-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 16.5px;
+        max-width: 540px;
+    }
+    .workshop-actions {
+        justify-content: center;
+    }
+}
+
+/* Small Tablets & Large Phones (576px - 767.98px) */
+@media (max-width: 767.98px) {
+    .workshop-section {
+        padding: 4rem 0 3.5rem;
+    }
+    .workshop-top-header {
+        margin-bottom: 2.5rem;
+    }
+    .workshop-grid-row {
+        row-gap: 2rem;
+    }
+    .workshop-image-card {
+        max-width: 320px;
+        height: 410px;
+        border-radius: 32px 32px 170px 170px;
+        margin: 0 auto;
+    }
+    .workshop-content {
+        text-align: center;
+    }
+    .workshop-badge {
+        justify-content: center;
+    }
+    .workshop-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 15.5px;
+    }
+    .workshop-actions {
+        justify-content: center;
+    }
+}
+
+/* Small Phones (< 576px) */
+@media (max-width: 575.98px) {
+    .workshop-image-card {
+        max-width: 280px;
+        height: 360px;
+        border-radius: 28px 28px 140px 140px;
+    }
+    .workshop-heading .title-line-1,
+    .workshop-heading .title-highlight,
+    .workshop-heading .workshop-title-line-1,
+    .workshop-heading .workshop-title-highlight {
+        font-size: 1.85rem;
+    }
+}

@@ -1,0 +1,36 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+# Assets (images, media, fonts) — keep out of git, code only
+public/assets/
+*.jpg
+*.jpeg
+*.png
+*.PNG
+*.JPG
+*.JPEG
+*.gif
+*.webp
+*.avif
+*.svg
+*.ico
+*.mp4
+*.webm
+*.mov
+*.mp3
+*.wav
+*.pdf
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.eot
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz

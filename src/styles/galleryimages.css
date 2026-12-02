@@ -1,0 +1,170 @@
+/* ==========================================================================
+   Masonry Gallery Grid & Interactive Lightbox Component
+   SS Healing Rays
+   Typography: Marcellus for headings, Playfair Display for highlighted accents
+   ========================================================================== */
+
+.masonry-gallery-section {
+    position: relative;
+    padding: 5rem 0 6rem;
+    background: #ffffff;
+}
+
+/* 1. Header Area */
+.masonry-header {
+    margin-bottom: 3.5rem;
+}
+
+.masonry-pretitle {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 0.92rem;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.85rem;
+}
+
+.masonry-heading {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif) !important;
+    font-size: clamp(2.3rem, 4.2vw, 3.25rem);
+    font-weight: 400;
+    line-height: 1.22;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.95rem;
+    letter-spacing: -0.015em;
+}
+
+.masonry-heading em,
+.masonry-heading .title-highlight,
+.masonry-heading i {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif) !important;
+    font-style: italic !important;
+    font-weight: 600 !important;
+    color: #c43666;
+    margin-left: 0.25rem;
+    margin-right: 0.25rem;
+}
+
+.masonry-lead {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: clamp(0.95rem, 1.25vw, 1.05rem);
+    color: #64748b;
+    max-width: 680px;
+    line-height: 1.6;
+}
+
+/* 2. Pure CSS Columns Masonry Grid (All Images) */
+.masonry-columns {
+    column-count: 4;
+    column-gap: 22px;
+    width: 100%;
+}
+
+@media (max-width: 1399.98px) {
+    .masonry-columns {
+        column-count: 4;
+        column-gap: 18px;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .masonry-columns {
+        column-count: 3;
+        column-gap: 18px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .masonry-columns {
+        column-count: 2;
+        column-gap: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .masonry-columns {
+        column-count: 1;
+        column-gap: 0;
+    }
+}
+
+/* 3. Masonry Item Card */
+.masonry-item {
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 22px;
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: default;
+    background: #f1f5f9;
+    box-shadow: 0 6px 18px rgba(17, 17, 51, 0.06);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (max-width: 767.98px) {
+    .masonry-item {
+        margin-bottom: 14px;
+        border-radius: 12px;
+    }
+}
+
+.masonry-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(17, 17, 51, 0.14);
+}
+
+.masonry-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform;
+}
+
+.masonry-item:hover .masonry-img {
+    transform: scale(1.06);
+}
+
+/* 4. Hover Vignette Overlay */
+.masonry-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(17, 17, 51, 0.8) 0%,
+        rgba(130, 56, 122, 0.45) 50%,
+        rgba(0, 0, 0, 0.1) 100%
+    );
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 18px;
+    transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 2;
+}
+
+.masonry-item:hover .masonry-overlay {
+    opacity: 1;
+}
+
+.masonry-item-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #ffffff;
+}
+
+.masonry-item-caption {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+

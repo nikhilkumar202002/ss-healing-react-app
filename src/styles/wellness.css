@@ -1,0 +1,2207 @@
+/**
+ * ==============================================================================
+ * Shamaa Wellness - Dedicated Page Stylesheet
+ * SS Healing Rays - The Yoga & Mindful Movement Center
+ * ==============================================================================
+ */
+
+/* --------------------------------------------------------------------------
+   1. Wellness Hero Banner Customization
+   -------------------------------------------------------------------------- */
+.wellness-hero-section {
+    position: relative;
+    min-height: 82vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0d0d1e;
+    overflow: hidden;
+    padding: 140px 0 100px;
+}
+
+.wellness-hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    z-index: 1;
+    transform: scale(1.02);
+    transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.wellness-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(13, 13, 30, 0.65) 0%,
+        rgba(13, 13, 30, 0.55) 50%,
+        rgba(13, 13, 30, 0.88) 100%
+    );
+    z-index: 2;
+}
+
+.wellness-hero-content {
+    position: relative;
+    z-index: 3;
+    color: #ffffff;
+}
+
+.wellness-hero-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: clamp(2rem, 3.8vw, 3.4rem);
+    font-weight: 400;
+    line-height: 1.22;
+    color: #ffffff;
+    letter-spacing: -0.015em;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+.wellness-hero-title .banner-title-line {
+    display: block;
+}
+
+.wellness-hero-title em {
+    font-family: var(--brand-font-playfair, 'Playfair Display', serif);
+    font-style: italic;
+    font-weight: 600;
+    color: #ffdfba;
+}
+
+.wellness-hero-subtitle {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: clamp(1rem, 1.35vw, 1.15rem);
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 760px;
+    font-weight: 400;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+}
+
+.wellness-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 18px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 50px;
+    font-family: var(--brand-font-display, 'Outfit', sans-serif);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffdfba;
+    margin-bottom: 1.25rem;
+}
+
+.wellness-hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-wellness-demo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 32px;
+    background: linear-gradient(135deg, #ba436c 0%, #8b2b4e 100%);
+    color: #ffffff !important;
+    border: none;
+    border-radius: 50px;
+    font-family: var(--brand-font-display, 'Outfit', sans-serif);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    box-shadow: 0 8px 24px -4px rgba(186, 67, 108, 0.45);
+    transition: all 0.3s ease;
+}
+
+.btn-wellness-demo:hover {
+    background: linear-gradient(135deg, #a1355b 0%, #762241 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -4px rgba(186, 67, 108, 0.6);
+    color: #ffffff !important;
+}
+
+.btn-wellness-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 28px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50px;
+    font-family: var(--brand-font-display, 'Outfit', sans-serif);
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-wellness-outline:hover {
+    background: rgba(255, 255, 255, 0.22);
+    border-color: #ffffff;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------------------
+   2. Philosophy / About Shamaa Section
+   -------------------------------------------------------------------------- */
+.wellness-about-section {
+    padding: 100px 0;
+    background: #ffffff;
+    position: relative;
+}
+
+.wellness-pretitle {
+    font-family: var(--brand-font-display, 'Outfit', sans-serif);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--secondary-color, #ba436c);
+    margin-bottom: 0.75rem;
+}
+
+.wellness-heading {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: clamp(2rem, 3vw, 2.75rem);
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--heading-color, #111133);
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.015em;
+}
+
+.wellness-heading em {
+    font-family: var(--brand-font-playfair, 'Playfair Display', serif);
+    font-style: italic;
+    color: var(--secondary-color, #ba436c);
+}
+
+.wellness-text {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1.05rem;
+    line-height: 1.85;
+    color: #4b5563;
+    margin-bottom: 1.25rem;
+}
+
+.wellness-feature-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 2rem;
+}
+
+.wellness-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: #faf9f7;
+    border: 1px solid rgba(186, 67, 108, 0.15);
+    border-radius: 50px;
+    font-family: var(--brand-font-display, 'Outfit', sans-serif);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--heading-color, #111133);
+    transition: all 0.25s ease;
+}
+
+.wellness-chip i {
+    color: var(--secondary-color, #ba436c);
+    font-size: 1rem;
+}
+
+.wellness-chip:hover {
+    background: #ffffff;
+    border-color: var(--secondary-color, #ba436c);
+    box-shadow: 0 6px 18px -4px rgba(186, 67, 108, 0.18);
+    transform: translateY(-2px);
+}
+
+.wellness-media-frame {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: none !important;
+}
+
+.wellness-media-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    aspect-ratio: 4 / 3;
+    transition: transform 0.8s ease;
+}
+
+.wellness-media-frame:hover .wellness-media-img {
+    transform: scale(1.03);
+}
+
+.wellness-floating-pill {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 12px 20px;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px -4px rgba(17, 17, 51, 0.15);
+    border: 1px solid rgba(186, 67, 108, 0.18);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 2;
+}
+
+.wellness-floating-pill .pill-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.12);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.wellness-floating-pill .pill-text strong {
+    display: block;
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--heading-color, #111133);
+    line-height: 1.2;
+}
+
+.wellness-floating-pill .pill-text small {
+    display: block;
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.72rem;
+    color: #64748b;
+}
+
+/* --------------------------------------------------------------------------
+   SHAMAA Philosophy & Three Principles Section Enhancements
+   -------------------------------------------------------------------------- */
+
+/* Sticky Left-Column Media on Desktop (Left stays static while right content scrolls) */
+@media (min-width: 992px) {
+    .shamaa-sticky-media-col {
+        position: -webkit-sticky !important;
+        position: sticky !important;
+        top: 105px !important;
+        align-self: flex-start !important;
+        z-index: 10;
+    }
+}
+
+.shamaa-sticky-frame {
+    box-shadow: none !important;
+    border: 1px solid rgba(186, 67, 108, 0.16);
+    transition: transform 0.4s ease;
+}
+
+.shamaa-sticky-frame:hover {
+    box-shadow: none !important;
+}
+
+.shamaa-philosophy-subheading {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1.08rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--secondary-color, #ba436c);
+    letter-spacing: -0.01em;
+}
+
+.shamaa-philosophy-subheading strong {
+    font-family: var(--brand-font-playfair, 'Playfair Display', Georgia, serif);
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.18rem;
+}
+
+.shamaa-principles-block {
+    background: #faf8f9;
+    border-left: 3.5px solid var(--secondary-color, #ba436c);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+}
+
+.shamaa-principle-item:last-child {
+    margin-bottom: 0 !important;
+}
+
+.shamaa-principle-badge {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.12);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.shamaa-principle-text {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.96rem;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+.shamaa-principle-text strong {
+    color: var(--heading-color, #111133);
+    font-weight: 700;
+}
+
+/* SHAMAA Approach Action Button */
+.Btn-Shamaa-Approach {
+    background-color: #ffffff !important;
+    border: 1.5px solid rgba(186, 67, 108, 0.35) !important;
+    box-shadow: 0 4px 14px rgba(17, 17, 51, 0.05);
+    padding: 3px 3px 3px 22px !important;
+    gap: 16px;
+    height: 50px;
+    border-radius: 50px !important;
+    box-sizing: border-box;
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none !important;
+    width: fit-content;
+}
+
+.Btn-Shamaa-Approach .text {
+    color: var(--heading-color, #111133) !important;
+    font-family: var(--brand-font-btn, 'Outfit', 'Lato', sans-serif);
+    font-size: 0.98rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+.Btn-Shamaa-Approach .icon-Container {
+    width: 42px !important;
+    height: 42px !important;
+    background-color: var(--secondary-color, #ba436c) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #ffffff !important;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.Btn-Shamaa-Approach:hover {
+    border-color: var(--secondary-color, #ba436c) !important;
+    box-shadow: 0 8px 24px rgba(186, 67, 108, 0.2);
+    transform: translateY(-2px);
+}
+
+.Btn-Shamaa-Approach:hover .icon-Container {
+    background-color: var(--primary-color, #82387a) !important;
+    transform: rotate(45deg);
+}
+
+/* --------------------------------------------------------------------------
+   3. Modalities / Offerings Cards Grid & SHAMAA Therapeutic Cards
+   -------------------------------------------------------------------------- */
+.wellness-offerings-section {
+    padding: 100px 0;
+    background: #faf9f7;
+    position: relative;
+}
+
+/* SHAMAA Therapeutic Yoga 7-Card Grid Design */
+.shamaa-offering-card {
+    background: #ffffff;
+    border: 1px solid rgba(17, 17, 51, 0.08);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    box-shadow: none !important;
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shamaa-offering-card:hover {
+    border-color: rgba(186, 67, 108, 0.45);
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px -10px rgba(186, 67, 108, 0.16) !important;
+}
+
+.shamaa-offering-card .service-item-media {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1448 / 1086;
+    overflow: hidden;
+    background-color: #f8fafc;
+}
+
+.shamaa-offering-card .service-item-media img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1448 / 1086;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shamaa-offering-card:hover .service-item-media img {
+    transform: scale(1.04);
+}
+
+.shamaa-offering-card .service-item-body {
+    padding: 1.65rem 1.65rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.shamaa-offering-card .service-item-number {
+    display: inline-block;
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--secondary-color, #ba436c);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.4rem;
+}
+
+.shamaa-offering-card .service-item-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 1.32rem;
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.75rem;
+}
+
+.shamaa-offering-card .service-item-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: #4b5563;
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+.shamaa-offering-card .service-item-actions {
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.shamaa-offering-card .Btn-Workshop-Card,
+.shamaa-offering-card .Btn-Container {
+    width: fit-content !important;
+    max-width: 100% !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+}
+
+.wellness-card {
+    background: #ffffff;
+    border: 1px solid rgba(17, 17, 51, 0.08);
+    border-radius: 20px;
+    padding: 36px 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 10px 30px -10px rgba(17, 17, 51, 0.05);
+    transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.wellness-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px -12px rgba(186, 67, 108, 0.16);
+    border-color: rgba(186, 67, 108, 0.25);
+}
+
+.wellness-card-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(186, 67, 108, 0.1) 0%, rgba(230, 156, 36, 0.1) 100%);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+    margin-bottom: 22px;
+    transition: all 0.35s ease;
+}
+
+.wellness-card:hover .wellness-card-icon {
+    background: linear-gradient(135deg, #ba436c 0%, #8b2b4e 100%);
+    color: #ffffff;
+    transform: scale(1.08) rotate(-3deg);
+}
+
+.wellness-card-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: 1.35rem;
+    color: var(--heading-color, #111133);
+    margin-bottom: 14px;
+    font-weight: 400;
+}
+
+.wellness-card-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+/* --------------------------------------------------------------------------
+   4. Sanctuary Space Showcase (Reversed Left Image / Right Content)
+   -------------------------------------------------------------------------- */
+.wellness-space-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.wellness-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 2.25rem;
+}
+
+.wellness-checklist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1rem;
+    line-height: 1.65;
+    color: #374151;
+    margin-bottom: 1rem;
+}
+
+.wellness-checklist li i {
+    color: var(--secondary-color, #ba436c);
+    font-size: 1.15rem;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   5. Transformation Pillars (4 Pillars)
+   -------------------------------------------------------------------------- */
+.wellness-pillars-section {
+    padding: 100px 0;
+    background: #111133;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.wellness-pillars-section::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(186, 67, 108, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.wellness-pillar-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 32px 26px;
+    height: 100%;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: all 0.35s ease;
+}
+
+.wellness-pillar-card:hover {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 223, 186, 0.4);
+    transform: translateY(-4px);
+}
+
+.wellness-pillar-num {
+    font-family: var(--brand-font-display, 'Outfit', sans-serif);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #ffdfba;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.wellness-pillar-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.wellness-pillar-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.78);
+    margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   6. Wellness FAQ Accordion
+   -------------------------------------------------------------------------- */
+.wellness-faq-section {
+    padding: 100px 0;
+    background: #faf9f7;
+}
+
+.wellness-accordion .accordion-item {
+    background: #ffffff;
+    border: 1px solid rgba(17, 17, 51, 0.09);
+    border-radius: 16px !important;
+    margin-bottom: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px -3px rgba(17, 17, 51, 0.03);
+    transition: all 0.3s ease;
+}
+
+.wellness-accordion .accordion-item:hover {
+    border-color: rgba(186, 67, 108, 0.3);
+    box-shadow: 0 8px 25px -4px rgba(186, 67, 108, 0.1);
+}
+
+.wellness-accordion .accordion-button {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: 1.15rem;
+    color: var(--heading-color, #111133);
+    background: #ffffff;
+    padding: 22px 28px;
+    box-shadow: none !important;
+}
+
+.wellness-accordion .accordion-button:not(.collapsed) {
+    color: var(--secondary-color, #ba436c);
+    background: #faf9f7;
+}
+
+.wellness-accordion .accordion-body {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.98rem;
+    line-height: 1.8;
+    color: #4b5563;
+    padding: 22px 28px 26px;
+    background: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   7. Bottom CTA Banner
+   -------------------------------------------------------------------------- */
+.wellness-cta-section {
+    position: relative;
+    padding: 110px 0;
+    background: #0d0d1e;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.wellness-cta-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    opacity: 0.35;
+}
+
+.wellness-cta-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(13, 13, 30, 0.8) 0%,
+        rgba(13, 13, 30, 0.92) 100%
+    );
+    z-index: 2;
+}
+
+.wellness-cta-content {
+    position: relative;
+    z-index: 3;
+}
+
+/* --------------------------------------------------------------------------
+   8. Mobile Strict 20px Left/Right Padding & Responsive Rules
+   -------------------------------------------------------------------------- */
+@media (max-width: 767.98px) {
+    /* Apply strict 20px uniform horizontal padding to all sections on mobile */
+    body.page-wellness section,
+    .page-wellness section,
+    #wellnessHeroBanner,
+    #wellnessAbout,
+    #wellnessOfferings,
+    #guidedExperience,
+    #wellnessSpace,
+    #wellnessPillars,
+    #wellnessFaq,
+    #wellnessCta {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    /* Zero out container gutters so sections have exact 20px edge margin */
+    body.page-wellness section > .container,
+    .page-wellness section > .container,
+    #wellnessHeroBanner > .container,
+    #wellnessAbout > .container,
+    #wellnessOfferings > .container,
+    #guidedExperience > .container,
+    #wellnessSpace > .container,
+    #wellnessPillars > .container,
+    #wellnessFaq > .container,
+    #wellnessCta > .container {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+
+    /* Normalize row margins to prevent horizontal overflow */
+    body.page-wellness section .row,
+    .page-wellness section .row,
+    #wellnessHeroBanner .row,
+    #wellnessAbout .row,
+    #wellnessOfferings .row,
+    #guidedExperience .row,
+    #wellnessSpace .row,
+    #wellnessPillars .row,
+    #wellnessFaq .row,
+    #wellnessCta .row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    body.page-wellness section .row > [class*="col-"],
+    .page-wellness section .row > [class*="col-"],
+    #wellnessHeroBanner .row > [class*="col-"],
+    #wellnessAbout .row > [class*="col-"],
+    #wellnessOfferings .row > [class*="col-"],
+    #guidedExperience .row > [class*="col-"],
+    #wellnessSpace .row > [class*="col-"],
+    #wellnessPillars .row > [class*="col-"],
+    #wellnessFaq .row > [class*="col-"],
+    #wellnessCta .row > [class*="col-"] {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .wellness-hero-section {
+        min-height: auto;
+        padding: 120px 0 80px;
+    }
+
+    .wellness-hero-title {
+        font-size: clamp(1.45rem, 5.2vw, 1.95rem);
+    }
+
+    .wellness-hero-actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .btn-wellness-demo,
+    .btn-wellness-outline {
+        width: auto !important;
+        min-width: 260px;
+        text-align: center;
+    }
+
+    .wellness-about-section,
+    .wellness-offerings-section,
+    .shamaa-guided-section,
+    .wellness-space-section,
+    .wellness-pillars-section,
+    .wellness-faq-section,
+    .wellness-cta-section {
+        padding: 70px 0;
+    }
+
+    .wellness-media-frame {
+        margin-top: 2rem;
+    }
+}
+
+/* ==========================================================================
+   9. Section 4: A Guided Wellness Experience, Wherever You Are (2-Row Layout)
+   ========================================================================== */
+.shamaa-guided-section {
+    padding: 100px 0 110px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.shamaa-guided-header {
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto 3.5rem;
+}
+
+.shamaa-guided-heading {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(2rem, 3.2vw, 2.85rem);
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--heading-color, #111133);
+    letter-spacing: -0.015em;
+}
+
+.shamaa-guided-heading em {
+    font-family: var(--brand-font-playfair, 'Playfair Display', Georgia, serif);
+    font-style: italic;
+    color: var(--secondary-color, #ba436c);
+}
+
+.shamaa-guided-subheading {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: var(--secondary-color, #ba436c);
+    letter-spacing: 0.01em;
+}
+
+.shamaa-guided-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1.02rem;
+    line-height: 1.85;
+    color: #4b5563;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.shamaa-guided-bottom-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3.5rem;
+}
+
+.shamaa-clarity-caption {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+/* 1-Row Highlights Grid (5 Columns on Desktop) */
+.shamaa-highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+@media (max-width: 1199.98px) {
+    .shamaa-highlights-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.15rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .shamaa-highlights-grid {
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+    }
+}
+
+.shamaa-highlight-card {
+    background: #ffffff;
+    border: 1px solid rgba(17, 17, 51, 0.08);
+    border-radius: 20px;
+    padding: 1.75rem 1.4rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    box-shadow: 0 4px 18px -4px rgba(17, 17, 51, 0.03);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shamaa-highlight-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(186, 67, 108, 0.35);
+    box-shadow: 0 16px 32px -8px rgba(186, 67, 108, 0.16);
+}
+
+.shamaa-highlight-icon-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(186, 67, 108, 0.1) 0%, rgba(230, 156, 36, 0.12) 100%);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 1.15rem;
+    transition: all 0.35s ease;
+    flex-shrink: 0;
+}
+
+.shamaa-highlight-card:hover .shamaa-highlight-icon-box {
+    background: linear-gradient(135deg, #ba436c 0%, #8b2b4e 100%);
+    color: #ffffff;
+    transform: scale(1.06) rotate(-3deg);
+}
+
+.shamaa-highlight-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 1.18rem;
+    font-weight: 400;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.55rem;
+    line-height: 1.35;
+}
+
+.shamaa-highlight-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: #556070;
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+/* Row 2: Infinite Image Slider */
+.shamaa-slider-row {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.shamaa-infinite-marquee {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    padding: 10px 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+}
+
+.shamaa-marquee-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: shamaaMarqueeScroll 45s linear infinite;
+}
+
+.shamaa-infinite-marquee:hover .shamaa-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes shamaaMarqueeScroll {
+    0% {
+        transform: translate3d(0, 0, 0);
+    }
+    100% {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+.shamaa-marquee-group {
+    display: flex;
+    gap: 22px;
+    padding-right: 22px;
+}
+
+.shamaa-slider-card {
+    position: relative;
+    width: 360px;
+    height: 270px;
+    border-radius: 18px;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: none !important;
+    border: 1px solid rgba(17, 17, 51, 0.08);
+    background: #f1f5f9;
+}
+
+.shamaa-slider-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shamaa-slider-card:hover .shamaa-slider-img {
+    transform: scale(1.05);
+}
+
+@media (max-width: 767.98px) {
+    .shamaa-guided-section {
+        padding: 70px 0 80px;
+    }
+    .shamaa-slider-card {
+        width: 280px;
+        height: 210px;
+        border-radius: 14px;
+    }
+    .shamaa-marquee-group {
+        gap: 14px;
+        padding-right: 14px;
+    }
+}
+
+/* ==========================================================================
+   10. Section 5: Enduring Transformation (4 Pillars, Full Width 50px Padding)
+   ========================================================================== */
+.shamaa-transformation-section {
+    padding: 100px 50px 110px;
+    background: #faf8f6;
+    position: relative;
+    width: 100%;
+}
+
+.shamaa-transformation-header {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 3.5rem;
+}
+
+.shamaa-transformation-header-text {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.shamaa-transformation-heading {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(2rem, 3.2vw, 2.85rem);
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--heading-color, #111133);
+    letter-spacing: -0.015em;
+}
+
+.shamaa-transformation-heading em {
+    font-family: var(--brand-font-playfair, 'Playfair Display', Georgia, serif);
+    font-style: italic;
+    color: var(--secondary-color, #ba436c);
+}
+
+.shamaa-transformation-subheading {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: var(--secondary-color, #ba436c);
+    letter-spacing: 0.01em;
+}
+
+.shamaa-transformation-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1.02rem;
+    line-height: 1.85;
+    color: #4b5563;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* 4-Pillar Grid (Full-width across 50px padding, no container) */
+.shamaa-transformation-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 26px;
+    width: 100%;
+    align-items: stretch;
+}
+
+.shamaa-transformation-card {
+    background: #ffffff;
+    border: 1px solid rgba(17, 17, 51, 0.08);
+    border-radius: 22px;
+    padding: 2.5rem 1.8rem 2.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    position: relative;
+    box-shadow: 0 8px 24px -6px rgba(17, 17, 51, 0.04);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shamaa-transformation-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(186, 67, 108, 0.35);
+    box-shadow: 0 20px 42px -10px rgba(186, 67, 108, 0.18);
+}
+
+.shamaa-pillar-vector-wrap {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    flex-shrink: 0;
+}
+
+.shamaa-transformation-card:hover .shamaa-pillar-vector-wrap {
+    background: transparent !important;
+    border-color: transparent !important;
+    transform: scale(1.08);
+}
+
+.shamaa-pillar-vector-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shamaa-transformation-card:hover .shamaa-pillar-vector-img {
+    filter: none !important;
+}
+
+.shamaa-pillar-vector-placeholder {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(186, 67, 108, 0.09) 0%, rgba(230, 156, 36, 0.12) 100%);
+    font-size: 2.3rem;
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.35s ease;
+}
+
+.shamaa-transformation-card:hover .shamaa-pillar-vector-placeholder {
+    color: #ffffff;
+}
+
+.shamaa-transformation-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shamaa-transformation-card-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.85rem;
+}
+
+.shamaa-transformation-card-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #556070;
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+/* Responsive Breakpoints for Section 5 */
+@media (max-width: 1280px) {
+    .shamaa-transformation-section {
+        padding: 90px 35px 100px;
+    }
+    .shamaa-transformation-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .shamaa-transformation-section {
+        padding: 70px 20px 80px !important;
+    }
+    .shamaa-transformation-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .shamaa-transformation-card {
+        padding: 1.75rem 1.4rem 1.6rem;
+    }
+}
+
+/* ==========================================================================
+   11. Strict Zero Shadow for Images
+   ========================================================================== */
+.wellness-about-section img,
+.wellness-offerings-section img,
+.shamaa-guided-section img,
+.shamaa-transformation-section img,
+.service-item-media,
+.service-item-media img,
+.shamaa-slider-card,
+.shamaa-slider-img,
+.wellness-media-frame,
+.shamaa-sticky-frame,
+.shamaa-pillar-vector-wrap,
+.shamaa-pillar-vector-img {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+
+/* ==========================================================================
+   12. Strict Zero Hover Top Border for All Cards
+   ========================================================================== */
+.shamaa-highlight-card::before,
+.shamaa-highlight-card::after,
+.shamaa-transformation-card::before,
+.shamaa-transformation-card::after,
+.shamaa-offering-card::before,
+.shamaa-offering-card::after,
+.wellness-card::before,
+.wellness-card::after {
+    display: none !important;
+    content: none !important;
+    opacity: 0 !important;
+    height: 0 !important;
+    border: none !important;
+    background: none !important;
+}
+
+/* ==========================================================================
+   13. SHAMAA Page: Holistic Green Mode Color Tone
+   A soothing, restorative botanical / forest / emerald yogic palette.
+   STRICTLY scoped to SHAMAA page content.
+   Site Header and Site Footer are 100% UNCHANGED.
+   ========================================================================== */
+
+/* Page-level CSS Variables for Green Mode */
+.page-shamaa .shamaa-page-content {
+    --shamaa-green-primary: #28724d;
+    --shamaa-green-dark: #1b5336;
+    --shamaa-green-accent: #377a15;
+    --shamaa-green-subtle: #eef6f1;
+    --shamaa-green-tint: #f5f9f6;
+    --shamaa-green-border: rgba(40, 114, 77, 0.14);
+    --shamaa-green-border-hover: rgba(40, 114, 77, 0.45);
+    --shamaa-green-glow: rgba(40, 114, 77, 0.18);
+    --secondary-color: #28724d !important;
+}
+
+/* 1. Hero Banner */
+.page-shamaa .shamaa-hero-banner .product-banner-title em {
+    color: #6ed39b !important;
+    text-shadow: 0 2px 14px rgba(27, 83, 54, 0.45);
+}
+
+.page-shamaa .shamaa-hero-banner .Btn-Crystal-Primary,
+.page-shamaa .shamaa-hero-banner .Btn-Shamaa-Primary {
+    border-color: rgba(110, 211, 155, 0.45) !important;
+}
+
+.page-shamaa .shamaa-hero-banner .Btn-Crystal-Primary .icon-Container,
+.page-shamaa .shamaa-hero-banner .Btn-Shamaa-Primary .icon-Container {
+    background: linear-gradient(135deg, #28724d 0%, #1b5336 100%) !important;
+}
+
+.page-shamaa .shamaa-hero-banner .Btn-Crystal-Primary:hover,
+.page-shamaa .shamaa-hero-banner .Btn-Shamaa-Primary:hover {
+    border-color: #28724d !important;
+    box-shadow: 0 8px 24px rgba(40, 114, 77, 0.35) !important;
+}
+
+.page-shamaa .shamaa-hero-banner .Btn-Crystal-Primary:hover .text,
+.page-shamaa .shamaa-hero-banner .Btn-Shamaa-Primary:hover .text {
+    color: #1b5336 !important;
+}
+
+.page-shamaa .shamaa-hero-banner .btn-hero-shamaa-explore:hover {
+    background: rgba(40, 114, 77, 0.28) !important;
+    border-color: #6ed39b !important;
+    color: #ffffff !important;
+}
+
+/* 2. Section 2: About Philosophy (#wellnessAbout) */
+.page-shamaa #wellnessAbout .row {
+    align-items: center !important;
+}
+
+.page-shamaa #wellnessAbout .shamaa-about-media-col {
+    align-self: center !important;
+}
+
+.page-shamaa #wellnessAbout .shamaa-about-content-col {
+    align-self: center !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.page-shamaa #wellnessAbout .wellness-pretitle {
+    color: #28724d !important;
+}
+
+.page-shamaa #wellnessAbout .wellness-heading em {
+    color: #28724d !important;
+}
+
+.page-shamaa #wellnessAbout .shamaa-philosophy-subheading {
+    color: #1b5336 !important;
+    font-size: 1.08rem;
+}
+
+.page-shamaa #wellnessAbout .shamaa-philosophy-subheading em,
+.page-shamaa #wellnessAbout .shamaa-philosophy-subheading strong {
+    color: #28724d !important;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.page-shamaa #wellnessAbout .shamaa-principles-block {
+    background: #f7faf8 !important;
+    border-left: 3.5px solid #28724d !important;
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+}
+
+.page-shamaa #wellnessAbout .shamaa-principles-title {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
+    font-size: 1.18rem;
+    font-weight: 600;
+    color: #1b5336 !important;
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+}
+
+.page-shamaa #wellnessAbout .shamaa-principle-badge {
+    background: linear-gradient(135deg, rgba(40, 114, 77, 0.14) 0%, rgba(55, 122, 21, 0.18) 100%) !important;
+    color: #28724d !important;
+    box-shadow: none !important;
+}
+
+.page-shamaa #wellnessAbout .shamaa-principle-text strong {
+    color: #1b5336 !important;
+}
+
+.page-shamaa #wellnessAbout .wellness-media-frame {
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.page-shamaa #wellnessAbout .wellness-media-img {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    border-radius: 24px;
+}
+
+/* Desktop: image column matches the height of the right-side content */
+@media (min-width: 992px) {
+    .page-shamaa #wellnessAbout .row {
+        align-items: stretch !important;
+    }
+
+    .page-shamaa #wellnessAbout .shamaa-about-media-col {
+        align-self: stretch !important;
+        display: flex;
+    }
+
+    .page-shamaa #wellnessAbout .shamaa-about-media-col .wellness-media-frame {
+        position: relative;
+        flex: 1 1 auto;
+        width: 100%;
+        min-height: 100%;
+        margin-top: 0;
+    }
+
+    .page-shamaa #wellnessAbout .shamaa-about-media-col .wellness-media-img {
+        position: absolute;
+        inset: 0;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center;
+    }
+}
+
+.page-shamaa #wellnessAbout .shamaa-sticky-frame:hover {
+    border-color: rgba(40, 114, 77, 0.38) !important;
+    box-shadow: 0 16px 36px -10px rgba(40, 114, 77, 0.16) !important;
+}
+
+/* 3. Section 3: Yogic Offerings (#wellnessOfferings) */
+.page-shamaa #wellnessOfferings {
+    background: #f5f9f6 !important;
+}
+
+.page-shamaa #wellnessOfferings .wellness-pretitle {
+    color: #28724d !important;
+}
+
+.page-shamaa #wellnessOfferings .wellness-heading {
+    color: #111133 !important;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-philosophy-subheading em {
+    color: #28724d !important;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-focus-callout {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    border: 1px solid rgba(40, 114, 77, 0.16);
+    border-left: 4px solid #28724d;
+    padding: 12px 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px -4px rgba(40, 114, 77, 0.08);
+}
+
+.page-shamaa #wellnessOfferings .shamaa-focus-callout .focus-title {
+    color: #1b5336;
+    font-weight: 700;
+    font-size: 0.98rem;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-focus-callout .focus-desc {
+    color: #374151;
+    font-size: 0.98rem;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-therapeutic-media-frame {
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(40, 114, 77, 0.16);
+    box-shadow: none !important;
+    transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-therapeutic-media-frame:hover {
+    border-color: rgba(40, 114, 77, 0.38);
+    box-shadow: 0 16px 36px -10px rgba(40, 114, 77, 0.16) !important;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-therapeutic-media-frame .wellness-media-img {
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 24px;
+    transition: transform 0.8s ease;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-therapeutic-media-frame:hover .wellness-media-img {
+    transform: scale(1.03);
+}
+
+.page-shamaa #wellnessOfferings .shamaa-supporting-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(1.8rem, 2.5vw, 2.25rem);
+    font-weight: 400;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0;
+}
+
+.page-shamaa #wellnessOfferings .service-cards-pretitle {
+    color: #28724d !important;
+}
+
+.page-shamaa #wellnessOfferings .service-cards-title em {
+    color: #28724d !important;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-offering-card {
+    background: #ffffff !important;
+    border: 1px solid rgba(40, 114, 77, 0.12) !important;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-offering-card:hover {
+    border-color: rgba(40, 114, 77, 0.45) !important;
+    box-shadow: 0 18px 40px -10px rgba(40, 114, 77, 0.18) !important;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-offering-card .service-item-number {
+    color: #28724d !important;
+}
+
+.page-shamaa #wellnessOfferings .shamaa-offering-card:hover .service-item-title {
+    color: #1b5336 !important;
+}
+
+/* Supporting Practices Horizontal Card Carousel */
+.shamaa-practices-carousel-wrapper {
+    position: relative;
+    border-top: 1px solid rgba(40, 114, 77, 0.12) !important;
+}
+
+.shamaa-practices-swiper {
+    padding: 10px 4px 25px 4px !important;
+    overflow: hidden;
+}
+
+.shamaa-practice-slide {
+    height: auto !important;
+    display: flex;
+}
+
+.shamaa-horizontal-card {
+    background: #ffffff;
+    border: 1px solid rgba(40, 114, 77, 0.12);
+    border-radius: 18px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    height: 100%;
+    min-height: 115px;
+    box-shadow: 0 4px 14px -3px rgba(40, 114, 77, 0.05);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shamaa-horizontal-card:hover {
+    border-color: rgba(40, 114, 77, 0.45);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px -6px rgba(40, 114, 77, 0.16);
+}
+
+.shamaa-hcard-media {
+    flex: 0 0 92px;
+    width: 92px;
+    height: 92px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #f1f8f4;
+}
+
+.shamaa-hcard-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.shamaa-horizontal-card:hover .shamaa-hcard-img {
+    transform: scale(1.08);
+}
+
+.shamaa-hcard-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.shamaa-hcard-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.35rem;
+    transition: color 0.25s ease;
+}
+
+.shamaa-horizontal-card:hover .shamaa-hcard-title {
+    color: #1b5336;
+}
+
+.shamaa-hcard-desc {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #4b5563;
+    margin-bottom: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Carousel Buttons & Pagination */
+.shamaa-carousel-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid rgba(40, 114, 77, 0.25);
+    color: #28724d;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.shamaa-carousel-btn:hover {
+    background: #28724d;
+    color: #ffffff;
+    border-color: #28724d;
+    transform: scale(1.05);
+}
+
+.shamaa-practices-pagination {
+    position: static !important;
+    margin-top: 1.25rem !important;
+    text-align: center;
+}
+
+.shamaa-practices-pagination .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background: rgba(40, 114, 77, 0.25);
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.shamaa-practices-pagination .swiper-pagination-bullet-active {
+    width: 24px;
+    border-radius: 6px;
+    background: #28724d;
+}
+
+/* Clarity Call WhatsApp Button */
+.btn-shamaa-clarity-call {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 13px 30px;
+    border-radius: 50px;
+    background: #25D366;
+    color: #ffffff !important;
+    text-decoration: none;
+    box-shadow: 0 6px 20px -4px rgba(37, 211, 102, 0.38);
+    transition: all 0.3s ease;
+}
+
+.btn-shamaa-clarity-call:hover {
+    background: #1da851;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -4px rgba(37, 211, 102, 0.5);
+    color: #ffffff !important;
+}
+
+@media (max-width: 575.98px) {
+    .shamaa-horizontal-card {
+        padding: 12px;
+        gap: 12px;
+    }
+    .shamaa-hcard-media {
+        flex: 0 0 80px;
+        width: 80px;
+        height: 80px;
+    }
+    .shamaa-hcard-title {
+        font-size: 0.98rem;
+    }
+    .shamaa-hcard-desc {
+        font-size: 0.82rem;
+        -webkit-line-clamp: 2;
+    }
+}
+
+/* Decorative Botanical Corner Leaves (#wellnessOfferings) */
+.shamaa-leaf-decoration {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+    user-select: none;
+    line-height: 0;
+}
+
+.shamaa-leaf-top-left {
+    top: -20px;
+    left: -20px;
+    width: clamp(180px, 20vw, 320px);
+    max-width: 320px;
+    animation: leafBreezeTop 9s ease-in-out infinite;
+}
+
+.shamaa-leaf-bottom-right {
+    bottom: -20px;
+    right: -20px;
+    width: clamp(180px, 20vw, 320px);
+    max-width: 320px;
+    animation: leafBreezeBottom 10s ease-in-out infinite;
+}
+
+.shamaa-leaf-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 28px rgba(40, 114, 77, 0.1));
+}
+
+@keyframes leafBreezeTop {
+    0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate3d(5px, 10px, 0) rotate(2deg);
+    }
+}
+
+@keyframes leafBreezeBottom {
+    0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate3d(-6px, -10px, 0) rotate(-1.8deg);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .shamaa-leaf-top-left {
+        width: 140px;
+        top: -10px;
+        left: -10px;
+        opacity: 0.85;
+    }
+    .shamaa-leaf-bottom-right {
+        width: 140px;
+        bottom: -10px;
+        right: -10px;
+        opacity: 0.85;
+    }
+}
+
+/* 4. Section 4: A Guided Wellness Experience (#guidedExperience) */
+.page-shamaa #guidedExperience {
+    background: #ffffff !important;
+}
+
+.page-shamaa #guidedExperience .wellness-pretitle {
+    color: #28724d !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-guided-heading em {
+    color: #28724d !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-guided-subheading {
+    color: #28724d !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-highlight-card {
+    border: 1px solid rgba(40, 114, 77, 0.14) !important;
+    background: #ffffff !important;
+    border-radius: 20px !important;
+    padding: 1.75rem 1.35rem 1.6rem !important;
+    box-shadow: none !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-highlight-icon-box {
+    width: 46px !important;
+    height: 46px !important;
+    border-radius: 12px !important;
+    background: #eef6f1 !important;
+    color: #28724d !important;
+    font-size: 1.3rem !important;
+    margin-bottom: 1.25rem !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-highlight-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif) !important;
+    font-size: 1.14rem !important;
+    font-weight: 500 !important;
+    color: #111133 !important;
+    margin-bottom: 0.5rem !important;
+    line-height: 1.35 !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-highlight-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif) !important;
+    font-size: 0.9rem !important;
+    line-height: 1.55 !important;
+    color: #4b5563 !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-highlight-card:hover {
+    border-color: rgba(40, 114, 77, 0.45) !important;
+    box-shadow: 0 16px 36px -8px rgba(40, 114, 77, 0.16) !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-highlight-card:hover .shamaa-highlight-icon-box {
+    background: linear-gradient(135deg, #28724d 0%, #1b5336 100%) !important;
+    color: #ffffff !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-highlight-card:hover .shamaa-highlight-title {
+    color: #1b5336 !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-slider-card {
+    border: 1px solid rgba(40, 114, 77, 0.12) !important;
+}
+
+.page-shamaa #guidedExperience .shamaa-slider-card:hover {
+    border-color: rgba(40, 114, 77, 0.4) !important;
+    box-shadow: 0 14px 28px -6px rgba(40, 114, 77, 0.18) !important;
+}
+
+/* 5. Section 5: Enduring Transformation (#enduringTransformation) */
+.page-shamaa #enduringTransformation {
+    background: #f5f9f6 !important;
+}
+
+.page-shamaa #enduringTransformation .wellness-pretitle {
+    color: #28724d !important;
+}
+
+.page-shamaa #enduringTransformation .shamaa-transformation-heading em {
+    color: #28724d !important;
+}
+
+.page-shamaa #enduringTransformation .shamaa-transformation-subheading {
+    color: #28724d !important;
+}
+
+.page-shamaa #enduringTransformation .shamaa-transformation-card {
+    background: #ffffff !important;
+    border: 1px solid rgba(40, 114, 77, 0.12) !important;
+}
+
+.page-shamaa #enduringTransformation .shamaa-transformation-card:hover {
+    border-color: rgba(40, 114, 77, 0.45) !important;
+    box-shadow: 0 20px 42px -10px rgba(40, 114, 77, 0.18) !important;
+}
+
+.page-shamaa #enduringTransformation .shamaa-transformation-card:hover .shamaa-transformation-card-title {
+    color: #1b5336 !important;
+}
+
+/* 6. Section 6: FAQ (#shamaaFaq / .faq-section) */
+.page-shamaa #shamaaFaq,
+.page-shamaa .shamaa-page-content .faq-section {
+    background: #ffffff !important;
+}
+
+.page-shamaa #shamaaFaq .faq-pretitle,
+.page-shamaa .shamaa-page-content .faq-pretitle {
+    color: #28724d !important;
+}
+
+.page-shamaa #shamaaFaq .faq-heading .title-highlight,
+.page-shamaa .shamaa-page-content .faq-heading .title-highlight {
+    color: #28724d !important;
+}
+
+.page-shamaa #shamaaFaq .faq-item,
+.page-shamaa .shamaa-page-content .faq-item {
+    border: none !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(17, 17, 51, 0.08) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.page-shamaa #shamaaFaq .faq-item:last-child,
+.page-shamaa .shamaa-page-content .faq-item:last-child {
+    border-bottom: none !important;
+}
+
+.page-shamaa #shamaaFaq .faq-button:hover .faq-question-text,
+.page-shamaa .shamaa-page-content .faq-button:hover .faq-question-text {
+    color: #28724d !important;
+}
+
+.page-shamaa #shamaaFaq .faq-button:not(.collapsed) .faq-question-text,
+.page-shamaa .shamaa-page-content .faq-button:not(.collapsed) .faq-question-text {
+    color: #1b5336 !important;
+}
+
+.page-shamaa #shamaaFaq .faq-toggle-icon,
+.page-shamaa .shamaa-page-content .faq-toggle-icon {
+    background-color: #eef6f1 !important;
+    color: #28724d !important;
+}
+
+.page-shamaa #shamaaFaq .faq-button:hover .faq-toggle-icon,
+.page-shamaa .shamaa-page-content .faq-button:hover .faq-toggle-icon {
+    background-color: #dcece0 !important;
+}
+
+.page-shamaa #shamaaFaq .faq-button:not(.collapsed) .faq-toggle-icon,
+.page-shamaa .shamaa-page-content .faq-button:not(.collapsed) .faq-toggle-icon {
+    background-color: #28724d !important;
+    color: #ffffff !important;
+}
+
+.page-shamaa #shamaaFaq .faq-item:has(.faq-button:not(.collapsed)),
+.page-shamaa .shamaa-page-content .faq-item:has(.faq-button:not(.collapsed)) {
+    border: none !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(17, 17, 51, 0.08) !important;
+    box-shadow: none !important;
+}
+
+/* 7. Action Buttons (Pill buttons across the SHAMAA page) */
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Approach .icon-Container,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Clarity .icon-Container,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Explore .icon-Container,
+.page-shamaa .shamaa-page-content .Btn-Workshop-Card .icon-Container,
+.page-shamaa .shamaa-page-content .Btn-Card-Main .icon-Container {
+    background: linear-gradient(135deg, #28724d 0%, #1b5336 100%) !important;
+    background-color: #28724d !important;
+}
+
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Approach,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Clarity,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Explore,
+.page-shamaa .shamaa-page-content .Btn-Workshop-Card,
+.page-shamaa .shamaa-page-content .Btn-Card-Main {
+    border-color: rgba(40, 114, 77, 0.35) !important;
+}
+
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Approach:hover,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Clarity:hover,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Explore:hover,
+.page-shamaa .shamaa-page-content .Btn-Workshop-Card:hover,
+.page-shamaa .shamaa-page-content .Btn-Card-Main:hover {
+    border-color: #28724d !important;
+    box-shadow: 0 8px 22px rgba(40, 114, 77, 0.22) !important;
+}
+
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Approach:hover .text,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Clarity:hover .text,
+.page-shamaa .shamaa-page-content .Btn-Shamaa-Explore:hover .text,
+.page-shamaa .shamaa-page-content .Btn-Workshop-Card:hover .text,
+.page-shamaa .shamaa-page-content .Btn-Card-Main:hover .text {
+    color: #1b5336 !important;
+}
+
+/* ==========================================================================
+   14. SHAMAA Dedicated CTA Section ("Yoga Is for Everyone. Begin Where You Are.")
+   ========================================================================== */
+.shamaa-cta-section {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    padding: clamp(5.5rem, 8.5vw, 8rem) 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #12281d;
+    overflow: hidden;
+}
+
+.shamaa-cta-bg-wrapper {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.shamaa-cta-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
+    transform: scale(1.02);
+    transition: transform 6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.shamaa-cta-section:hover .shamaa-cta-bg-img {
+    transform: scale(1.06);
+}
+
+.shamaa-cta-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: linear-gradient(
+        to bottom,
+        rgba(10, 30, 20, 0.76) 0%,
+        rgba(12, 34, 23, 0.86) 50%,
+        rgba(10, 28, 19, 0.94) 100%
+    );
+    pointer-events: none;
+}
+
+.shamaa-cta-container {
+    z-index: 3;
+}
+
+.shamaa-cta-content {
+    max-width: 860px;
+}
+
+.shamaa-cta-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(2.3rem, 4.4vw, 3.6rem);
+    font-weight: 400;
+    line-height: 1.22;
+    color: #ffffff;
+    letter-spacing: -0.015em;
+    margin-bottom: 1.25rem;
+}
+
+.shamaa-cta-title-line {
+    display: block;
+}
+
+.shamaa-cta-title .shamaa-cta-highlight {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif) !important;
+    font-style: italic !important;
+    font-weight: 600 !important;
+    color: #6ed39b;
+    display: inline-block;
+    text-shadow: 0 2px 14px rgba(27, 83, 54, 0.5);
+}
+
+.shamaa-cta-subheading {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+    font-weight: 600;
+    line-height: 1.5;
+    color: #e4f5ec;
+    max-width: 760px;
+    letter-spacing: 0.01em;
+}
+
+.shamaa-cta-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: clamp(0.98rem, 1.15vw, 1.08rem);
+    line-height: 1.85;
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 800px;
+}
+
+.shamaa-cta-actions {
+    margin-top: 0.5rem;
+}
+
+/* Primary WhatsApp Button in CTA Section */
+.shamaa-cta-section .Btn-Shamaa-Cta-Primary {
+    background-color: #ffffff !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.9) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+}
+
+.shamaa-cta-section .Btn-Shamaa-Cta-Primary:hover {
+    border-color: #6ed39b !important;
+    box-shadow: 0 10px 28px rgba(40, 114, 77, 0.45) !important;
+}
+
+/* Secondary Action Button (Frosted Glass Pill) */
+.btn-shamaa-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    padding: 0 2rem;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #ffffff;
+    font-family: var(--brand-font-btn, 'Outfit', 'Lato', sans-serif);
+    font-size: 1.02rem;
+    font-weight: 500;
+    text-decoration: none !important;
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    cursor: pointer;
+}
+
+.btn-shamaa-cta-secondary:hover {
+    background: #28724d;
+    border-color: #6ed39b;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(40, 114, 77, 0.35);
+}
+
+.btn-shamaa-cta-secondary:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 767.98px) {
+    .shamaa-cta-section {
+        padding: 4.5rem 1.25rem;
+        min-height: auto;
+    }
+    .shamaa-cta-actions {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.85rem !important;
+    }
+    .shamaa-cta-actions .shamaa-cta-primary-btn-wrap,
+    .shamaa-cta-actions .Btn-Shamaa-Cta-Primary,
+    .shamaa-cta-actions .btn-shamaa-cta-secondary {
+        width: 100% !important;
+        justify-content: center;
+    }
+}
+
+
+
+
+
+
+
+
+

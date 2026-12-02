@@ -1,0 +1,483 @@
+/* ==========================================================================
+   Our Journey Section Component - SS Healing Rays (About Us Page)
+   Features:
+     - Center Narrative & Accordion with Strict 2-Line Headline
+     - Floating Image Left & Floating Image Right (Compact & Elevated)
+     - Interactive 4-Item Accordion with Sacred Icons (+ / - toggle)
+     - Bottom "Our Shared Vision" card with Âme Crystals & Shamaa brand chips
+   ========================================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+#ourJourney,
+#ourPurpose {
+    scroll-margin-top: 90px;
+}
+
+.journey-section {
+    position: relative;
+    padding: clamp(4.5rem, 6.5vw, 6.5rem) 0;
+    background-color: #fbf5f3;
+    width: 100%;
+    overflow: hidden;
+}
+
+.journey-container {
+    max-width: 1260px;
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 4vw, 3rem);
+}
+
+/* ==========================================================================
+   3-Part Flanked Layout (Left Float | Center Content | Right Float)
+   ========================================================================== */
+.journey-layout-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .journey-layout-grid {
+        display: grid;
+        grid-template-columns: minmax(160px, 210px) minmax(540px, 740px) minmax(160px, 210px);
+        justify-content: center;
+        align-items: center;
+        gap: clamp(1.25rem, 2.5vw, 2.75rem);
+    }
+}
+
+.journey-content-center {
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+}
+
+.journey-content-wrap {
+    width: 100%;
+}
+
+/* Floating Image Wrappers (Desktop) */
+.journey-float-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.journey-float-left-wrap {
+    justify-content: flex-end;
+}
+
+.journey-float-right-wrap {
+    justify-content: flex-start;
+}
+
+/* Floating Card Component (Edge-to-edge image, no outer white) */
+.journey-float-card {
+    position: relative;
+    width: 100%;
+    max-width: 210px;
+    background: transparent;
+    padding: 0;
+    border-radius: 22px;
+    border: none;
+    overflow: hidden;
+    box-shadow: 0 16px 36px rgba(17, 17, 51, 0.14), 0 4px 14px rgba(186, 67, 108, 0.08);
+    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 2;
+}
+
+.journey-float-left {
+    transform: rotate(-2deg);
+    animation: gentleFloatLeft 6s ease-in-out infinite alternate;
+}
+
+.journey-float-right {
+    transform: rotate(2deg);
+    animation: gentleFloatRight 6s ease-in-out infinite alternate 1.5s;
+}
+
+@keyframes gentleFloatLeft {
+    0% {
+        transform: translateY(0px) rotate(-2deg);
+    }
+    100% {
+        transform: translateY(-14px) rotate(-1deg);
+    }
+}
+
+@keyframes gentleFloatRight {
+    0% {
+        transform: translateY(0px) rotate(2deg);
+    }
+    100% {
+        transform: translateY(-14px) rotate(1deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .journey-float-left,
+    .journey-float-right {
+        animation: none;
+        transform: none;
+    }
+}
+
+.journey-float-card:hover {
+    transform: translateY(-10px) scale(1.03) !important;
+    box-shadow: 0 22px 46px rgba(186, 67, 108, 0.22), 0 6px 18px rgba(17, 17, 51, 0.12);
+}
+
+.journey-float-inner {
+    width: 100%;
+    aspect-ratio: 1 / 1.18;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #ede3df;
+}
+
+.journey-float-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.journey-float-card:hover .journey-float-img {
+    transform: scale(1.05);
+}
+
+/* Mobile Floating Images (< 992px) */
+.journey-floats-mobile {
+    margin: 1.25rem 0 1.75rem 0;
+}
+
+.journey-float-card-sm {
+    width: clamp(130px, 38vw, 155px);
+    max-width: 155px;
+    padding: 0;
+    border-radius: 18px;
+    animation: none;
+    transform: none;
+}
+
+.journey-float-card-sm .journey-float-inner {
+    border-radius: 18px;
+    aspect-ratio: 1 / 1.15;
+}
+
+/* Eyebrow Badge */
+.journey-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    background: rgba(186, 67, 108, 0.08);
+    border: 1px solid rgba(186, 67, 108, 0.18);
+    border-radius: 50px;
+}
+
+.journey-badge .badge-icon {
+    color: var(--secondary-color, #ba436c);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.journey-badge .badge-icon svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+    display: block;
+}
+
+.journey-badge .badge-text {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--secondary-color, #ba436c);
+    line-height: 1;
+}
+
+/* Main Heading - Strict 2-Line Headline */
+.journey-heading {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(1.75rem, 2.6vw, 2.75rem);
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--heading-color, #111133);
+    letter-spacing: -0.015em;
+    max-width: 100%;
+}
+
+.journey-heading .heading-line-1,
+.journey-heading .heading-line-2 {
+    display: block;
+}
+
+@media (min-width: 576px) {
+    .journey-heading .heading-line-1,
+    .journey-heading .heading-line-2 {
+        white-space: nowrap;
+    }
+}
+
+.journey-heading .title-highlight {
+    font-family: var(--brand-font-playfair, 'Playfair Display', Georgia, serif);
+    color: var(--secondary-color, #ba436c);
+}
+
+/* Lead Description */
+.journey-lead-desc {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: clamp(0.98rem, 1.05vw, 1.08rem);
+    color: #4b5563;
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+/* Accordion */
+.journey-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.journey-acc-item {
+    background: #ffffff;
+    border: 1.5px solid rgba(186, 67, 108, 0.14);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 2px 8px rgba(186, 67, 108, 0.02);
+}
+
+.journey-acc-item.is-active {
+    border-left: 4px solid var(--secondary-color, #ba436c);
+    border-color: rgba(186, 67, 108, 0.28);
+    box-shadow: 0 6px 20px rgba(186, 67, 108, 0.08);
+}
+
+.journey-acc-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    outline: none;
+}
+
+.journey-acc-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.journey-acc-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.08);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.journey-acc-icon svg {
+    display: block;
+}
+
+.journey-acc-title {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--heading-color, #111133);
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+.journey-acc-toggle {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.1);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1;
+    transition: all 0.25s ease;
+}
+
+.journey-acc-item.is-active .journey-acc-toggle {
+    background: rgba(186, 67, 108, 0.15);
+}
+
+.journey-acc-body-wrap {
+    overflow: hidden;
+    animation: journeyFadeIn 0.3s ease;
+}
+
+@keyframes journeyFadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.journey-acc-body {
+    padding: 0 20px 18px 72px;
+}
+
+.journey-acc-body p {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.95rem;
+    line-height: 1.68;
+    color: #4b5563;
+    margin: 0;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+/* ==========================================================================
+   Bottom Card: Our Shared Vision
+   ========================================================================== */
+.journey-vision-card {
+    background: #ffffff;
+    border: 1.5px solid rgba(186, 67, 108, 0.16);
+    border-radius: 22px;
+    padding: clamp(1.75rem, 3vw, 2.5rem);
+    margin-top: clamp(3rem, 5vw, 4rem);
+    box-shadow: 0 4px 20px rgba(186, 67, 108, 0.05);
+}
+
+.vision-left-col {
+    border-right: 1px solid rgba(186, 67, 108, 0.16);
+    padding-right: clamp(1.5rem, 3vw, 3rem);
+}
+
+.vision-icon-circle {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.08);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.vision-icon-circle svg {
+    display: block;
+}
+
+.vision-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: clamp(1.35rem, 1.8vw, 1.65rem);
+    color: var(--heading-color, #111133);
+    margin: 0;
+    font-weight: 400;
+}
+
+.vision-description {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.98rem;
+    line-height: 1.68;
+    color: #4b5563;
+    margin: 0;
+}
+
+.vision-cards-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-left: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+.vision-brand-link {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 18px;
+    background: #ffffff;
+    border: 1.2px solid rgba(186, 67, 108, 0.15);
+    border-radius: 16px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.vision-brand-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(186, 67, 108, 0.1);
+    border-color: rgba(186, 67, 108, 0.35);
+}
+
+.vision-brand-logo-circle {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+}
+
+.vision-brand-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.vision-brand-name {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: 1.18rem;
+    color: var(--heading-color, #111133);
+    margin: 0 0 2px 0;
+    font-weight: 400;
+}
+
+.vision-brand-tagline {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.88rem;
+    color: #64748b;
+    margin: 0;
+}
+
+@media (max-width: 991.98px) {
+    .vision-left-col {
+        border-right: none;
+        border-bottom: 1px solid rgba(186, 67, 108, 0.16);
+        padding-right: 0;
+        padding-bottom: 1.5rem;
+    }
+    .vision-cards-stack {
+        padding-left: 0;
+        padding-top: 0.5rem;
+    }
+    .journey-acc-body {
+        padding-left: 18px;
+    }
+}
