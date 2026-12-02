@@ -28,7 +28,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.22 PM.jpeg"
+                  src="/assets/workshop/Energy-Routine.jpeg"
                   alt="Energy Routine Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -84,7 +84,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.13 PM.jpeg"
+                  src="/assets/workshop/Energy-Reset.jpeg"
                   alt="Energy Reset Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -140,7 +140,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.15 PM.jpeg"
+                  src="/assets/workshop/Gratitude-Journey.jpeg"
                   alt="Gratitude Journey Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -193,7 +193,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.17 PM.jpeg"
+                  src="/assets/workshop/Breathwork.jpeg"
                   alt="Breathwork Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -249,7 +249,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.20 PM.jpeg"
+                  src="/assets/workshop/Yogic-Mind-Relaxation.jpeg"
                   alt={"Yogic & Mind Relaxation Workshop at SS Healing Rays"}
                   loading="lazy"
                 />
@@ -305,7 +305,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.29 PM.jpeg"
+                  src="/assets/workshop/Reprogram-with-meditation.jpeg"
                   alt="Reprogram with Meditation Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -361,7 +361,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.14 PM.jpeg"
+                  src="/assets/workshop/Language-of-Crystals.jpeg"
                   alt="Language of Crystals – Webinar Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -417,7 +417,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.16 PM.jpeg"
+                  src="/assets/workshop/Loving-Yourself.jpeg"
                   alt="Loving Yourself Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -473,7 +473,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.18 PM.jpeg"
+                  src="/assets/workshop/MUDRAS.jpeg"
                   alt="Mudras Workshop Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -529,7 +529,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.21 PM.jpeg"
+                  src="/assets/workshop/Align-and -Manifest.jpeg"
                   alt={"Align & Manifest Programme Workshop at SS Healing Rays"}
                   loading="lazy"
                 />
@@ -585,7 +585,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.23 PM.jpeg"
+                  src="/assets/workshop/Abundance.jpeg"
                   alt="Abundance Programme Workshop at SS Healing Rays"
                   loading="lazy"
                 />
@@ -641,7 +641,7 @@ export default function WorkshopCards() {
               {/* Top Image */}
               <div className="service-item-media">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.30 PM.jpeg"
+                  src="/assets/workshop/Colour-Meditation.jpeg"
                   alt="Colour Meditation Workshop at SS Healing Rays"
                   loading="lazy"
                 />

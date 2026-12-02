@@ -107,6 +107,11 @@
     transform: scale(1.05);
 }
 
+/* Workshop 01 – Energy Routine: keep the top of the photo in frame */
+#workshop-energy-routine .service-item-media img {
+    object-position: center top;
+}
+
 /* 5. Card Body: Heading & Description */
 .service-item-body {
     padding: 1.65rem 1.75rem 1.75rem;
