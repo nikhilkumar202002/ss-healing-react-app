@@ -11,15 +11,15 @@ export default function ShamaaWellnessAbout() {
           <div className="col-12 col-lg-6 shamaa-about-media-col">
             <div className="wellness-media-frame shamaa-sticky-frame">
               <img
-                src="/assets/product/shamaa/movement-as-medicine.jpeg"
-                alt="SHAMAA – Sthiram Sukham Asanam Mindful Yoga Sanctuary"
+                src="/assets/product/shamaa/holistic-transformation.jpeg"
+                alt="SHAMAA participants practising yoga at their own comfort – seated on a mat, on a chair and lying down"
                 className="wellness-media-img"
                 loading="lazy"
               />
             </div>
           </div>
           <div className="col-12 col-lg-6 shamaa-about-content-col">
-            <p className="wellness-pretitle">MINDFUL MOVEMENT &amp; SOMATIC HEALING</p>
+            <p className="wellness-pretitle">Holistic Transformation Program</p>
             <h2 className="wellness-heading mb-2">
               Movement as Medicine,{" "}
               <br />

@@ -5,10 +5,10 @@ export default function Footer() {
   return (
     <footer className="site-footer" id="siteFooter">
       <div className="footer-container-card">
-        {/* 3-Column Footer Layout: Logo & Brand, Quick Links, Contact Details */}
+        {/* 4-Column Footer Layout: Logo & Brand, Quick Links, Products, Contact Details */}
         <div className="row g-4 g-lg-5 justify-content-between">
           {/* 1. Logo & Brand Identity Column */}
-          <div className="col-lg-5 col-md-12 col-12 footer-col-brand">
+          <div className="col-lg-4 col-md-12 col-12 footer-col-brand">
             <div className="footer-logo-wrapper mb-3">
               <Link to="/" className="d-inline-block text-decoration-none" aria-label="SS Healing Rays Home">
                 <img src="/assets/logo/main-logo.png" alt="SS Healing Rays" className="footer-brand-logo" />
@@ -19,7 +19,7 @@ export default function Footer() {
             </p>
           </div>
           {/* 2. Quick Links Column */}
-          <div className="col-lg-3 col-md-6 col-12 ps-lg-4">
+          <div className="col-lg-3 col-md-4 col-6 ps-lg-4">
             <h6 className="footer-col-heading">Quick Links</h6>
             <ul className="footer-links">
               <li>
@@ -41,12 +41,6 @@ export default function Footer() {
                 <Link to="/workshop" className="footer-link">Workshops</Link>
               </li>
               <li>
-                <Link to="/ame-crystals" className="footer-link">Âme Crystals</Link>
-              </li>
-              <li>
-                <Link to="/shamaa" className="footer-link">SHAMAA</Link>
-              </li>
-              <li>
                 <Link to="/customersstories" className="footer-link">Client Story</Link>
               </li>
               <li>
@@ -54,8 +48,20 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-          {/* 3. Contact Details Column */}
-          <div className="col-lg-4 col-md-6 col-12">
+          {/* 3. Products Column */}
+          <div className="col-lg-2 col-md-4 col-6">
+            <h6 className="footer-col-heading">Products</h6>
+            <ul className="footer-links">
+              <li>
+                <Link to="/ame-crystals" className="footer-link">Âme Crystals</Link>
+              </li>
+              <li>
+                <Link to="/shamaa" className="footer-link">SHAMAA</Link>
+              </li>
+            </ul>
+          </div>
+          {/* 4. Contact Details Column */}
+          <div className="col-lg-3 col-md-4 col-12">
             <h6 className="footer-col-heading">Contact Details</h6>
             <ul className="footer-contact-list">
               <li className="footer-contact-item">
