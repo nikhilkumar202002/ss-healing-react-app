@@ -190,12 +190,11 @@ export default function TrainingCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Training-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"Usui Reiki & Karuna Reiki Training"}
-                    data-service-category="II. Training"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="reiki-training"
                   >
                     <span className="text">Enquire for Batches</span>
                     <span className="icon-Container">
@@ -360,12 +359,11 @@ export default function TrainingCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Training-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Crystal Therapy Training"
-                    data-service-category="II. Training"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="crystal-therapy-training"
                   >
                     <span className="text">Enquire for Batches</span>
                     <span className="icon-Container">
@@ -525,12 +523,11 @@ export default function TrainingCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Training-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Angel Therapy Training"
-                    data-service-category="II. Training"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="angel-therapy-training"
                   >
                     <span className="text">Enquire for Batches</span>
                     <span className="icon-Container">
@@ -748,12 +745,11 @@ export default function TrainingCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Training-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="EFT Training"
-                    data-service-category="II. Training"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="eft-training"
                   >
                     <span className="text">Enquire for Batches</span>
                     <span className="icon-Container">

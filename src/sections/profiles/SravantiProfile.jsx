@@ -107,6 +107,34 @@ export default function SravantiProfile() {
                   </svg>
                 </span>
               </a>
+              {" "}
+              {/* Enquiry form limited to this practitioner's services */}
+              <button
+                type="button"
+                className="Btn-Container Btn-Profile-Secondary"
+                data-bs-toggle="modal"
+                data-bs-target="#enquiryModal"
+                data-founder="sravanti"
+              >
+                <span className="text">Connect With Me</span>
+                <span className="icon-Container">
+                  <svg
+                    className="btn-arrow-svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </span>
+              </button>
             </div>
             {/*
               ==============================================================
@@ -858,10 +886,13 @@ export default function SravantiProfile() {
                     </span>
                   </a>
                   {" "}
-                  <Link
-                    to="/contact"
+                  <button
+                    type="button"
                     className="Btn-Container Btn-Profile-Sticky-Enquire"
                     title="Enquire Online"
+                    data-bs-toggle="modal"
+                    data-bs-target="#enquiryModal"
+                    data-founder="sravanti"
                   >
                     <span className="text">Enquire Online</span>
                     <span className="icon-Container">
@@ -881,7 +912,7 @@ export default function SravantiProfile() {
                         <polyline points="7 7 17 7 17 17"></polyline>
                       </svg>
                     </span>
-                  </Link>
+                  </button>
                 </div>
               </div>
             </div>

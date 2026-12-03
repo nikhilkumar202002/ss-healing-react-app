@@ -1,4 +1,3 @@
-import ServiceBookingModal from '@/components/modals/ServiceBookingModal';
 import ShamaaBanner from '@/sections/shamaa/ShamaaBanner';
 import ShamaaCta from '@/sections/shamaa/ShamaaCta';
 import ShamaaEnduringTransformation from '@/sections/shamaa/ShamaaEnduringTransformation';
@@ -34,7 +33,6 @@ export default function ShamaaPage() {
         */}
         <ShamaaCta />
       </main>
-      <ServiceBookingModal />
     </>
   );
 }

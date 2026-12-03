@@ -1,14 +1,4 @@
-/**
- * Page behaviours ported from the PHP site's JavaScript:
- *   assets/js/banner.js, services.js, cta-banner.js, counter.js, header.js
- *   + the inline <script> blocks in serviceform.php, productenquiryform.php,
- *     aboutusbanner.php, aboutusourjourney.php, amestories.php, shamaa.php,
- *     customersstories.php
- *
- * Each init function looks for its section on the current page, wires it up, and
- * returns a cleanup function. Layout.jsx runs them after every page change, so they
- * work exactly like the original scripts did on a full page load.
- */
+
 import Swiper from 'swiper/bundle';
 import { Modal, Offcanvas } from 'bootstrap';
 
@@ -427,83 +417,8 @@ function initCustomerStories() {
   };
 }
 
-/* ----------------------------------------------------- common/serviceform.php */
-function initServiceModal() {
-  const modalElem = document.getElementById('serviceBookingModal');
-  if (!modalElem) return noop;
-
-  function selectServiceOption(title) {
-    const serviceSelect = modalElem.querySelector('#serviceModalSelect');
-    if (!serviceSelect || !title) return;
-
-    const rawTitle = title.trim();
-    const tempDiv = document.createElement('div');
-    tempDiv.innerHTML = rawTitle;
-    const cleanTitle = tempDiv.textContent || tempDiv.innerText || rawTitle;
-    const titleNorm = cleanTitle.toLowerCase().replace(/[^a-z0-9]/g, '');
-    const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-    const options = Array.from(serviceSelect.options);
-    let matchedIndex = -1;
-
-    // 1. Exact match on value or visible text
-    matchedIndex = options.findIndex(
-      (opt) =>
-        opt.value.trim().toLowerCase() === cleanTitle.toLowerCase() ||
-        opt.text.trim().toLowerCase() === cleanTitle.toLowerCase()
-    );
-    // 2. Normalized alphanumeric match
-    if (matchedIndex === -1) {
-      matchedIndex = options.findIndex((opt) => norm(opt.value) === titleNorm || norm(opt.text) === titleNorm);
-    }
-    // 3. Substring match
-    if (matchedIndex === -1 && titleNorm.length >= 4) {
-      matchedIndex = options.findIndex((opt) => {
-        const v = norm(opt.value);
-        const t = norm(opt.text);
-        return v.indexOf(titleNorm) !== -1 || titleNorm.indexOf(v) !== -1 || t.indexOf(titleNorm) !== -1 || titleNorm.indexOf(t) !== -1;
-      });
-    }
-
-    if (matchedIndex !== -1) {
-      serviceSelect.selectedIndex = matchedIndex;
-    } else if (cleanTitle && cleanTitle !== 'Selected Offering') {
-      const newOpt = new Option(cleanTitle, cleanTitle, true, true);
-      serviceSelect.add(newOpt);
-      serviceSelect.value = cleanTitle;
-    }
-  }
-
-  const onShow = (event) => {
-    const button = event.relatedTarget;
-    if (!button) return;
-    const title = button.getAttribute('data-service-title') || button.getAttribute('data-title') || '';
-    const category = button.getAttribute('data-service-category') || button.getAttribute('data-category') || '';
-    const categoryInput = modalElem.querySelector('#serviceModalCategoryInput');
-    if (categoryInput && category) categoryInput.value = category;
-    if (title) selectServiceOption(title);
-  };
-  modalElem.addEventListener('show.bs.modal', onShow);
-
-  // Global helper for opening the modal programmatically
-  window.openServiceModal = (serviceTitle, serviceCategory) => {
-    const categoryInput = modalElem.querySelector('#serviceModalCategoryInput');
-    if (categoryInput && serviceCategory) categoryInput.value = serviceCategory;
-    if (serviceTitle) selectServiceOption(serviceTitle);
-    Modal.getOrCreateInstance(modalElem).show();
-  };
-
-  // ?service=… / ?training=… / ?course=… / ?workshop=… opens the modal pre-selected
-  const urlParams = new URLSearchParams(window.location.search);
-  const autoItem =
-    urlParams.get('service') || urlParams.get('training') || urlParams.get('course') || urlParams.get('workshop');
-  const t = autoItem ? setTimeout(() => window.openServiceModal(autoItem, 'Pre-selected Booking'), 500) : null;
-
-  return () => {
-    clearTimeout(t);
-    modalElem.removeEventListener('show.bs.modal', onShow);
-    delete window.openServiceModal;
-  };
-}
+/* Service enquiries: the React enquiry modal (src/components/enquiry/EnquiryModal.jsx)
+   replaced common/serviceform.php, including its ?service=… auto-open. */
 
 /* ----------------------------------------------- common/productenquiryform.php */
 function initProductEnquiryForm() {
@@ -582,7 +497,6 @@ const PAGE_BEHAVIORS = [
   initAmeTestimonials,
   initShamaaPractices,
   initCustomerStories,
-  initServiceModal,
   initProductEnquiryForm,
 ];
 

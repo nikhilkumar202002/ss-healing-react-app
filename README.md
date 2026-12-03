@@ -69,11 +69,71 @@ Unknown URLs show the homepage, as `router.php` did.
 
 ## Things to know
 
-* **Forms**: the PHP forms posted back to the page, but nothing on the server
-  processed them, so nothing was ever sent. The React forms keep the same behaviour
-  (no reload, the form clears). Connect them to email, WhatsApp or an API in
-  `src/lib/forms.js`.
+* **Forms**: the customer enquiry form (Contact page, home page, service cards, profile
+  pages) is connected to the Laravel API – see *Enquiry form* below. The Âme Crystals /
+  SHAMAA product enquiry modal still only clears itself (`src/lib/forms.js`): products are
+  not part of the API catalogue yet.
 * **Editing content**: text and images are in the files under `src/sections/…`.
   Header menu items, phone numbers and page titles are in `src/config/site.js`.
 * The SHAMAA page included the booking popup twice in PHP (duplicate IDs). The React
   version renders it once.
+
+## Enquiry form (Laravel API)
+
+### API base URL
+
+| Command | Source | Value |
+|---------|--------|-------|
+| `npm run dev` | `.env.development` | `/api/v1`, proxied by Vite to `VITE_API_PROXY_TARGET` (`http://127.0.0.1:8000`) |
+| `npm run build` | `.env.production.local` or the CI/hosting environment | e.g. `https://api.sshealingrays.com/api/v1` |
+
+Copy `.env.example` to `.env.production.local` and set `VITE_API_BASE_URL` before building.
+The development URL is never compiled into a production build; if the variable is missing the
+build prints a warning and the form shows "temporarily unavailable". The production website
+origin must be listed in the Laravel `CORS_WEBSITE_ORIGINS`.
+
+Optional variables: `VITE_FOUNDER_ID_SREEPARVATHY`, `VITE_FOUNDER_ID_SRAVANTI` (otherwise
+looked up from `GET /public/founders` by name), `VITE_ENQUIRY_HONEYPOT_FIELD` (must match
+`SSR_PUBLIC_ENQUIRY_HONEYPOT`), `VITE_PRIVACY_POLICY_URL` (link under the consent checkbox).
+
+### Using the form
+
+```jsx
+<EnquiryForm displayMode="page" />                         // full page (Contact)
+<EnquiryForm displayMode="section" />                      // embedded section (home)
+<EnquiryForm defaultServiceSlug="reiki-healing" lockService />
+<EnquiryForm founder="sravanti" />                         // only that practitioner's services
+```
+
+| Prop | Purpose |
+|------|---------|
+| `displayMode` | `page`, `section` (default) or `modal` |
+| `heading`, `description`, `eyebrow`, `headingLevel`, `headingId` | Header content / semantics |
+| `defaultCategoryId` | Preselect a category |
+| `defaultServiceId` / `defaultServiceSlug` | Preselect a service (slug uses `GET /public/services/{slug}`) |
+| `lockService` | Keep the preselected category and service fixed |
+| `preferredFounderId` / `founder` | Limit to a practitioner's services (`?founder_id=`) and preselect them |
+| `originPage` | Override `origin_page` (default: current path, without query string) |
+
+**Modal** – one global `#enquiryModal` lives in `Layout`. Open it from any button or link:
+
+```html
+<a href="#enquiryModal" data-bs-toggle="modal" data-bs-target="#enquiryModal"
+   data-service-slug="therapeutic-yoga">Enquire Now</a>
+<button data-bs-toggle="modal" data-bs-target="#enquiryModal" data-founder="sravanti">Connect With Me</button>
+```
+
+Also supported: `data-category-id`, `data-service-id`, `data-founder-id`, `data-lock-service="true"`,
+`openEnquiryModal({...})` from `src/lib/enquiryModal.js`, and links such as
+`/services?enquire=therapeutic-yoga` (campaign landing links; `?service=`, `?training=`,
+`?course=`, `?workshop=` work too when the value is a service slug).
+
+Service slugs come from the Laravel `ServiceCatalogueSeeder`. If a slug is renamed there,
+update the matching `data-service-slug` in `src/sections/*/…Cards.jsx`; an unknown slug opens
+the normal form with a short notice.
+
+**Campaigns** – `utm_source`, `utm_medium` and `utm_campaign` are read from the URL and kept
+in memory while the visitor browses (no cookies or storage), then sent with the enquiry.
+
+Files: `src/components/enquiry/*`, `src/lib/api/*`, `src/lib/attribution.js`,
+`src/lib/enquiryModal.js`, `src/config/api.js`, `src/config/enquiry.js`, `src/styles/enquiry.css`.

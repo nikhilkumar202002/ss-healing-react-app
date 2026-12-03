@@ -75,12 +75,11 @@ export default function CourseCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Training-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"SPANDAN – A Personal Transformation & Conscious Living Journey"}
-                    data-service-category="III. Courses on Wellness"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="spandan"
                   >
                     <span className="text">Enquire for Programme</span>
                     <span className="icon-Container">
@@ -153,12 +152,11 @@ export default function CourseCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Training-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"CHETAN – A Holistic Healing & Transformation Journey"}
-                    data-service-category="III. Courses on Wellness"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="chetan"
                   >
                     <span className="text">Enquire for Programme</span>
                     <span className="icon-Container">

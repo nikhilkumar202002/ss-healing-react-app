@@ -12,6 +12,8 @@ export const PHONE_1 = { label: '+91 90006 06792', tel: '+919000606792' };
 export const PHONE_2 = { label: '+91 99660 10981', tel: '+919966010981' };
 
 export const WHATSAPP_MAIN = 'https://wa.me/919000606792';
+export const CONTACT_EMAIL = 'sshealingrays@gmail.com';
+export const CONTACT_LOCATION = 'Hyderabad, India';
 
 export const NAV_ITEMS = [
   { key: 'home', label: 'Home', url: '/' },
@@ -81,7 +83,7 @@ export const PAGES = {
       'Inspired by the French word âme (soul), Âme Crystals brings together authentic, intention-charged natural crystals and sacred stones from Mother Earth.',
     currentPage: 'ame-crystals',
     ctaText: 'Book Consultation',
-    ctaUrl: '#bookingModal',
+    ctaUrl: '#enquiryModal',
   },
   contact: {
     paths: ['/contact'],

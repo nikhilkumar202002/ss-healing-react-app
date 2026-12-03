@@ -58,9 +58,8 @@ export default function ShamaaCta() {
               type="button"
               className="btn-shamaa-cta-secondary"
               data-bs-toggle="modal"
-              data-bs-target="#bookingModal"
-              data-service-title="SHAMAA Therapeutic Yoga"
-              data-service-category="SHAMAA Wellness"
+              data-bs-target="#enquiryModal"
+              data-service-slug="therapeutic-yoga"
               title="Send an Enquiry"
             >
               <i className="bi bi-chat-square-text me-2" aria-hidden="true"></i>

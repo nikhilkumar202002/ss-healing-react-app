@@ -6,12 +6,16 @@ import { useLocation } from 'react-router-dom';
 import Preloader from '@/components/Preloader';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import BookingModal from '@/components/modals/BookingModal';
+import EnquiryModal from '@/components/enquiry/EnquiryModal';
 import ProductEnquiryModal from '@/components/modals/ProductEnquiryModal';
 import { initPageBehaviors, initGlobalBehaviors, closeOverlays, scrollToHash } from '@/lib/pageBehaviors';
+import { captureUtm } from '@/lib/attribution';
 
 export default function Layout({ page, children }) {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, search } = useLocation();
+
+  // Campaign attribution (utm_*) for enquiries, kept in memory only
+  useEffect(() => captureUtm(search), [search]);
 
   // <title>, <meta name="description"> and <body class="page-…"> (were set by header.php)
   useEffect(() => {
@@ -55,8 +59,8 @@ export default function Layout({ page, children }) {
       <Header currentPage={page.currentPage} ctaText={page.ctaText} ctaUrl={page.ctaUrl} />
       {children}
       <Footer />
-      {/* Global Popup Booking Form Modal (Hero Banner and site-wide booking buttons) */}
-      <BookingModal />
+      {/* Site-wide enquiry modal (#enquiryModal): service cards, profile CTAs, ?enquire=<slug> links */}
+      <EnquiryModal />
       {/* Product Enquiry Modal (Product Banners & Category Cards) */}
       <ProductEnquiryModal />
     </>

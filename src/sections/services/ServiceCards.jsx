@@ -41,12 +41,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Reiki Healing"
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="reiki-healing"
                     aria-label="Enquire about Reiki Healing"
                   >
                     <span className="text">Enquire Now</span>
@@ -97,12 +96,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"Crystal Healing & Crystal Spa"}
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="crystal-healing"
                     aria-label={"Enquire about Crystal Healing & Crystal Spa"}
                   >
                     <span className="text">Enquire Now</span>
@@ -153,12 +151,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Angel Healing"
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="angel-healing"
                     aria-label="Enquire about Angel Healing"
                   >
                     <span className="text">Enquire Now</span>
@@ -209,12 +206,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Energy Healing"
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="energy-healing"
                     aria-label="Enquire about Energy Healing"
                   >
                     <span className="text">Enquire Now</span>
@@ -265,12 +261,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="EFT – Emotional Freedom Techniques"
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="eft-healing"
                     aria-label="Enquire about EFT – Emotional Freedom Techniques"
                   >
                     <span className="text">Enquire Now</span>
@@ -321,12 +316,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"Counselling & Personal Guidance"}
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="counselling"
                     aria-label={"Enquire about Counselling & Personal Guidance"}
                   >
                     <span className="text">Enquire Now</span>
@@ -377,12 +371,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Trauma-Informed Support"
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="trauma-healing"
                     aria-label="Enquire about Trauma-Informed Support"
                   >
                     <span className="text">Enquire Now</span>
@@ -433,12 +426,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Personal Transformation Healing"
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="personal-transformation-healing"
                     aria-label="Enquire about Personal Transformation Healing"
                   >
                     <span className="text">Enquire Now</span>
@@ -489,12 +481,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"Guided Meditation & Alpha Meditation"}
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="meditations"
                     aria-label={"Enquire about Guided Meditation & Alpha Meditation"}
                   >
                     <span className="text">Enquire Now</span>
@@ -545,12 +536,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Tarot Reading"
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="tarot-card-reading"
                     aria-label="Enquire about Tarot Reading"
                   >
                     <span className="text">Enquire Now</span>
@@ -601,12 +591,11 @@ export default function ServiceCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"Therapeutic Yoga & Yoga-Based Healing"}
-                    data-service-category="I. Healings"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="therapeutic-yoga"
                     aria-label={"Enquire about Therapeutic Yoga & Yoga-Based Healing"}
                   >
                     <span className="text">Enquire Now</span>

@@ -35,11 +35,11 @@ export default function AmeCta() {
           {/* CTA Action Button */}
           <div className="ame-cta-action d-flex justify-content-center pt-2">
             <a
-              href="#bookingModal"
+              href="#enquiryModal"
               className="Btn-Container Btn-Ame-Cta"
               style={{ "--btn-bg": "#ffffff", "--btn-icon-bg": "var(--primary-color, #82387a)", "--btn-text-color": "var(--heading-color, #111133)", "--btn-icon-color": "#ffffff" }}
               data-bs-toggle="modal"
-              data-bs-target="#bookingModal"
+              data-bs-target="#enquiryModal"
               data-service-title="Free 15-Min Crystal Consultation"
               data-service-category="Âme Crystals"
               aria-label="Avail 15 minute Crystal Consultation worth Rs.399/- for FREE on every purchase"

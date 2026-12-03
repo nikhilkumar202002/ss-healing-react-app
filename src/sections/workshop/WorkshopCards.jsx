@@ -45,12 +45,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Energy Routine"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="energy-routine-workshop"
                     aria-label="Enquire about Energy Routine Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -101,12 +100,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Energy Reset"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="energy-reset-workshop"
                     aria-label="Enquire about Energy Reset Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -157,12 +155,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Gratitude Journey"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="gratitude-workshop"
                     aria-label="Enquire about Gratitude Journey Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -210,12 +207,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Breathwork"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="breath-work-workshop"
                     aria-label="Enquire about Breathwork Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -266,12 +262,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"Yogic & Mind Relaxation"}
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="relaxation-workshop"
                     aria-label={"Enquire about Yogic & Mind Relaxation Workshop"}
                   >
                     <span className="text">Enquire Now</span>
@@ -322,12 +317,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Reprogram with Meditation"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="reprogram-with-meditation-workshop"
                     aria-label="Enquire about Reprogram with Meditation Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -378,12 +372,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Language of Crystals – Webinar"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="language-of-crystals-workshop"
                     aria-label="Enquire about Language of Crystals – Webinar Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -434,12 +427,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Loving Yourself"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="loving-yourself-workshop"
                     aria-label="Enquire about Loving Yourself Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -490,12 +482,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Mudras Workshop"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="mudras-workshop"
                     aria-label="Enquire about Mudras Workshop Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -546,12 +537,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title={"Align & Manifest Programme"}
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="money-manifestation-workshop"
                     aria-label={"Enquire about Align & Manifest Programme Workshop"}
                   >
                     <span className="text">Enquire Now</span>
@@ -602,12 +592,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Abundance Programme"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="abundance-program-workshop"
                     aria-label="Enquire about Abundance Programme Workshop"
                   >
                     <span className="text">Enquire Now</span>
@@ -658,12 +647,11 @@ export default function WorkshopCards() {
                 {/* Main Reusable Button Component from common/button.php */}
                 <div className="service-item-actions workshop-item-actions">
                   <a
-                    href="#serviceBookingModal"
+                    href="#enquiryModal"
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
-                    data-bs-target="#serviceBookingModal"
-                    data-service-title="Colour Meditation"
-                    data-service-category="IV. Workshops"
+                    data-bs-target="#enquiryModal"
+                    data-service-slug="colour-meditation-workshop"
                     aria-label="Enquire about Colour Meditation Workshop"
                   >
                     <span className="text">Enquire Now</span>

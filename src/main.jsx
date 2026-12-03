@@ -43,6 +43,8 @@ import '@/styles/storiesbanner.css';
 import '@/styles/footer.css';
 /* Styles that were inline <style> blocks inside PHP partials */
 import '@/styles/extracted-inline.css';
+/* Customer enquiry form + contact page layout */
+import '@/styles/enquiry.css';
 
 import App from '@/App';
 

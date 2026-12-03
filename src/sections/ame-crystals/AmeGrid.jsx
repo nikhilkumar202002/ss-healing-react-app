@@ -43,7 +43,7 @@ export default function AmeGrid() {
               <div className="ame-grid-actions pt-2">
                 <div className="crystal-primary-btn-wrap d-inline-block">
                   <a
-                    href="#bookingModal"
+                    href="#productEnquiryModal"
                     className="Btn-Container Btn-Crystal-Primary"
                     data-bs-toggle="modal"
                     data-bs-target="#productEnquiryModal"
