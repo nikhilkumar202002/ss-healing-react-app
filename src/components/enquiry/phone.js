@@ -19,10 +19,10 @@ export function buildInternationalNumber(iso, national) {
   return `+${country.dial}${digits}`;
 }
 
-/** Error message, or '' when valid. */
-export function validateWhatsappNumber(iso, national) {
+/** Error message, or '' when valid. An empty optional number is valid. */
+export function validatePhoneNumber(iso, national, { required = true, label = 'WhatsApp number' } = {}) {
   const raw = String(national || '').trim();
-  if (!raw) return 'Please enter your WhatsApp number.';
+  if (!raw) return required ? `Please enter your ${label}.` : '';
   if (!ALLOWED.test(raw)) return 'Please use digits only (spaces and dashes are fine).';
 
   const full = buildInternationalNumber(iso, raw);
@@ -34,7 +34,7 @@ export function validateWhatsappNumber(iso, national) {
     return '';
   }
   if (totalDigits < ENQUIRY_LIMITS.phoneMinDigits || totalDigits > ENQUIRY_LIMITS.phoneMaxDigits) {
-    return 'Please enter a valid WhatsApp number, including the area or mobile code.';
+    return `Please enter a valid ${label}, including the area or mobile code.`;
   }
   return '';
 }

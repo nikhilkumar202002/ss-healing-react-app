@@ -1,19 +1,19 @@
 import { ENQUIRY_LIMITS } from '@/config/enquiry';
-import { validateWhatsappNumber } from '@/components/enquiry/phone';
+import { validatePhoneNumber } from '@/components/enquiry/phone';
 
 // Pragmatic check; Laravel's email:rfc rule remains the source of truth.
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const LINK = /(https?:\/\/|www\.)/gi;
 
 /** Field order, used to focus the first invalid field. */
-export const FIELD_ORDER = ['name', 'email', 'phone', 'location', 'category', 'service', 'founder', 'message', 'consent'];
+export const FIELD_ORDER = ['name', 'email', 'location', 'phone', 'callPhone', 'category', 'service', 'founder', 'message', 'consent'];
 
 /** Laravel error keys → form fields. */
 export const SERVER_FIELD_MAP = {
   name: 'name',
   email: 'email',
   whatsapp_number: 'phone',
-  phone: 'phone',
+  phone: 'callPhone',
   location: 'location',
   service_id: 'service',
   preferred_founder_id: 'founder',
@@ -37,8 +37,11 @@ export function validateEnquiry(values, { service, founderFieldVisible }) {
   const email = values.email.trim();
   if (email && (!EMAIL.test(email) || email.length > L.email)) errors.email = 'Please enter a valid email address, e.g. name@example.com.';
 
-  const phoneError = validateWhatsappNumber(values.country, values.phone);
+  const phoneError = validatePhoneNumber(values.country, values.phone);
   if (phoneError) errors.phone = phoneError;
+
+  const callPhoneError = validatePhoneNumber(values.callCountry, values.callPhone, { required: false, label: 'phone number' });
+  if (callPhoneError) errors.callPhone = callPhoneError;
 
   if (values.location.trim().length > L.location) errors.location = `Please keep this under ${L.location} characters.`;
 

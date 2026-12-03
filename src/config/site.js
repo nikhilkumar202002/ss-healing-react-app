@@ -101,7 +101,7 @@ export const PAGES = {
       'Deepen your spiritual awareness and master sacred wellness wisdom through Spandan and Chetan courses at SS Healing Rays.',
     currentPage: 'courses',
     ctaText: 'Enquire Now',
-    ctaUrl: '/contact',
+    ctaUrl: '#enquiryModal',
   },
   stories: {
     paths: ['/customersstories', '/customer-stories', '/customerstories'],
@@ -119,7 +119,7 @@ export const PAGES = {
       'Experience transformative energy healing, Reiki, EFT, trauma recovery, and certified holistic training sessions.',
     currentPage: 'services',
     ctaText: 'Book Your Spot',
-    ctaUrl: '/contact',
+    ctaUrl: '#enquiryModal',
   },
   shamaa: {
     paths: ['/shamaa', '/shamaa-wellness', '/wellness'],
@@ -158,7 +158,7 @@ export const PAGES = {
       'Empowering certified courses and training programs in Reiki, Crystal Healing, Angel Therapy, and Energy Healing at SS Healing Rays.',
     currentPage: 'training',
     ctaText: 'Enquire Now',
-    ctaUrl: '/contact',
+    ctaUrl: '#enquiryModal',
   },
   workshop: {
     paths: ['/workshop', '/workshops'],
@@ -167,6 +167,6 @@ export const PAGES = {
       'Immerse in sacred healing circles, breathwork sessions, energy routine, mudras, and abundance workshops at SS Healing Rays.',
     currentPage: 'workshop',
     ctaText: 'Enquire Now',
-    ctaUrl: '/contact',
+    ctaUrl: '#enquiryModal',
   },
 };

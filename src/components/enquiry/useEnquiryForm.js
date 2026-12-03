@@ -34,6 +34,8 @@ const blankValues = () => ({
   email: '',
   country: DEFAULT_COUNTRY,
   phone: '',
+  callCountry: DEFAULT_COUNTRY,
+  callPhone: '',
   location: '',
   categoryId: '',
   serviceId: '',
@@ -44,7 +46,7 @@ const blankValues = () => ({
 });
 
 /** values key → error key */
-const ERROR_KEY = { country: 'phone', categoryId: 'category', serviceId: 'service', founderId: 'founder' };
+const ERROR_KEY = { country: 'phone', callCountry: 'callPhone', categoryId: 'category', serviceId: 'service', founderId: 'founder' };
 const errorKeyFor = (field) => ERROR_KEY[field] || field;
 
 const sameId = (a, b) => a !== null && a !== undefined && a !== '' && String(a) === String(b);
@@ -319,6 +321,8 @@ export function useEnquiryForm(options = {}) {
       origin_page: originPage ? sanitizeOriginPage(originPage) : currentOriginPage(),
       ...getUtm(),
     };
+    const callPhone = buildInternationalNumber(values.callCountry, values.callPhone);
+    if (callPhone) payload.phone = callPhone;
     const email = values.email.trim();
     const location = values.location.trim();
     const message = values.message.trim();

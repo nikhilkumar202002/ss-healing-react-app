@@ -28,8 +28,6 @@ const DEFAULT_HEADING = (
     Begin Your <span className="ssr-enquiry__title-highlight">Wellness Journey</span>
   </>
 );
-const DEFAULT_DESCRIPTION =
-  'Take the first step towards healing, balance and personal transformation. Share your interests with us, and our team will guide you towards the right wellness experience.';
 
 export default function EnquiryForm(props) {
   // "Submit Another Enquiry" remounts the form with a clean state.
@@ -84,11 +82,57 @@ function LoadProblem({ message, onRetry }) {
   );
 }
 
+function PhoneField({ id, countryId, label, name, placeholder, required, country, onCountryChange, className, error, inputProps }) {
+  const selected = findCountry(country);
+  return (
+    <div className={className}>
+      <Label htmlFor={id} required={required} optional={!required}>
+        {label}
+      </Label>
+      <div className="ssr-enquiry__phone">
+        <div className="ssr-enquiry__country">
+          <span className="ssr-enquiry__country-display" aria-hidden="true">
+            {selected.iso} +{selected.dial}
+            <i className="bi bi-chevron-down"></i>
+          </span>
+          <select
+            id={countryId}
+            className="ssr-enquiry__country-select"
+            aria-label={`${label} country code`}
+            autoComplete="tel-country-code"
+            value={country}
+            onChange={(e) => onCountryChange(e.target.value)}
+          >
+            {COUNTRY_CODES.map((c) => (
+              <option key={c.iso} value={c.iso}>
+                {c.name} (+{c.dial})
+              </option>
+            ))}
+          </select>
+        </div>
+        <input
+          id={id}
+          className="ssr-enquiry__control"
+          type="tel"
+          name={name}
+          inputMode="tel"
+          autoComplete="tel-national"
+          placeholder={placeholder}
+          maxLength={24}
+          required={required}
+          {...inputProps}
+        />
+      </div>
+      <FieldError id={`${id}-error`} message={error} />
+    </div>
+  );
+}
+
 function EnquiryFormBody({
   displayMode = 'section',
   eyebrow = 'CONNECT WITH US',
   heading = DEFAULT_HEADING,
-  description = DEFAULT_DESCRIPTION,
+  description = '',
   headingLevel = 2,
   headingId,
   className = '',
@@ -127,7 +171,6 @@ function EnquiryFormBody({
 
   const submitting = submission.status === 'submitting';
   const succeeded = submission.status === 'success';
-  const country = findCountry(values.country);
 
   useEffect(() => {
     if (focusOnMount) document.getElementById(fid('name'))?.focus();
@@ -257,10 +300,6 @@ function EnquiryFormBody({
       </header>
 
       <form className="ssr-enquiry__form" noValidate onSubmit={onSubmit} aria-labelledby={titleId} aria-busy={submitting}>
-        <p className="ssr-enquiry__required-note">
-          Fields marked <span className="ssr-enquiry__req">*</span> are required.
-        </p>
-
         {notice && (
           <p className="ssr-enquiry__notice" role="status">
             <i className="bi bi-info-circle" aria-hidden="true"></i> {notice}
@@ -269,7 +308,7 @@ function EnquiryFormBody({
 
         <div className="ssr-enquiry__grid">
           {/* Full Name */}
-          <div className={fieldClass('name')}>
+          <div className={fieldClass('name', true)}>
             <Label htmlFor={fid('name')} required>
               Full Name
             </Label>
@@ -308,52 +347,6 @@ function EnquiryFormBody({
             <FieldError id={fid('email-error')} message={err('email')} />
           </div>
 
-          {/* WhatsApp number with country code */}
-          <div className={fieldClass('phone')}>
-            <Label htmlFor={fid('phone')} required>
-              WhatsApp Number
-            </Label>
-            <div className="ssr-enquiry__phone">
-              <div className="ssr-enquiry__country">
-                <span className="ssr-enquiry__country-display" aria-hidden="true">
-                  {country.iso} +{country.dial}
-                  <i className="bi bi-chevron-down"></i>
-                </span>
-                <select
-                  id={fid('country')}
-                  className="ssr-enquiry__country-select"
-                  aria-label="Country code"
-                  autoComplete="tel-country-code"
-                  value={values.country}
-                  onChange={(e) => setField('country', e.target.value)}
-                >
-                  {COUNTRY_CODES.map((c) => (
-                    <option key={c.iso} value={c.iso}>
-                      {c.name} (+{c.dial})
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <input
-                id={fid('phone')}
-                className="ssr-enquiry__control"
-                type="tel"
-                name="whatsapp_number"
-                inputMode="tel"
-                autoComplete="tel-national"
-                placeholder="WhatsApp number"
-                maxLength={24}
-                required
-                {...text('phone')}
-                {...invalidProps('phone', fid('phone-hint'))}
-              />
-            </div>
-            <p id={fid('phone-hint')} className="ssr-enquiry__hint">
-              Choose your country code, or type the full number starting with +.
-            </p>
-            <FieldError id={fid('phone-error')} message={err('phone')} />
-          </div>
-
           {/* Location */}
           <div className={fieldClass('location')}>
             <Label htmlFor={fid('location')} optional>
@@ -372,6 +365,35 @@ function EnquiryFormBody({
             />
             <FieldError id={fid('location-error')} message={err('location')} />
           </div>
+
+          {/* WhatsApp number (required) */}
+          <PhoneField
+            id={fid('phone')}
+            countryId={fid('country')}
+            label="WhatsApp Number"
+            name="whatsapp_number"
+            placeholder="WhatsApp number"
+            required
+            country={values.country}
+            onCountryChange={(v) => setField('country', v)}
+            className={fieldClass('phone')}
+            error={err('phone')}
+            inputProps={{ ...text('phone'), ...invalidProps('phone') }}
+          />
+
+          {/* Phone number (optional) */}
+          <PhoneField
+            id={fid('callPhone')}
+            countryId={fid('callCountry')}
+            label="Phone Number"
+            name="phone"
+            placeholder="Phone number"
+            country={values.callCountry}
+            onCountryChange={(v) => setField('callCountry', v)}
+            className={fieldClass('callPhone')}
+            error={err('callPhone')}
+            inputProps={{ ...text('callPhone'), ...invalidProps('callPhone') }}
+          />
 
           {/* Service category (filters services; not submitted) */}
           <div className={fieldClass('category')}>
@@ -489,11 +511,8 @@ function EnquiryFormBody({
               placeholder="Tell us briefly what you are looking for."
               maxLength={ENQUIRY_LIMITS.message}
               {...text('message')}
-              {...invalidProps('message', fid('message-hint'))}
+              {...invalidProps('message')}
             />
-            <p id={fid('message-hint')} className="ssr-enquiry__hint">
-              Please don’t include medical records, diagnoses or other sensitive health details.
-            </p>
             <FieldError id={fid('message-error')} message={err('message')} />
           </div>
 
@@ -569,10 +588,6 @@ function EnquiryFormBody({
                 </>
               )}
             </button>
-            <p className="ssr-enquiry__privacy">
-              <i className="bi bi-shield-check" aria-hidden="true"></i>
-              <span>Your information will be handled with care and used to respond to your enquiry.</span>
-            </p>
           </div>
         </div>
       </form>

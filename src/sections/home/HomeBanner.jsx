@@ -57,13 +57,16 @@ export default function HomeBanner() {
                   </span>
                 </a>
                 {" "}
-                {/* Secondary Ghost CTA Button */}
+                {/* Secondary Ghost CTA Button: opens the site-wide enquiry modal */}
                 <a
-                  href="tel:+919000606792"
+                  href="#enquiryModal"
                   className="Btn-Container Btn-Banner-Ghost"
-                  title="Call +91 90006 06792"
+                  title="Enquire Now"
+                  role="button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#enquiryModal"
                 >
-                  <span className="text">Book Clarity Call</span>
+                  <span className="text">Enquire Now</span>
                   <span className="icon-Container">
                     <svg
                       className="btn-arrow-svg"
