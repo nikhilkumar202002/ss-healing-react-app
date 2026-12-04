@@ -34,3 +34,6 @@ public/assets/
 *.7z
 *.tar
 *.gz
+
+# Local env overrides
+*.local
