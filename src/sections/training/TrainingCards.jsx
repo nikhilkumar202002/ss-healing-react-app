@@ -1,4 +1,3 @@
-// Converted from training/trainingcards.php
 export default function TrainingCards() {
   return (
     <section
@@ -7,7 +6,6 @@ export default function TrainingCards() {
       aria-label="Certified Holistic Training Programs"
     >
       <div className="container">
-        {/* Section Header */}
         <div className="training-section-header text-center">
           <h2 className="training-section-title">
             Certified{" "}
@@ -17,10 +15,8 @@ export default function TrainingCards() {
             Deepen your calling with authentic, certified curriculum led by experienced master mentors. Each program blends sacred initiations, practical hands-on hours, comprehensive study materials, and recognized practitioner credentials.
           </p>
         </div>
-        {/* Alternating 4-Row Programs Grid */}
         <div className="training-programs-list">
           <article className="row align-items-stretch training-program-row " id="program-reiki">
-            {/* Image Column */}
             <div className="col-12 col-lg-6 mb-4 mb-lg-0 d-flex flex-column">
               <div className="training-image-card">
                 <div className="training-image-wrap">
@@ -33,18 +29,14 @@ export default function TrainingCards() {
                 </div>
               </div>
             </div>
-            {/* Content Column */}
             <div className="col-12 col-lg-6 d-flex flex-column justify-content-center">
               <div className="training-content-card">
-                {/* Title */}
                 <h3 className="training-card-title">Usui Reiki &amp; Karuna Reiki Training</h3>
-                {/* Description */}
                 <div className="training-card-desc">
                   <p>
                     Progressive training from foundational to advanced Usui Reiki and Karuna Reiki, combining Reiki principles with practical techniques for self-healing, energy balancing and professional healing practice.
                   </p>
                 </div>
-                {/* Key Highlights / Feature List */}
                 <h4 className="training-highlights-title">What You Will Learn</h4>
                 <ul className="training-highlights-list list-unstyled">
                   <li className="training-highlight-item">
@@ -187,7 +179,6 @@ export default function TrainingCards() {
                     Gain the knowledge, practical skills and mentorship to develop as a Professional Reiki Therapist, Independent Reiki Practitioner, Reiki Consultant or Reiki Trainer. Progress through successive Reiki levels up to Grandmaster training, build confidence through guided practice and explore opportunities to establish your own professional Reiki healing practice.
                   </p>
                 </div>
-                {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
                     href="#enquiryModal"
@@ -223,7 +214,6 @@ export default function TrainingCards() {
             className="row align-items-stretch training-program-row flex-lg-row-reverse"
             id="program-crystal"
           >
-            {/* Image Column */}
             <div className="col-12 col-lg-6 mb-4 mb-lg-0 d-flex flex-column">
               <div className="training-image-card">
                 <div className="training-image-wrap">
@@ -236,18 +226,14 @@ export default function TrainingCards() {
                 </div>
               </div>
             </div>
-            {/* Content Column */}
             <div className="col-12 col-lg-6 d-flex flex-column justify-content-center">
               <div className="training-content-card">
-                {/* Title */}
                 <h3 className="training-card-title">Crystal Therapy Training</h3>
-                {/* Description */}
                 <div className="training-card-desc">
                   <p>
                     Progressive training from foundational to advanced crystal therapy, combining crystal knowledge with practical applications for personal and professional use.
                   </p>
                 </div>
-                {/* Key Highlights / Feature List */}
                 <h4 className="training-highlights-title">What You Will Learn</h4>
                 <ul className="training-highlights-list list-unstyled">
                   <li className="training-highlight-item">
@@ -356,7 +342,6 @@ export default function TrainingCards() {
                     , and develop your own crystal-based wellness practice and income stream.
                   </p>
                 </div>
-                {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
                     href="#enquiryModal"
@@ -389,7 +374,6 @@ export default function TrainingCards() {
             </div>
           </article>
           <article className="row align-items-stretch training-program-row " id="program-angel">
-            {/* Image Column */}
             <div className="col-12 col-lg-6 mb-4 mb-lg-0 d-flex flex-column">
               <div className="training-image-card">
                 <div className="training-image-wrap">
@@ -402,18 +386,14 @@ export default function TrainingCards() {
                 </div>
               </div>
             </div>
-            {/* Content Column */}
             <div className="col-12 col-lg-6 d-flex flex-column justify-content-center">
               <div className="training-content-card">
-                {/* Title */}
                 <h3 className="training-card-title">Angel Therapy Training</h3>
-                {/* Description */}
                 <div className="training-card-desc">
                   <p>
                     Progressive training from foundational to advanced angel therapy, combining spiritual understanding with practical techniques for personal and professional application.
                   </p>
                 </div>
-                {/* Key Highlights / Feature List */}
                 <h4 className="training-highlights-title">What You Will Learn</h4>
                 <ul className="training-highlights-list list-unstyled">
                   <li className="training-highlight-item">
@@ -520,7 +500,6 @@ export default function TrainingCards() {
                     , offering personalised guidance sessions and building your own spiritual wellness practice.
                   </p>
                 </div>
-                {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
                     href="#enquiryModal"
@@ -556,7 +535,6 @@ export default function TrainingCards() {
             className="row align-items-stretch training-program-row flex-lg-row-reverse"
             id="program-eft"
           >
-            {/* Image Column */}
             <div className="col-12 col-lg-6 mb-4 mb-lg-0 d-flex flex-column">
               <div className="training-image-card">
                 <div className="training-image-wrap">
@@ -569,18 +547,14 @@ export default function TrainingCards() {
                 </div>
               </div>
             </div>
-            {/* Content Column */}
             <div className="col-12 col-lg-6 d-flex flex-column justify-content-center">
               <div className="training-content-card">
-                {/* Title */}
                 <h3 className="training-card-title">EFT Training</h3>
-                {/* Description */}
                 <div className="training-card-desc">
                   <p>
                     Progressive training in Emotional Freedom Techniques (EFT), combining powerful tapping techniques with emotional awareness and an understanding of underlying patterns to release emotional blocks, overcome limiting beliefs and support personal transformation.
                   </p>
                 </div>
-                {/* Key Highlights / Feature List */}
                 <h4 className="training-highlights-title">What You Will Learn</h4>
                 <ul className="training-highlights-list list-unstyled">
                   <li className="training-highlight-item">
@@ -742,7 +716,6 @@ export default function TrainingCards() {
                     Begin with basic level training focused on personal peace and clearing blockages across different areas of life. Progress to advanced level, developing the skills to identify underlying emotional patterns, understand individual challenges and guide others through structured tapping sessions. Gain the knowledge, practical experience and mentorship to become a Professional EFT Practitioner, Emotional Wellness Facilitator or EFT Trainer, and establish your own EFT practice.
                   </p>
                 </div>
-                {/* Main Reusable Button Component from common/button.php */}
                 <div className="training-card-action">
                   <a
                     href="#enquiryModal"

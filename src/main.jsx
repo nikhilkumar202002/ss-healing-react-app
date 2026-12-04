@@ -1,13 +1,11 @@
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 
-/* Vendor libraries (were loaded from jsDelivr in header.php / footer.php) */
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.min.css';
 import 'swiper/css/bundle';
-import * as bootstrap from 'bootstrap'; // registers Bootstrap's data-bs-* behaviour (modals, dropdowns, offcanvas…)
+import * as bootstrap from 'bootstrap';
 
-/* Site styles – same files and same order as header.php */
 import '@/styles/header.css';
 import '@/styles/banner.css';
 import '@/styles/workshop.css';
@@ -41,9 +39,7 @@ import '@/styles/contact.css';
 import '@/styles/profile.css';
 import '@/styles/storiesbanner.css';
 import '@/styles/footer.css';
-/* Styles that were inline <style> blocks inside PHP partials */
 import '@/styles/extracted-inline.css';
-/* Customer enquiry form + contact page layout */
 import '@/styles/enquiry.css';
 
 import App from '@/App';

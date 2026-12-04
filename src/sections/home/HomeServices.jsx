@@ -1,16 +1,12 @@
-// Converted from home/services.php
 import { Link } from 'react-router-dom';
 
 export default function HomeServices() {
   return (
     <section className="services-section" id="services">
-      {/* 1. Centered Header */}
       <div className="services-header text-center">
         <h2 className="services-title">Healing Services</h2>
       </div>
-      {/* 2. Fluid / Wide Swiper Carousel (No Bootstrap .container) */}
       <div className="services-carousel-wrapper">
-        {/* Navigation Prev Button */}
         <button
           type="button"
           className="services-nav-btn services-nav-prev"
@@ -30,7 +26,6 @@ export default function HomeServices() {
             <polyline points="15 18 9 12 15 6"></polyline>
           </svg>
         </button>
-        {/* Swiper Container */}
         <div className="swiper services-swiper">
           <div className="swiper-wrapper">
             <div className="swiper-slide service-slide">
@@ -173,7 +168,6 @@ export default function HomeServices() {
             </div>
           </div>
         </div>
-        {/* Navigation Next Button */}
         <button
           type="button"
           className="services-nav-btn services-nav-next"
@@ -194,7 +188,6 @@ export default function HomeServices() {
           </svg>
         </button>
       </div>
-      {/* 3. Bottom Action Button: Explore Service ↗ */}
       <div className="services-actions text-center">
         <Link to="/services" className="Btn-Container Btn-Services-Primary">
           <span className="text">Explore Services</span>

@@ -1,4 +1,3 @@
-// Converted from inline markup in sravanti.php
 import { Link } from 'react-router-dom';
 
 export default function SravantiProfile() {
@@ -10,13 +9,7 @@ export default function SravantiProfile() {
     >
       <div className="container">
         <div className="row g-4 g-xl-5 align-items-start">
-          {/*
-            ==============================================================
-            1. LEFT COLUMN: Main Scrollable Content
-            ==============================================================
-          */}
           <div className="col-12 col-lg-7 col-xl-7 profile-content-scroll-col">
-            {/* Breadcrumb Navigation */}
             <nav className="profile-breadcrumb mb-3" aria-label="Breadcrumb">
               <ol className="breadcrumb mb-0">
                 <li className="breadcrumb-item">
@@ -28,7 +21,6 @@ export default function SravantiProfile() {
                 <li className="breadcrumb-item active" aria-current="page">Sravanti</li>
               </ol>
             </nav>
-            {/* Practitioner Eyebrow Badge & Title */}
             <div className="profile-pretitle-badge">
               <i className="bi bi-flower1" aria-hidden="true"></i>
               {" "}
@@ -37,7 +29,6 @@ export default function SravantiProfile() {
             <span className="profile-title-tagline d-block">
               Energy Healing Practitioner • Inner Transformation Coach • Therapeutic Yoga Teacher
             </span>
-            {/* Main Hero Headline */}
             <h1 className="profile-hero-title">
               Awaken Your Inner Balance Through{" "}
               <em>Energy</em>
@@ -45,7 +36,6 @@ export default function SravantiProfile() {
               <em>Awareness</em>
               {" "}&amp; Yoga
             </h1>
-            {/* Lead Paragraphs */}
             <div className="profile-lead-sub">
               <p className="mb-3">
                 I help individuals, especially women, navigate their physical, emotional and mental challenges through an integrated approach combining energy healing, emotional well-being practices, meditation and therapeutic yoga.
@@ -54,7 +44,6 @@ export default function SravantiProfile() {
                 My approach is simple: understand the individual first, identify their needs and then create a personalised path towards greater awareness, balance and well-being.
               </p>
             </div>
-            {/* Profile Primary Actions */}
             <div className="profile-hero-actions d-flex flex-wrap gap-3 mb-5">
               <a
                 href="tel:+919966010981"
@@ -108,7 +97,6 @@ export default function SravantiProfile() {
                 </span>
               </a>
               {" "}
-              {/* Enquiry form limited to this practitioner's services */}
               <button
                 type="button"
                 className="Btn-Container Btn-Profile-Secondary"
@@ -136,11 +124,6 @@ export default function SravantiProfile() {
                 </span>
               </button>
             </div>
-            {/*
-              ==============================================================
-              Section 1: My Journey – From Personal Healing to Guiding Others
-              ==============================================================
-            */}
             <div className="profile-story-block" id="my-journey">
               <h2 className="profile-section-heading">
                 My Journey — From Personal Healing to{" "}
@@ -167,11 +150,6 @@ export default function SravantiProfile() {
                 Today, I bring these areas together to support individuals through a personalised mind-body-spirit approach.
               </p>
             </div>
-            {/*
-              ==============================================================
-              Section 2: My Three Pillars of Well-being
-              ==============================================================
-            */}
             <div className="profile-pillars-section mb-5" id="healing-pillars">
               <div className="profile-pillars-header mb-4">
                 <div className="profile-pillars-badge">
@@ -185,7 +163,6 @@ export default function SravantiProfile() {
                 </h2>
               </div>
               <div className="profile-pillars-grid">
-                {/* Pillar 1: Energy Healing & Spiritual Awareness */}
                 <div className="profile-pillar-card">
                   <div className="profile-pillar-content">
                     <div className="profile-pillar-header-row">
@@ -253,7 +230,6 @@ export default function SravantiProfile() {
                     </div>
                   </div>
                 </div>
-                {/* Pillar 2: Emotional Well-being & Inner Transformation */}
                 <div className="profile-pillar-card">
                   <div className="profile-pillar-content">
                     <div className="profile-pillar-header-row">
@@ -301,7 +277,6 @@ export default function SravantiProfile() {
                     </div>
                   </div>
                 </div>
-                {/* Pillar 3: Therapeutic Yoga & Physical Well-being */}
                 <div className="profile-pillar-card">
                   <div className="profile-pillar-content">
                     <div className="profile-pillar-header-row">
@@ -351,11 +326,6 @@ export default function SravantiProfile() {
                 </div>
               </div>
             </div>
-            {/*
-              ==============================================================
-              Section 3: My Approach – Understand First, Personalise Next
-              ==============================================================
-            */}
             <div className="profile-story-block" id="my-approach">
               <h2 className="profile-section-heading">
                 My Approach —{" "}
@@ -368,7 +338,6 @@ export default function SravantiProfile() {
               <p className="profile-story-text">
                 Based on our conversation, I discuss suitable options. These may include energy healing, EFT, emotional well-being practices, therapeutic yoga, meditation or a combination of modalities. You can then decide what feels appropriate and comfortable for you.
               </p>
-              {/* 4-Step Process Grid */}
               <div className="profile-approach-grid">
                 <div className="approach-step-card">
                   <div className="approach-step-num">01</div>
@@ -400,11 +369,6 @@ export default function SravantiProfile() {
                 </div>
               </div>
             </div>
-            {/*
-              ==============================================================
-              Section 4: CHETAN – Transformation Programme
-              ==============================================================
-            */}
             <div className="chetan-feature-box" id="chetan-programme">
               <div className="chetan-badge">
                 <i className="bi bi-gem"></i>
@@ -458,11 +422,6 @@ export default function SravantiProfile() {
                 </strong>
               </p>
             </div>
-            {/*
-              ==============================================================
-              Section 5: Qualifications & Training
-              ==============================================================
-            */}
             <div className="profile-story-block" id="qualifications">
               <h2 className="profile-section-heading">
                 Qualifications &amp;{" "}
@@ -510,13 +469,7 @@ export default function SravantiProfile() {
                 “I believe learning is a continuous journey, and I continue to deepen my understanding through practice, training and working with individuals.”
               </p>
             </div>
-            {/*
-              ==============================================================
-              Section 6: Languages, Location & Collaborative Work
-              ==============================================================
-            */}
             <div className="profile-meta-dual-grid">
-              {/* Languages & Location */}
               <div className="profile-meta-info-card">
                 <h4 className="profile-meta-card-title">
                   <i className="bi bi-geo-alt"></i>
@@ -538,7 +491,6 @@ export default function SravantiProfile() {
                   I conduct healing sessions, EFT sessions, coaching and yoga classes in Telugu and English. Being able to guide people in their mother tongue helps them express their concerns and participate more comfortably.
                 </p>
               </div>
-              {/* Collaborative Work */}
               <div className="profile-meta-info-card">
                 <h4 className="profile-meta-card-title">
                   <i className="bi bi-people"></i>
@@ -557,11 +509,6 @@ export default function SravantiProfile() {
                 </p>
               </div>
             </div>
-            {/*
-              ==============================================================
-              Section 7: Your Journey Can Begin With a Conversation (Clarity Call CTA)
-              ==============================================================
-            */}
             <div className="profile-clarity-section mb-4" id="clarity-call">
               <h2 className="profile-section-heading">
                 Your Journey Can Begin With a{" "}
@@ -629,7 +576,6 @@ export default function SravantiProfile() {
                 </a>
               </div>
             </div>
-            {/* Compliance Disclaimer Note */}
             <div className="profile-disclaimer-box">
               <i className="bi bi-info-circle profile-disclaimer-icon" aria-hidden="true"></i>
               <p className="profile-disclaimer-text">
@@ -637,11 +583,6 @@ export default function SravantiProfile() {
                 {" "}Healing and yoga practices are complementary well-being and personal-development services. They are not a substitute for diagnosis or treatment by qualified healthcare professionals. Exact qualification titles as printed on certificates are listed above.
               </p>
             </div>
-            {/*
-              ==============================================================
-              Section 8: Testimonial Scrolling Marquee Track
-              ==============================================================
-            */}
             <div className="profile-testimonials-stream">
               <div className="profile-testimonials-header">
                 <div>
@@ -651,10 +592,8 @@ export default function SravantiProfile() {
                   </h3>
                 </div>
               </div>
-              {/* Continuous Scrolling Marquee Track */}
               <div className="profile-testimonials-track-wrapper">
                 <div className="profile-testimonials-marquee">
-                  {/* Testimonial 1 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -666,7 +605,6 @@ export default function SravantiProfile() {
                       <span className="profile-testi-tag">Subconscious Reset</span>
                     </div>
                   </article>
-                  {/* Testimonial 2 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -678,7 +616,6 @@ export default function SravantiProfile() {
                       <span className="profile-testi-tag">Therapeutic Yoga</span>
                     </div>
                   </article>
-                  {/* Testimonial 3 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -690,7 +627,6 @@ export default function SravantiProfile() {
                       <span className="profile-testi-tag">Transformation</span>
                     </div>
                   </article>
-                  {/* Testimonial 4 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -702,7 +638,6 @@ export default function SravantiProfile() {
                       <span className="profile-testi-tag">Energy Alignment</span>
                     </div>
                   </article>
-                  {/* Testimonial 5 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -714,7 +649,6 @@ export default function SravantiProfile() {
                       <span className="profile-testi-tag">Breath &amp; Mind</span>
                     </div>
                   </article>
-                  {/* Testimonial 6 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -726,7 +660,6 @@ export default function SravantiProfile() {
                       <span className="profile-testi-tag">Inner Sovereignty</span>
                     </div>
                   </article>
-                  {/* DUPLICATE SET FOR SEAMLESS INFINITE LOOP */}
                   <article className="profile-testi-card" aria-hidden="true">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -797,14 +730,8 @@ export default function SravantiProfile() {
               </div>
             </div>
           </div>
-          {/*
-            ==============================================================
-            2. RIGHT COLUMN: Sticky / Static Portrait Image Card & Quick Connect
-            ==============================================================
-          */}
           <div className="col-12 col-lg-5 col-xl-5 profile-media-sticky-col">
             <div className="profile-sticky-media-wrap">
-              {/* Portrait Card */}
               <div className="profile-portrait-card">
                 <div className="profile-portrait-frame">
                   <img
@@ -814,13 +741,11 @@ export default function SravantiProfile() {
                   />
                 </div>
               </div>
-              {/* Sticky Quick Actions Card */}
               <div className="profile-sticky-actions-card">
                 <h4 className="profile-sticky-contact-title mt-0">Sravanti</h4>
                 <p className="profile-sticky-contact-desc mb-2">
                   Energy Healing Practitioner • Inner Transformation Coach • Therapeutic Yoga Teacher
                 </p>
-                {/* Profile Meta Details */}
                 <ul className="profile-sticky-meta-list">
                   <li className="profile-sticky-meta-item">
                     <i className="bi bi-whatsapp"></i>

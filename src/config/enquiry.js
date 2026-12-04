@@ -1,6 +1,4 @@
-
 const env = import.meta.env;
-
 
 export const FOUNDER_PROFILES = {
   sreeparvathy: { name: 'Sreeparvathy C M', id: Number(env.VITE_FOUNDER_ID_SREEPARVATHY) || null },
@@ -22,5 +20,4 @@ export const ENQUIRY_LIMITS = {
   phoneMaxDigits: 15,
 };
 
-/** id of the site-wide enquiry modal (use data-bs-target="#enquiryModal"). */
 export const ENQUIRY_MODAL_ID = 'enquiryModal';

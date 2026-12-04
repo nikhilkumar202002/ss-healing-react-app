@@ -1,7 +1,3 @@
-/* ==========================================================================
-   Customer Enquiry Form (src/components/enquiry) - SS Healing Rays
-   Uses the site's brand tokens and fonts (Marcellus / Playfair / Lato / Outfit).
-   ========================================================================== */
 .ssr-enquiry {
     --enq-primary: var(--primary-color, #82387a);
     --enq-primary-hover: #6c2e66;
@@ -27,7 +23,6 @@
     text-align: left;
 }
 
-/* Display modes --------------------------------------------------------- */
 .ssr-enquiry--page,
 .ssr-enquiry--section {
     background: #ffffff;
@@ -40,7 +35,6 @@
     padding: 0;
 }
 
-/* Header ---------------------------------------------------------------- */
 .ssr-enquiry__header {
     margin-bottom: 1.5rem;
 }
@@ -63,7 +57,7 @@
 }
 .ssr-enquiry--modal .ssr-enquiry__title {
     font-size: clamp(1.6rem, 3vw, 2.2rem);
-    padding-right: 2.5rem; /* clear the close button */
+    padding-right: 2.5rem;
 }
 .ssr-enquiry__title:focus {
     outline: none;
@@ -82,7 +76,6 @@
     max-width: 60ch;
 }
 
-/* Layout ---------------------------------------------------------------- */
 .ssr-enquiry__required-note {
     margin: 0 0 1rem;
     font-size: 0.85rem;
@@ -109,7 +102,6 @@
     grid-column: 1 / -1;
 }
 
-/* Labels, hints, errors -------------------------------------------------- */
 .ssr-enquiry__label {
     float: none;
     width: auto;
@@ -173,7 +165,6 @@
     font-size: 0.88rem;
 }
 
-/* Controls -------------------------------------------------------------- */
 .ssr-enquiry__control {
     display: block;
     width: 100%;
@@ -183,7 +174,7 @@
     border-radius: var(--enq-radius);
     background-color: #ffffff;
     font-family: inherit;
-    font-size: 1rem; /* 16px: avoids zoom on iOS */
+    font-size: 1rem;
     line-height: 1.4;
     color: var(--enq-heading);
     transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
@@ -230,7 +221,6 @@
     box-shadow: 0 0 0 4px rgba(180, 35, 24, 0.12);
 }
 
-/* Phone with country code ---------------------------------------------- */
 .ssr-enquiry__phone {
     display: flex;
     gap: 0.5rem;
@@ -265,7 +255,6 @@
     font-size: 0.75rem;
     color: var(--enq-muted);
 }
-/* The real <select> sits invisibly on top, so it keeps native keyboard and screen-reader behaviour. */
 .ssr-enquiry__country-select {
     position: absolute;
     inset: 0;
@@ -280,7 +269,6 @@
     box-shadow: var(--enq-ring);
 }
 
-/* Practitioner choice ---------------------------------------------------- */
 .ssr-enquiry__founders {
     border: 0;
     padding: 0;
@@ -340,7 +328,6 @@
     color: var(--enq-muted);
 }
 
-/* Consent ---------------------------------------------------------------- */
 .ssr-enquiry__consent {
     display: flex;
     align-items: flex-start;
@@ -378,7 +365,6 @@
     text-underline-offset: 2px;
 }
 
-/* Honeypot --------------------------------------------------------------- */
 .ssr-enquiry__hp {
     position: absolute !important;
     left: -10000px !important;
@@ -387,7 +373,6 @@
     overflow: hidden;
 }
 
-/* Alerts and retry ------------------------------------------------------- */
 .ssr-enquiry__alert,
 .ssr-enquiry__load-error {
     display: flex;
@@ -429,7 +414,6 @@
     outline-offset: 2px;
 }
 
-/* Buttons ---------------------------------------------------------------- */
 .ssr-enquiry__actions {
     gap: 0.75rem;
     padding-top: 0.5rem;
@@ -511,7 +495,6 @@
     text-align: center;
 }
 
-/* Success ---------------------------------------------------------------- */
 .ssr-enquiry__success {
     display: flex;
     flex-direction: column;
@@ -569,14 +552,10 @@
     }
 }
 
-/* Modal shell ------------------------------------------------------------ */
 .ssr-enquiry-modal .modal-dialog {
     max-width: 760px;
 }
 
-/* ==========================================================================
-   Contact page layout (src/pages/ContactPage.jsx)
-   ========================================================================== */
 .ssr-contact-page {
     background: linear-gradient(180deg, #ffffff 0%, #f8f9fc 100%);
 }

@@ -1,4 +1,3 @@
-// Converted from products/shamaafaq.php
 export default function ShamaaFaq() {
   return (
     <section
@@ -8,7 +7,6 @@ export default function ShamaaFaq() {
     >
       <div id="wellnessFaq" className="position-absolute" style={{ top: "-95px" }}></div>
       <div className="container">
-        {/* 1. Section Header */}
         <div className="faq-header text-center mx-auto">
           <p className="faq-pretitle">FREQUENTLY ASKED QUESTIONS</p>
           <h2 className="faq-heading">
@@ -20,7 +18,6 @@ export default function ShamaaFaq() {
           </h2>
           <p className="faq-subtitle mx-auto">A Few Things to Know Before Beginning the SHAMAA Journey.</p>
         </div>
-        {/* 2. Classic Accordion (No Border, No Box Shadow) */}
         <div className="faq-accordion-wrapper mx-auto">
           <div className="accordion accordion-flush" id="shamaaFaqAccordion">
             <div className="accordion-item faq-item">
@@ -333,7 +330,6 @@ export default function ShamaaFaq() {
             </div>
           </div>
         </div>
-        {/* 3. Bottom Clarity Call CTA */}
         <div className="faq-contact-help text-center mx-auto">
           <p className="faq-help-text">Still have questions? Let’s find the right yogic practice for your comfort.</p>
           <div className="faq-help-action d-flex justify-content-center">

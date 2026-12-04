@@ -1,7 +1,3 @@
-/**
- * Contact page: contact details and a welcome on the left, the enquiry form on the right
- * (stacked on mobile: details first, then the form).
- */
 import EnquiryForm from '@/components/enquiry/EnquiryForm';
 import { CONTACT_EMAIL, CONTACT_LOCATION, PHONE_1, PHONE_2, WHATSAPP_MAIN } from '@/config/site';
 

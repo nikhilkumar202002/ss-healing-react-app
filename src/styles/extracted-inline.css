@@ -1,7 +1,3 @@
-/* Inline <style> blocks extracted from the PHP partials (kept in original order) */
-
-/* ---- from common/popupbookingform.php ---- */
-/* Popup Booking Modal Styling - Focused Form */
 .popup-booking-modal .modal-dialog {
     max-width: 680px;
 }
@@ -38,7 +34,6 @@
     transform: rotate(90deg) scale(1.05);
 }
 
-/* Modal Backdrop Blur */
 .modal-backdrop.show {
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
@@ -60,7 +55,6 @@
     }
 }
 
-/* ---- from common/productenquiryform.php ---- */
 .product-enquiry-modal .modal-dialog {
     max-width: 680px;
 }
@@ -134,10 +128,6 @@
     color: #475569 !important;
 }
 
-/* ---- from common/preloader.php ---- */
-/* ==========================================================================
-   SS Healing Rays - Preloader Styles (Critical Early Render)
-   ========================================================================== */
 .ss-preloader {
     position: fixed;
     top: 0;
@@ -195,7 +185,6 @@
     animation: ssPreloaderLogoPulse 2.4s ease-in-out infinite;
 }
 
-/* Small Loading Spinner Just Below Logo */
 .ss-preloader-loading {
     display: flex;
     align-items: center;
@@ -213,7 +202,6 @@
     box-shadow: 0 0 14px rgba(186, 67, 108, 0.15);
 }
 
-/* Keyframe Animations */
 @keyframes ssPreloaderFadeIn {
     0% {
         opacity: 0;
@@ -259,7 +247,6 @@
     }
 }
 
-/* ---- from common/serviceform.php ---- */
 .service-booking-modal .modal-dialog {
     max-width: 680px;
 }
@@ -326,8 +313,6 @@
     }
 }
 
-/* ---- from shamaa.php ---- */
-/* Instant override: Zero hovering top borders across all cards */
 .shamaa-highlight-card::before,
 .shamaa-highlight-card::after,
 .shamaa-transformation-card::before,

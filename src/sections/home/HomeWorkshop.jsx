@@ -1,11 +1,9 @@
-// Converted from home/workshop.php
 import { Link } from 'react-router-dom';
 
 export default function HomeWorkshop() {
   return (
     <section className="workshop-section position-relative" id="workshop">
       <div className="container">
-        {/* 1. Top Section Header (Full Length Without Breaking) */}
         <div className="workshop-top-header">
           <div className="workshop-brand-seal-wrapper">
             <img src="/assets/logo/main-logo.png" alt="SS Healing Rays" className="workshop-brand-seal" />
@@ -15,9 +13,7 @@ export default function HomeWorkshop() {
             A safe space to release trauma, ease stress, and return to your calm, where every session soothes the mind, restores the body’s balance, and inspires healing from within.
           </h2>
         </div>
-        {/* 2. Main Content Grid (Two Columns: Left Image Arch | Right Content) */}
         <div className="row align-items-center justify-content-center workshop-grid-row">
-          {/* Left Column: Parabolic Arch Image Card */}
           <div className="col-12 col-lg-auto col-workshop-image d-flex justify-content-center">
             <div className="workshop-image-card">
               <img
@@ -27,10 +23,8 @@ export default function HomeWorkshop() {
               />
             </div>
           </div>
-          {/* Right Column: Workshop Content & Actions */}
           <div className="col-12 col-lg-auto col-workshop-content">
             <div className="workshop-content">
-              {/* Sacred Lotus Flower Badge (PiFlowerLotusThin) */}
               <div className="workshop-badge">
                 <svg
                   className="workshop-badge-icon"
@@ -44,7 +38,6 @@ export default function HomeWorkshop() {
                 </svg>
                 <span>WORKSHOP</span>
               </div>
-              {/* Main Workshop Heading: "Release & Restore / A Healing Circle" */}
               <h3 className="workshop-heading">
                 <span className="workshop-title-line-1">Release &amp; Restore</span>
                 {" "}
@@ -52,11 +45,9 @@ export default function HomeWorkshop() {
                   <span className="workshop-title-highlight">A Healing Circle</span>
                 </span>
               </h3>
-              {/* Compassionate Description */}
               <p className="workshop-description">
                 Join our upcoming workshops to pause, release stress, and explore what’s been weighing you down. Through guided practices, reflection, and shared learning, discover simple tools to nurture calm, balance, and clarity in everyday life. Come as you are, connect with others, and grow at your own pace.
               </p>
-              {/* Main Reusable Button Component */}
               <div className="workshop-actions">
                 <Link to="/workshop" className="Btn-Container Btn-Workshop-Primary">
                   <span className="text">Explore Workshops</span>

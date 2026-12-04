@@ -1,7 +1,3 @@
-/**
- * Routes – the same clean URLs and aliases the PHP site served through
- * .htaccess / router.php.
- */
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Layout from '@/components/Layout';
 import { PAGES } from '@/config/site';
@@ -34,10 +30,6 @@ const ROUTES = [
   { page: PAGES.workshop, Component: WorkshopPage },
 ];
 
-/**
- * Old links: "/aboutus.php" → "/aboutus", "/index(.php)" → "/" (the 301s in .htaccess).
- * Any other unknown URL shows the homepage, like router.php did.
- */
 function Fallback() {
   const { pathname, search, hash } = useLocation();
   const clean = pathname.replace(/\/+$/, '');
@@ -68,7 +60,6 @@ export default function App() {
           />
         ))
       )}
-      {/* gallery.php permanently redirected to the Âme Crystals page */}
       <Route path="/gallery" element={<Navigate to="/ame-crystals" replace />} />
       <Route path="*" element={<Fallback />} />
     </Routes>

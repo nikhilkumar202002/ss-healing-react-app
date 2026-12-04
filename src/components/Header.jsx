@@ -1,6 +1,3 @@
-/**
- * Site Header + Mobile Offcanvas Drawer (was common/header.php + assets/js/header.js)
- */
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Button, { ctaAttrs } from '@/components/Button';
@@ -26,7 +23,6 @@ const ChevronDown = ({ className, size }) => (
 const ucfirst = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export default function Header({ currentPage = 'home', ctaText = 'Chat with us', ctaUrl }) {
-  // Sticky scroll elevation (header.js)
   useEffect(() => {
     const header = document.getElementById('siteHeader');
     if (!header) return undefined;
@@ -61,7 +57,6 @@ export default function Header({ currentPage = 'home', ctaText = 'Chat with us',
               </div>
 
               <div className="col-lg-5 order-lg-1 d-none d-lg-flex align-items-center">
-                {/* Desktop Navigation Menu */}
                 <ul
                   className="navbar-nav desktop-nav-menu d-flex flex-row align-items-center gap-1 gap-xl-2 m-0 p-0"
                   aria-label="Primary Site Navigation"
@@ -108,9 +103,7 @@ export default function Header({ currentPage = 'home', ctaText = 'Chat with us',
                 </ul>
               </div>
 
-              {/* 3. RIGHT COLUMN: Mobile Hamburger (Right) + Desktop CTA / Phone (Desktop: Right Col 3) */}
               <div className="col-6 col-lg-5 order-2 order-lg-3 d-flex justify-content-end align-items-center gap-2 gap-md-3">
-                {/* Quick Contact Phones (Visible on large screens) */}
                 <div className="header-phone-group d-none d-xl-inline-flex align-items-center gap-2">
                   <a href={`tel:${PHONE_1.tel}`} className="header-phone-link" title={`Call ${PHONE_1.label}`}>
                     <i className="bi bi-telephone-fill"></i>
@@ -122,7 +115,6 @@ export default function Header({ currentPage = 'home', ctaText = 'Chat with us',
                   </a>
                 </div>
 
-                {/* Action CTA Button (Desktop only, hidden on mobile) */}
                 <div className="header-cta-wrapper d-none d-lg-inline-flex">
                   <Button
                     text={ctaText}
@@ -133,7 +125,6 @@ export default function Header({ currentPage = 'home', ctaText = 'Chat with us',
                   />
                 </div>
 
-                {/* Mobile Hamburger Button triggering Bootstrap Offcanvas (Right side on mobile) */}
                 <button
                   className="navbar-toggler border-0 p-1 d-lg-none"
                   type="button"
@@ -150,7 +141,6 @@ export default function Header({ currentPage = 'home', ctaText = 'Chat with us',
         </nav>
       </header>
 
-      {/* Bootstrap 5 Offcanvas Mobile Navigation Drawer (Opens from Right) */}
       <div className="offcanvas offcanvas-end" tabIndex="-1" id="mobileDrawer" aria-labelledby="mobileDrawerLabel">
         <div className="offcanvas-header border-bottom">
           <Link to="/" className="d-flex align-items-center gap-2 text-decoration-none">

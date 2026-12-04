@@ -1,14 +1,3 @@
-/* ==========================================================================
-   Homepage Workshop Component Styles - SS Healing Rays
-   Dedicated to: home/workshop.php
-   Class Prefix: .workshop-*
-   Layout:
-     - Top Section Header: Brand Seal, Pretitle, Balanced Unbroken Headline
-     - Left Column: Parabolic Arch Image Card (workshop-healing-circle.png)
-     - Right Column: Workshop Content, Pinwheel Badge, Heading, Copy, Button
-   ========================================================================== */
-
-/* 1. Section Wrapper */
 .workshop-section {
     position: relative;
     padding: clamp(3.5rem, 6vw, 6rem) 0 clamp(3.5rem, 6vw, 6rem);
@@ -17,7 +6,6 @@
     width: 100%;
 }
 
-/* 2. Top Header Component (Full Length & Balanced) */
 .workshop-top-header {
     text-align: center;
     max-width: 1040px;
@@ -54,7 +42,6 @@
     line-height: 1.4;
 }
 
-/* Fluid Unbroken Welcome Headline */
 .workshop-welcome-text {
     font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
     font-size: 25px;
@@ -68,14 +55,12 @@
     text-wrap: balance;
 }
 
-/* 3. Main Content Grid Row */
 .workshop-grid-row {
     row-gap: 2.5rem;
     align-items: center;
     justify-content: center;
 }
 
-/* Desktop Column Widths & Spacing */
 @media (min-width: 1400px) {
     .workshop-grid-row {
         column-gap: 90px !important;
@@ -121,7 +106,6 @@
     }
 }
 
-/* 4. Parabolic Arch Image Card Container */
 .workshop-image-card {
     position: relative;
     width: 100%;
@@ -153,13 +137,11 @@
     transform: scale(1.03);
 }
 
-/* 5. Right Column Content Container */
 .workshop-content {
     max-width: 580px;
     width: 100%;
 }
 
-/* Sacred Workshop Lotus Badge */
 .workshop-badge {
     display: inline-flex;
     align-items: center;
@@ -183,7 +165,6 @@
     transform: scale(1.15);
 }
 
-/* 6. Typography */
 .workshop-heading {
     margin-bottom: clamp(1rem, 2vw, 1.45rem);
 }
@@ -218,7 +199,6 @@
     letter-spacing: 0.01em;
 }
 
-/* Description Text */
 .workshop-description {
     font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
     font-size: clamp(0.95rem, 1.1vw, 1.08rem);
@@ -229,13 +209,11 @@
     margin-bottom: clamp(1.5rem, 2.8vw, 2.35rem);
 }
 
-/* Action Button Wrapper */
 .workshop-actions {
     display: flex;
     align-items: center;
 }
 
-/* Specific styling & smooth interactive hover animation for Workshop CTA button */
 .workshop-actions .Btn-Workshop-Primary,
 .Btn-Workshop-Primary {
     background-color: #ffffff !important;
@@ -290,7 +268,6 @@
     transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.3s ease, color 0.3s ease;
 }
 
-/* Hover state: Smooth background fill, text inversion, icon inversion & diagonal arrow glide */
 .Btn-Workshop-Primary:hover {
     background-color: var(--primary-color, #82387a) !important;
     border-color: var(--primary-color, #82387a) !important;
@@ -317,11 +294,6 @@
     transform: translateY(0) scale(0.98);
 }
 
-/* ==========================================================================
-   Responsive Breakpoints for Workshop
-   ========================================================================== */
-
-/* Tablets (Portrait 768px - 991.98px) */
 @media (min-width: 768px) and (max-width: 991.98px) {
     .workshop-section {
         padding: 4.5rem 0 4rem;
@@ -358,7 +330,6 @@
     }
 }
 
-/* Small Tablets & Large Phones (576px - 767.98px) */
 @media (max-width: 767.98px) {
     .workshop-section {
         padding: 4rem 0 3.5rem;
@@ -391,7 +362,6 @@
     }
 }
 
-/* Small Phones (< 576px) */
 @media (max-width: 575.98px) {
     .workshop-image-card {
         max-width: 280px;

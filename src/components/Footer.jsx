@@ -1,13 +1,10 @@
-// Converted from common/footer.php
 import { Link } from 'react-router-dom';
 
 export default function Footer() {
   return (
     <footer className="site-footer" id="siteFooter">
       <div className="footer-container-card">
-        {/* 4-Column Footer Layout: Logo & Brand, Quick Links, Products, Contact Details */}
         <div className="row g-4 g-lg-5 justify-content-between">
-          {/* 1. Logo & Brand Identity Column */}
           <div className="col-lg-4 col-md-12 col-12 footer-col-brand">
             <div className="footer-logo-wrapper mb-3">
               <Link to="/" className="d-inline-block text-decoration-none" aria-label="SS Healing Rays Home">
@@ -18,7 +15,6 @@ export default function Footer() {
               A sacred and compassionate sanctuary to pause, release stress, restore inner harmony, and nurture mind-body-soul wellbeing through personalized holistic healing modalities.
             </p>
           </div>
-          {/* 2. Quick Links Column */}
           <div className="col-lg-3 col-md-4 col-6 ps-lg-4">
             <h6 className="footer-col-heading">Quick Links</h6>
             <ul className="footer-links">
@@ -48,7 +44,6 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-          {/* 3. Products Column */}
           <div className="col-lg-2 col-md-4 col-6">
             <h6 className="footer-col-heading">Products</h6>
             <ul className="footer-links">
@@ -60,7 +55,6 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-          {/* 4. Contact Details Column */}
           <div className="col-lg-3 col-md-4 col-12">
             <h6 className="footer-col-heading">Contact Details</h6>
             <ul className="footer-contact-list">
@@ -85,7 +79,6 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        {/* 6. Bottom Copyright Bar */}
         <div className="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
           <div className="footer-copyright">© {new Date().getFullYear()} SS Healing Rays. All rights reserved.</div>
           <div className="footer-credit">

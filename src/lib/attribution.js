@@ -1,6 +1,5 @@
-
 const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign'];
-const MAX_LENGTH = 100; // backend limit
+const MAX_LENGTH = 100;
 
 let current = {};
 
@@ -11,14 +10,12 @@ export function captureUtm(search) {
     const value = (params.get(key) || '').trim();
     if (value) found[key] = value.slice(0, MAX_LENGTH);
   });
-  // A new campaign link replaces the previous attribution as a whole.
   if (Object.keys(found).length) current = found;
 }
 
 export function getUtm() {
   return { ...current };
 }
-
 
 export function sanitizeOriginPage(value) {
   const path = String(value || '').split(/[?#]/)[0].trim() || '/';

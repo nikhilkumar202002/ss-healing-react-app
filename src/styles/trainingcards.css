@@ -1,17 +1,9 @@
-/* ==========================================================================
-   Certified Training Programs Alternating 4-Row Section - SS Healing Rays
-   Alternating: Odd rows (Image Left / Content Right), Even rows (Content Left / Image Right)
-   Typography: Marcellus serif headers, Playfair italic accents, Lato clean copy
-   Clean flat luxury aesthetic matching SS Healing Rays brand
-   ========================================================================== */
-
 .training-programs-section {
     position: relative;
     padding: 5.5rem 0 6.5rem;
     background-color: #ffffff;
 }
 
-/* 1. Section Header */
 .training-section-header {
     margin-bottom: 4.5rem;
 }
@@ -52,7 +44,6 @@
     margin: 0 auto;
 }
 
-/* 2. Alternating Program Rows with 80px Gap */
 .training-programs-list {
     position: relative;
 }
@@ -70,7 +61,6 @@
     border-bottom: none;
 }
 
-/* 3. Image Wrap & Frame - Height strictly matching content */
 .training-image-card {
     position: relative;
     width: 100%;
@@ -107,7 +97,6 @@
     transform: scale(1.05);
 }
 
-/* 4. Content Card - Perfectly Sized Matching Row Height */
 .training-content-card {
     display: flex;
     flex-direction: column;
@@ -144,7 +133,6 @@
     margin-bottom: 0;
 }
 
-/* Specialised Pathway Box for Courses (e.g. Healpreneur Coaching in SPANDAN) */
 .course-specialised-pathway {
     background: #fdf7f9;
     border-left: 3.5px solid var(--secondary-color, #ba436c);
@@ -172,7 +160,6 @@
     margin: 0;
 }
 
-/* Course card tagline (under title) */
 .course-card-tagline {
     font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
     font-size: 0.82rem;
@@ -183,7 +170,6 @@
     margin: -0.25rem 0 1rem;
 }
 
-/* Course card closing note (above button) */
 .course-card-closing {
     margin-bottom: 1.5rem;
 }
@@ -204,7 +190,6 @@
     margin: 0;
 }
 
-/* Optional heading above the highlights list */
 .training-highlights-title {
     font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
     font-size: 1.15rem;
@@ -213,7 +198,6 @@
     margin: 0.5rem 0 0.85rem;
 }
 
-/* 5. Key Highlights / Feature List */
 .training-highlights-list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -248,7 +232,6 @@
     display: block;
 }
 
-/* 6. Main Action Button (.Btn-Container from common/button.php) */
 .training-card-action {
     display: flex;
     align-items: center;
@@ -312,9 +295,6 @@
     transform: translate(1px, -1px);
 }
 
-/* ==========================================================================
-   Responsive Breakpoints
-   ========================================================================== */
 @media (max-width: 991.98px) {
     .training-programs-section {
         padding: 4.5rem 0 5rem;

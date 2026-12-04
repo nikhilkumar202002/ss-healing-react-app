@@ -1,14 +1,8 @@
-// Converted from common/productenquiryform.php
 import { onFormSubmit } from '@/lib/forms';
 
 export default function ProductEnquiryModal() {
   return (
     <>
-      {/*
-        ==========================================================================
-        Product Enquiry Modal Component (Bootstrap 5.3)
-        ==========================================================================
-      */}
       <div
         className="modal fade popup-booking-modal product-enquiry-modal"
         id="productEnquiryModal"
@@ -18,7 +12,6 @@ export default function ProductEnquiryModal() {
       >
         <div className="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
           <div className="modal-content border-0 position-relative">
-            {/* Close Button (Top Right Floating) */}
             <button
               type="button"
               className="btn-close-booking-modal"
@@ -27,13 +20,10 @@ export default function ProductEnquiryModal() {
             >
               <i className="bi bi-x-lg" aria-hidden="true"></i>
             </button>
-            {/* Modal Body: Focused Form Only */}
             <div className="modal-body p-4 p-md-5">
-              {/* Header: Clean Center-Aligned Heading */}
               <div className="product-enquiry-header text-center">
                 <h2 className="product-enquiry-heading" id="productEnquiryModalLabel">Choose a Product</h2>
               </div>
-              {/* Clean Underline Product Enquiry Form */}
               <form
                 action="#contact"
                 method="POST"
@@ -43,7 +33,6 @@ export default function ProductEnquiryModal() {
                 onSubmit={onFormSubmit}
               >
                 <div className="row g-3 g-md-4">
-                  {/* 1. Name (Required) */}
                   <div className="col-12 col-md-6">
                     <div className="contact-field-group">
                       <label htmlFor="productEnquiryName" className="product-form-label">
@@ -62,7 +51,6 @@ export default function ProductEnquiryModal() {
                       />
                     </div>
                   </div>
-                  {/* 2. Phone Number (Required) */}
                   <div className="col-12 col-md-6">
                     <div className="contact-field-group">
                       <label htmlFor="productEnquiryPhone" className="product-form-label">
@@ -81,7 +69,6 @@ export default function ProductEnquiryModal() {
                       />
                     </div>
                   </div>
-                  {/* 3. WhatsApp Number (Required with "Same as Phone" checkbox) */}
                   <div className="col-12 col-md-6">
                     <div className="contact-field-group">
                       <div className="d-flex justify-content-between align-items-center mb-1">
@@ -111,7 +98,6 @@ export default function ProductEnquiryModal() {
                       />
                     </div>
                   </div>
-                  {/* 4. Email ID (Not Mandatory / Optional) */}
                   <div className="col-12 col-md-6">
                     <div className="contact-field-group">
                       <label htmlFor="productEnquiryEmail" className="product-form-label">
@@ -129,7 +115,6 @@ export default function ProductEnquiryModal() {
                       />
                     </div>
                   </div>
-                  {/* 5. Choose a Product (Dropdown List with optgroups) */}
                   <div className="col-12">
                     <div className="contact-field-group">
                       <label htmlFor="productEnquirySelect" className="product-form-label">
@@ -163,7 +148,6 @@ export default function ProductEnquiryModal() {
                       </select>
                     </div>
                   </div>
-                  {/* 6. Submit Button */}
                   <div className="col-12 pt-3">
                     <button
                       type="submit"
@@ -185,16 +169,6 @@ export default function ProductEnquiryModal() {
           </div>
         </div>
       </div>
-      {/*
-        ==========================================================================
-        Styles for Product Enquiry Modal & Form
-        ==========================================================================
-      */}
-      {/*
-        ==========================================================================
-        JavaScript Sync & Dynamic Pre-selection
-        ==========================================================================
-      */}
     </>
   );
 }

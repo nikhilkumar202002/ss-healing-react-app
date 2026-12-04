@@ -1,4 +1,3 @@
-// Converted from about-us/aboutvisionmission.php
 export default function AboutVisionMission() {
   return (
     <section
@@ -8,10 +7,8 @@ export default function AboutVisionMission() {
     >
       <div className="container vm-container">
         <div className="row align-items-center vm-row">
-          {/* Left Side: Content Column */}
           <div className="col-12 col-lg-6 col-vm-content">
             <div className="vm-content-wrap">
-              {/* Unified Eyebrow Badge */}
               <div className="vm-badge mb-3">
                 <span className="badge-icon" aria-hidden="true">
                   <i className="bi bi-compass"></i>
@@ -19,13 +16,11 @@ export default function AboutVisionMission() {
                 {" "}
                 <span className="badge-text">Vision &amp; Greater Purpose</span>
               </div>
-              {/* Main Heading (2-Line Balanced Layout) */}
               <h2 className="vm-heading">
                 Many Paths. One Community.
                 <br />
                 <span className="title-highlight">A Greater Purpose.</span>
               </h2>
-              {/* Descriptive Paragraphs */}
               <div className="vm-desc-wrap">
                 <p className="vm-desc">
                   At SS Healing Rays, we believe growth should leave room for curiosity and individual choice. We encourage our community to explore different modalities, learn from diverse teachers and discover the path that feels right for them.
@@ -39,7 +34,6 @@ export default function AboutVisionMission() {
               </div>
             </div>
           </div>
-          {/* Right Side: Image Column */}
           <div className="col-12 col-lg-6 col-vm-media">
             <div className="vm-image-wrapper">
               <div className="vm-image-card">

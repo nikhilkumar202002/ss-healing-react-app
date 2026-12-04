@@ -1,9 +1,7 @@
-// Converted from products/amefaq.php
 export default function AmeFaq() {
   return (
     <section className="faq-section position-relative" id="faq" aria-label="Frequently Asked Questions">
       <div className="container">
-        {/* 1. Section Header */}
         <div className="faq-header text-center mx-auto">
           <p className="faq-pretitle">FREQUENTLY ASKED QUESTIONS</p>
           <h2 className="faq-heading">
@@ -18,7 +16,6 @@ export default function AmeFaq() {
             Explore essential insights into our energy healing modalities, session preparations, and holistic sanctuary experiences.
           </p>
         </div>
-        {/* 2. Classic Accordion (No Border, No Box Shadow) */}
         <div className="faq-accordion-wrapper mx-auto">
           <div className="accordion accordion-flush" id="faqAccordion">
             <div className="accordion-item faq-item">
@@ -235,7 +232,6 @@ export default function AmeFaq() {
             </div>
           </div>
         </div>
-        {/* 3. Bottom Clarity Call CTA */}
         <div className="faq-contact-help text-center mx-auto">
           <p className="faq-help-text">Still have questions? Let’s find the right support for you.</p>
           <div className="faq-help-action d-flex justify-content-center">

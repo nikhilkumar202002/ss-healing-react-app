@@ -1,4 +1,3 @@
-// Converted from home/cta-banner.php
 export default function CtaBanner() {
   return (
     <section
@@ -6,7 +5,6 @@ export default function CtaBanner() {
       id="retreat-cta"
       aria-label="Join our Healing Circle"
     >
-      {/* Ambient Single Background Image */}
       <div className="cta-banner-bg-wrapper" aria-hidden="true">
         <img
           src="/assets/banner/cta-banner.jpg"
@@ -16,9 +14,7 @@ export default function CtaBanner() {
           onError={(e) => { const img = e.currentTarget; if (img.src.indexOf('cta-banner.jpeg') !== -1) { img.src='/assets/banner/banner-1.jpeg'; } else { img.src='/assets/banner/cta-banner.jpeg'; } }}
         />
       </div>
-      {/* Soft Luminous Daylight Overlay (Matching UI Screenshot) */}
       <div className="cta-banner-overlay" aria-hidden="true"></div>
-      {/* Centered Content */}
       <div className="container position-relative cta-banner-container">
         <div className="cta-banner-content text-center mx-auto">
           <h2 className="cta-banner-title">

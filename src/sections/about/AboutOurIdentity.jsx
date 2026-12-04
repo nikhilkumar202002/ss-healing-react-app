@@ -1,4 +1,3 @@
-// Converted from about-us/aboutouridentity.php
 import { Link } from 'react-router-dom';
 
 export default function AboutOurIdentity() {
@@ -9,11 +8,9 @@ export default function AboutOurIdentity() {
       style={{ backgroundImage: "url('/assets/banner/about-banner-cta.jpg')" }}
       aria-label="Our Identity - A Ray of Light on Every Journey"
     >
-      {/* Soft Center Radial Gradient Overlay */}
       <div className="identity-radial-overlay" aria-hidden="true"></div>
       <div className="container-fluid identity-container position-relative">
         <div className="identity-content-wrap mx-auto text-center">
-          {/* Unified Eyebrow Badge */}
           <div className="identity-badge mb-3">
             <span className="badge-icon" aria-hidden="true">
               <svg
@@ -30,7 +27,6 @@ export default function AboutOurIdentity() {
             {" "}
             <span className="badge-text">Our Identity</span>
           </div>
-          {/* Main Heading (2-Line Balanced Layout) */}
           <h2 className="identity-heading">
             <span className="identity-title-line">A Ray of Light on</span>
             {" "}
@@ -38,7 +34,6 @@ export default function AboutOurIdentity() {
               <span className="title-highlight">Every Journey</span>
             </span>
           </h2>
-          {/* Center-Aligned Full-Width Description Paragraphs */}
           <div className="identity-description-wrap">
             <p className="identity-description">
               We believe wellbeing is not about becoming someone else. It is about understanding yourself more deeply, finding the support that feels right and creating space for growth—one step at a time.
@@ -47,7 +42,6 @@ export default function AboutOurIdentity() {
               Wherever you are in your journey, you are welcome to explore what feels right for you.
             </p>
           </div>
-          {/* Explore Our Services CTA Button */}
           <div className="identity-actions mt-4 pt-1 d-flex justify-content-center">
             <Link to="/services" className="Btn-Container Btn-Identity-CTA">
               <span className="text">Explore Our Services</span>

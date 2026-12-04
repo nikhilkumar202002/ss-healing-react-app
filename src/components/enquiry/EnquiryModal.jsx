@@ -1,15 +1,3 @@
-/**
- * Site-wide enquiry modal (rendered once in Layout).
- *
- * Open it with Bootstrap's data API from any button or link:
- *   <button data-bs-toggle="modal" data-bs-target="#enquiryModal" data-service-slug="reiki-healing">
- *   <button data-bs-toggle="modal" data-bs-target="#enquiryModal" data-founder="sravanti">
- * or from code with openEnquiryModal(options), or with a URL such as
- *   /services?enquire=therapeutic-yoga   (also ?service= / ?training= / ?course= / ?workshop=)
- *
- * Bootstrap handles the focus trap, Escape and returning focus to the trigger;
- * this component moves focus to the first field when the dialog opens.
- */
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Modal } from 'bootstrap';
@@ -27,14 +15,12 @@ export default function EnquiryModal() {
   const succeededRef = useRef(false);
   const { pathname, search } = useLocation();
 
-  // The form is mounted on first open only, so pages don't call the API needlessly.
   const [state, setState] = useState({ opened: false, options: {}, key: 0 });
   const stateRef = useRef(state);
 
   const applyOptions = (options) => {
     const prev = stateRef.current;
     const changed = JSON.stringify(prev.options) !== JSON.stringify(options);
-    // Keep what the visitor typed when the same form is reopened; start fresh otherwise.
     const fresh = !prev.opened || changed || succeededRef.current;
     if (fresh) succeededRef.current = false;
     const next = { opened: true, options, key: fresh ? prev.key + 1 : prev.key };
@@ -47,14 +33,12 @@ export default function EnquiryModal() {
     if (!el) return undefined;
 
     const onShow = (event) => {
-      // Opened by a data-bs-toggle trigger: read its data-* options.
       if (event.relatedTarget) applyOptions(optionsFromTrigger(event.relatedTarget));
     };
     const onShown = () => {
       el.querySelector('.ssr-enquiry input:not([type="hidden"]):not([tabindex="-1"])')?.focus();
     };
     const onHidden = () => {
-      // Bootstrap restores focus for data-api triggers; do the same for programmatic opens.
       const target = returnFocusRef.current;
       returnFocusRef.current = null;
       if (target && document.contains(target)) target.focus();
@@ -78,7 +62,6 @@ export default function EnquiryModal() {
     };
   }, []);
 
-  // Campaign / deep links: ?enquire=<service-slug> opens the modal preselected.
   useEffect(() => {
     const params = new URLSearchParams(search);
     const key = URL_PARAMS.find((k) => params.has(k));

@@ -1,13 +1,3 @@
-/* ==========================================================================
-   Homepage About Us Component Styles - SS Healing Rays
-   Dedicated to: home/aboutus.php
-   Class Prefix: .about-*
-   Layout:
-     - Left Column: About Us Content, Badge, Heading, Copy, CTA Button
-     - Right Column: Cathedral Arch Image Card
-   ========================================================================== */
-
-/* 1. Section Wrapper */
 .about-section {
     position: relative;
     padding: 0 0 clamp(3.5rem, 5.5vw, 5.5rem);
@@ -16,14 +6,12 @@
     width: 100%;
 }
 
-/* 2. Main Content Grid Row */
 .about-grid-row {
     row-gap: 2.5rem;
     align-items: center;
     justify-content: center;
 }
 
-/* Desktop Widths and Column Spacing */
 @media (min-width: 1400px) {
     .about-grid-row {
         column-gap: 90px !important;
@@ -69,7 +57,6 @@
     }
 }
 
-/* 3. Cathedral Arch Image Card (Curved at Bottom) */
 .about-image-card {
     position: relative;
     width: 100%;
@@ -101,13 +88,11 @@
     transform: scale(1.03);
 }
 
-/* 4. Content Container */
 .about-content {
     max-width: 580px;
     width: 100%;
 }
 
-/* Sacred Pinwheel Badge */
 .about-badge {
     display: inline-flex;
     align-items: center;
@@ -131,7 +116,6 @@
     transform: scale(1.15);
 }
 
-/* 5. Typography */
 .about-heading {
     margin-bottom: clamp(1rem, 2vw, 1.45rem);
 }
@@ -177,7 +161,6 @@
     margin-left: 0.35rem;
 }
 
-/* Description Text */
 .about-description {
     font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
     font-size: clamp(0.95rem, 1.1vw, 1.08rem);
@@ -188,13 +171,11 @@
     margin-bottom: clamp(1.5rem, 2.8vw, 2.35rem);
 }
 
-/* Action Button */
 .about-actions {
     display: flex;
     align-items: center;
 }
 
-/* Specific styling & smooth interactive hover animation for About Us CTA button */
 .about-actions .Btn-About-Primary,
 .Btn-About-Primary {
     background-color: #ffffff !important;
@@ -249,7 +230,6 @@
     transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.3s ease, color 0.3s ease;
 }
 
-/* Hover state: Smooth background fill, text inversion, icon inversion & diagonal arrow glide */
 .Btn-About-Primary:hover {
     background-color: var(--primary-color, #82387a) !important;
     border-color: var(--primary-color, #82387a) !important;
@@ -276,11 +256,6 @@
     transform: translateY(0) scale(0.98);
 }
 
-/* ==========================================================================
-   Responsive Breakpoints for About Us
-   ========================================================================== */
-
-/* Tablets (Portrait 768px - 991.98px) */
 @media (min-width: 768px) and (max-width: 991.98px) {
     .about-section {
         padding: 4rem 0 3rem;
@@ -308,7 +283,6 @@
     }
 }
 
-/* Small Tablets & Large Phones (576px - 767.98px) */
 @media (max-width: 767.98px) {
     .about-section {
         padding: 3.5rem 0 2.5rem;
@@ -334,7 +308,6 @@
     }
 }
 
-/* Small Phones (< 576px) */
 @media (max-width: 575.98px) {
     .about-image-card {
         max-width: 280px;

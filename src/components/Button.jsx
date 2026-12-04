@@ -1,12 +1,3 @@
-/**
- * Common Reusable Button (was common/button.php)
- * Clean text + circular badge icon (diagonal arrow ↗).
- *
- *   <Button text="Explore Services" url="#services" className="Btn-Header" />
- *
- * Internal page URLs ("/contact") render as a React Router <Link>; external,
- * tel:, mailto:, #hash and Bootstrap-toggle buttons render as a plain <a>.
- */
 import { Link } from 'react-router-dom';
 
 export function ArrowIcon() {
@@ -94,7 +85,6 @@ export default function Button({
   );
 }
 
-/** Extra attributes header.php added to its CTA button depending on the URL type. */
 export function ctaAttrs(ctaText, ctaUrl, withTitle = true) {
   const attrs = { 'aria-label': ctaText };
   if (withTitle) attrs.title = ctaText;

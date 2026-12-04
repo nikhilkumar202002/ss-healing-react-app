@@ -1,4 +1,3 @@
-// Converted from products/amecta.php
 export default function AmeCta() {
   return (
     <section
@@ -6,7 +5,6 @@ export default function AmeCta() {
       id="ameCta"
       aria-label="Let Your Crystal Find You"
     >
-      {/* Ambient Sanctuary Background Image */}
       <div className="ame-cta-bg-wrapper" aria-hidden="true">
         <img
           src="/assets/banner/ame-crystals-cta-banner.jpg"
@@ -15,12 +13,9 @@ export default function AmeCta() {
           loading="lazy"
         />
       </div>
-      {/* Luxury Darkened Gradient Overlay */}
       <div className="ame-cta-overlay" aria-hidden="true"></div>
-      {/* Centered Content */}
       <div className="container position-relative ame-cta-container">
         <div className="ame-cta-content text-center mx-auto">
-          {/* Headline: Marcellus with Playfair Highlight */}
           <h2 className="ame-cta-title mb-3">
             <span className="cta-title-line">Let Your Crystal</span>
             {" "}
@@ -28,11 +23,9 @@ export default function AmeCta() {
               <span className="title-highlight">Find You.</span>
             </span>
           </h2>
-          {/* Subtitle Description */}
           <p className="ame-cta-subtitle mx-auto mb-4">
             Not sure which crystal is right for you? Let's understand your present needs and help you find a crystal that resonates with your journey.
           </p>
-          {/* CTA Action Button */}
           <div className="ame-cta-action d-flex justify-content-center pt-2">
             <a
               href="#enquiryModal"

@@ -1,4 +1,3 @@
-// Converted from inline markup in shamaa.php
 export default function ShamaaEnduringTransformation() {
   return (
     <section
@@ -6,9 +5,7 @@ export default function ShamaaEnduringTransformation() {
       id="enduringTransformation"
       aria-label="Enduring Transformation – Four Pillars"
     >
-      {/* Anchor for direct deep linking */}
       <div id="transformationPillars" className="position-absolute" style={{ top: "-95px" }}></div>
-      {/* Section Header (Centered) */}
       <div className="shamaa-transformation-header text-center max-w-850 mx-auto mb-5">
         <p className="wellness-pretitle mb-2">FOUR PILLARS OF PRACTICE</p>
         <h2 className="shamaa-transformation-heading mb-2">
@@ -22,7 +19,6 @@ export default function ShamaaEnduringTransformation() {
           With guided, consistent practice, SHAMAA helps build confidence, awareness and a deeper connection with body, breath and mind.
         </p>
       </div>
-      {/* 4 Cards Grid (Full width across 50px section padding, no container) */}
       <div className="shamaa-transformation-grid">
         <article className="shamaa-transformation-card">
           <div className="shamaa-pillar-vector-wrap">
@@ -79,7 +75,6 @@ export default function ShamaaEnduringTransformation() {
           </p>
         </article>
       </div>
-      {/* Bottom Action Button (Centered below the cards) */}
       <div className="shamaa-transformation-action text-center mt-5 pt-3 pt-lg-4">
         <a
           href="#wellnessOfferings"

@@ -1,13 +1,3 @@
-/**
- * ==============================================================================
- * Shamaa Wellness - Dedicated Page Stylesheet
- * SS Healing Rays - The Yoga & Mindful Movement Center
- * ==============================================================================
- */
-
-/* --------------------------------------------------------------------------
-   1. Wellness Hero Banner Customization
-   -------------------------------------------------------------------------- */
 .wellness-hero-section {
     position: relative;
     min-height: 82vh;
@@ -160,9 +150,6 @@
     transform: translateY(-2px);
 }
 
-/* --------------------------------------------------------------------------
-   2. Philosophy / About Shamaa Section
-   -------------------------------------------------------------------------- */
 .wellness-about-section {
     padding: 100px 0;
     background: #ffffff;
@@ -303,11 +290,6 @@
     color: #64748b;
 }
 
-/* --------------------------------------------------------------------------
-   SHAMAA Philosophy & Three Principles Section Enhancements
-   -------------------------------------------------------------------------- */
-
-/* Sticky Left-Column Media on Desktop (Left stays static while right content scrolls) */
 @media (min-width: 992px) {
     .shamaa-sticky-media-col {
         position: -webkit-sticky !important;
@@ -382,7 +364,6 @@
     font-weight: 700;
 }
 
-/* SHAMAA Approach Action Button */
 .Btn-Shamaa-Approach {
     background-color: #ffffff !important;
     border: 1.5px solid rgba(186, 67, 108, 0.35) !important;
@@ -431,16 +412,12 @@
     transform: rotate(45deg);
 }
 
-/* --------------------------------------------------------------------------
-   3. Modalities / Offerings Cards Grid & SHAMAA Therapeutic Cards
-   -------------------------------------------------------------------------- */
 .wellness-offerings-section {
     padding: 100px 0;
     background: #faf9f7;
     position: relative;
 }
 
-/* SHAMAA Therapeutic Yoga 7-Card Grid Design */
 .shamaa-offering-card {
     background: #ffffff;
     border: 1px solid rgba(17, 17, 51, 0.08);
@@ -592,9 +569,6 @@
     flex-grow: 1;
 }
 
-/* --------------------------------------------------------------------------
-   4. Sanctuary Space Showcase (Reversed Left Image / Right Content)
-   -------------------------------------------------------------------------- */
 .wellness-space-section {
     padding: 100px 0;
     background: #ffffff;
@@ -624,9 +598,6 @@
     flex-shrink: 0;
 }
 
-/* --------------------------------------------------------------------------
-   5. Transformation Pillars (4 Pillars)
-   -------------------------------------------------------------------------- */
 .wellness-pillars-section {
     padding: 100px 0;
     background: #111133;
@@ -689,9 +660,6 @@
     margin-bottom: 0;
 }
 
-/* --------------------------------------------------------------------------
-   6. Wellness FAQ Accordion
-   -------------------------------------------------------------------------- */
 .wellness-faq-section {
     padding: 100px 0;
     background: #faf9f7;
@@ -735,9 +703,6 @@
     background: #ffffff;
 }
 
-/* --------------------------------------------------------------------------
-   7. Bottom CTA Banner
-   -------------------------------------------------------------------------- */
 .wellness-cta-section {
     position: relative;
     padding: 110px 0;
@@ -772,11 +737,7 @@
     z-index: 3;
 }
 
-/* --------------------------------------------------------------------------
-   8. Mobile Strict 20px Left/Right Padding & Responsive Rules
-   -------------------------------------------------------------------------- */
 @media (max-width: 767.98px) {
-    /* Apply strict 20px uniform horizontal padding to all sections on mobile */
     body.page-wellness section,
     .page-wellness section,
     #wellnessHeroBanner,
@@ -791,7 +752,6 @@
         padding-right: 20px !important;
     }
 
-    /* Zero out container gutters so sections have exact 20px edge margin */
     body.page-wellness section > .container,
     .page-wellness section > .container,
     #wellnessHeroBanner > .container,
@@ -808,7 +768,6 @@
         width: 100% !important;
     }
 
-    /* Normalize row margins to prevent horizontal overflow */
     body.page-wellness section .row,
     .page-wellness section .row,
     #wellnessHeroBanner .row,
@@ -874,9 +833,6 @@
     }
 }
 
-/* ==========================================================================
-   9. Section 4: A Guided Wellness Experience, Wherever You Are (2-Row Layout)
-   ========================================================================== */
 .shamaa-guided-section {
     padding: 100px 0 110px;
     background: #ffffff;
@@ -937,7 +893,6 @@
     letter-spacing: 0.02em;
 }
 
-/* 1-Row Highlights Grid (5 Columns on Desktop) */
 .shamaa-highlights-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -1017,7 +972,6 @@
     flex-grow: 1;
 }
 
-/* Row 2: Infinite Image Slider */
 .shamaa-slider-row {
     position: relative;
     width: 100%;
@@ -1099,9 +1053,6 @@
     }
 }
 
-/* ==========================================================================
-   10. Section 5: Enduring Transformation (4 Pillars, Full Width 50px Padding)
-   ========================================================================== */
 .shamaa-transformation-section {
     padding: 100px 50px 110px;
     background: #faf8f6;
@@ -1152,7 +1103,6 @@
     margin: 0 auto;
 }
 
-/* 4-Pillar Grid (Full-width across 50px padding, no container) */
 .shamaa-transformation-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -1255,7 +1205,6 @@
     flex-grow: 1;
 }
 
-/* Responsive Breakpoints for Section 5 */
 @media (max-width: 1280px) {
     .shamaa-transformation-section {
         padding: 90px 35px 100px;
@@ -1279,9 +1228,6 @@
     }
 }
 
-/* ==========================================================================
-   11. Strict Zero Shadow for Images
-   ========================================================================== */
 .wellness-about-section img,
 .wellness-offerings-section img,
 .shamaa-guided-section img,
@@ -1298,9 +1244,6 @@
     -webkit-box-shadow: none !important;
 }
 
-/* ==========================================================================
-   12. Strict Zero Hover Top Border for All Cards
-   ========================================================================== */
 .shamaa-highlight-card::before,
 .shamaa-highlight-card::after,
 .shamaa-transformation-card::before,
@@ -1317,14 +1260,6 @@
     background: none !important;
 }
 
-/* ==========================================================================
-   13. SHAMAA Page: Holistic Green Mode Color Tone
-   A soothing, restorative botanical / forest / emerald yogic palette.
-   STRICTLY scoped to SHAMAA page content.
-   Site Header and Site Footer are 100% UNCHANGED.
-   ========================================================================== */
-
-/* Page-level CSS Variables for Green Mode */
 .page-shamaa .shamaa-page-content {
     --shamaa-green-primary: #28724d;
     --shamaa-green-dark: #1b5336;
@@ -1337,7 +1272,6 @@
     --secondary-color: #28724d !important;
 }
 
-/* 1. Hero Banner */
 .page-shamaa .shamaa-hero-banner .product-banner-title em {
     color: #6ed39b !important;
     text-shadow: 0 2px 14px rgba(27, 83, 54, 0.45);
@@ -1370,7 +1304,6 @@
     color: #ffffff !important;
 }
 
-/* 2. Section 2: About Philosophy (#wellnessAbout) */
 .page-shamaa #wellnessAbout .row {
     align-items: center !important;
 }
@@ -1445,7 +1378,6 @@
     border-radius: 24px;
 }
 
-/* Desktop: image column matches the height of the right-side content */
 @media (min-width: 992px) {
     .page-shamaa #wellnessAbout .row {
         align-items: stretch !important;
@@ -1479,7 +1411,6 @@
     box-shadow: 0 16px 36px -10px rgba(40, 114, 77, 0.16) !important;
 }
 
-/* 3. Section 3: Yogic Offerings (#wellnessOfferings) */
 .page-shamaa #wellnessOfferings {
     background: #f5f9f6 !important;
 }
@@ -1582,7 +1513,6 @@
     color: #1b5336 !important;
 }
 
-/* Supporting Practices Horizontal Card Carousel */
 .shamaa-practices-carousel-wrapper {
     position: relative;
     border-top: 1px solid rgba(40, 114, 77, 0.12) !important;
@@ -1673,7 +1603,6 @@
     overflow: hidden;
 }
 
-/* Carousel Buttons & Pagination */
 .shamaa-carousel-btn {
     width: 42px;
     height: 42px;
@@ -1715,7 +1644,6 @@
     background: #28724d;
 }
 
-/* Clarity Call WhatsApp Button */
 .btn-shamaa-clarity-call {
     font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
     font-size: 1rem;
@@ -1755,7 +1683,6 @@
     }
 }
 
-/* Decorative Botanical Corner Leaves (#wellnessOfferings) */
 .shamaa-leaf-decoration {
     position: absolute;
     pointer-events: none;
@@ -1821,7 +1748,6 @@
     }
 }
 
-/* 4. Section 4: A Guided Wellness Experience (#guidedExperience) */
 .page-shamaa #guidedExperience {
     background: #ffffff !important;
 }
@@ -1895,7 +1821,6 @@
     box-shadow: 0 14px 28px -6px rgba(40, 114, 77, 0.18) !important;
 }
 
-/* 5. Section 5: Enduring Transformation (#enduringTransformation) */
 .page-shamaa #enduringTransformation {
     background: #f5f9f6 !important;
 }
@@ -1926,7 +1851,6 @@
     color: #1b5336 !important;
 }
 
-/* 6. Section 6: FAQ (#shamaaFaq / .faq-section) */
 .page-shamaa #shamaaFaq,
 .page-shamaa .shamaa-page-content .faq-section {
     background: #ffffff !important;
@@ -1995,7 +1919,6 @@
     box-shadow: none !important;
 }
 
-/* 7. Action Buttons (Pill buttons across the SHAMAA page) */
 .page-shamaa .shamaa-page-content .Btn-Shamaa-Approach .icon-Container,
 .page-shamaa .shamaa-page-content .Btn-Shamaa-Clarity .icon-Container,
 .page-shamaa .shamaa-page-content .Btn-Shamaa-Explore .icon-Container,
@@ -2030,9 +1953,6 @@
     color: #1b5336 !important;
 }
 
-/* ==========================================================================
-   14. SHAMAA Dedicated CTA Section ("Yoga Is for Everyone. Begin Where You Are.")
-   ========================================================================== */
 .shamaa-cta-section {
     position: relative;
     width: 100%;
@@ -2134,7 +2054,6 @@
     margin-top: 0.5rem;
 }
 
-/* Primary WhatsApp Button in CTA Section */
 .shamaa-cta-section .Btn-Shamaa-Cta-Primary {
     background-color: #ffffff !important;
     border: 1.5px solid rgba(255, 255, 255, 0.9) !important;
@@ -2146,7 +2065,6 @@
     box-shadow: 0 10px 28px rgba(40, 114, 77, 0.45) !important;
 }
 
-/* Secondary Action Button (Frosted Glass Pill) */
 .btn-shamaa-cta-secondary {
     display: inline-flex;
     align-items: center;
@@ -2196,12 +2114,4 @@
         justify-content: center;
     }
 }
-
-
-
-
-
-
-
-
 

@@ -1,21 +1,3 @@
-/**
- * Reusable customer enquiry form (Laravel: POST /api/v1/public/enquiries).
- *
- *   <EnquiryForm />                                         embedded section
- *   <EnquiryForm displayMode="page" />                      contact page
- *   <EnquiryForm defaultServiceSlug="reiki-healing" />      service preselected
- *   <EnquiryForm founder="sravanti" />                      practitioner's services only
- *   (modal: see EnquiryModal / openEnquiryModal)
- *
- * Props
- *   displayMode        'page' | 'section' | 'modal'          (default 'section')
- *   heading, description, eyebrow, headingLevel (2), headingId
- *   defaultCategoryId, defaultServiceId, defaultServiceSlug, lockService
- *   preferredFounderId | founder (FOUNDER_PROFILES key)
- *   originPage         defaults to the current pathname
- *   onBeforeHome()     called before "Back to Home" navigates (the modal closes itself)
- *   onSuccess()        called once a submission is confirmed by the API
- */
 import { useEffect, useId, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { COUNTRY_CODES, findCountry } from '@/components/enquiry/countryCodes';
@@ -30,7 +12,6 @@ const DEFAULT_HEADING = (
 );
 
 export default function EnquiryForm(props) {
-  // "Submit Another Enquiry" remounts the form with a clean state.
   const [round, setRound] = useState(0);
   return (
     <EnquiryFormBody
@@ -174,7 +155,6 @@ function EnquiryFormBody({
 
   useEffect(() => {
     if (focusOnMount) document.getElementById(fid('name'))?.focus();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -184,10 +164,8 @@ function EnquiryFormBody({
       `Thank you. Your enquiry has been received${submission.enquiryNo ? `. Enquiry reference ${submission.enquiryNo}` : ''}.`
     );
     onSuccess?.();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [succeeded]);
 
-  // Move focus once the error messages are rendered, so they are read with the field.
   useEffect(() => {
     if (!focusRequest) return;
     const target =
@@ -196,7 +174,6 @@ function EnquiryFormBody({
           document.querySelector(`input[name="${fid('founder')}"]`)
         : document.getElementById(fid(focusRequest.field));
     target?.focus();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focusRequest]);
 
   const onSubmit = async (event) => {
@@ -262,7 +239,6 @@ function EnquiryFormBody({
     );
   }
 
-  // Field helpers ---------------------------------------------------------------
   const err = (key) => errors[key] || '';
   const invalidProps = (key, hintId) => ({
     'aria-invalid': err(key) ? 'true' : undefined,
@@ -307,7 +283,6 @@ function EnquiryFormBody({
         )}
 
         <div className="ssr-enquiry__grid">
-          {/* Full Name */}
           <div className={fieldClass('name', true)}>
             <Label htmlFor={fid('name')} required>
               Full Name
@@ -327,7 +302,6 @@ function EnquiryFormBody({
             <FieldError id={fid('name-error')} message={err('name')} />
           </div>
 
-          {/* Email */}
           <div className={fieldClass('email')}>
             <Label htmlFor={fid('email')} optional>
               Email Address
@@ -347,7 +321,6 @@ function EnquiryFormBody({
             <FieldError id={fid('email-error')} message={err('email')} />
           </div>
 
-          {/* Location */}
           <div className={fieldClass('location')}>
             <Label htmlFor={fid('location')} optional>
               Location
@@ -366,7 +339,6 @@ function EnquiryFormBody({
             <FieldError id={fid('location-error')} message={err('location')} />
           </div>
 
-          {/* WhatsApp number (required) */}
           <PhoneField
             id={fid('phone')}
             countryId={fid('country')}
@@ -381,7 +353,6 @@ function EnquiryFormBody({
             inputProps={{ ...text('phone'), ...invalidProps('phone') }}
           />
 
-          {/* Phone number (optional) */}
           <PhoneField
             id={fid('callPhone')}
             countryId={fid('callCountry')}
@@ -395,7 +366,6 @@ function EnquiryFormBody({
             inputProps={{ ...text('callPhone'), ...invalidProps('callPhone') }}
           />
 
-          {/* Service category (filters services; not submitted) */}
           <div className={fieldClass('category')}>
             <Label htmlFor={fid('category')} required>
               Service Category
@@ -426,7 +396,6 @@ function EnquiryFormBody({
             <FieldError id={fid('category-error')} message={err('category')} />
           </div>
 
-          {/* Interested service */}
           <div className={fieldClass('service')}>
             <Label htmlFor={fid('service')} required>
               Interested Service
@@ -459,7 +428,6 @@ function EnquiryFormBody({
             <FieldError id={fid('service-error')} message={err('service')} />
           </div>
 
-          {/* Preferred practitioner (only when the API requires a choice) */}
           {founderFieldVisible && (
             <fieldset className={`${fieldClass('founder', true)} ssr-enquiry__founders`}>
               <Label as="legend" required>
@@ -493,7 +461,6 @@ function EnquiryFormBody({
             </fieldset>
           )}
 
-          {/* Message */}
           <div className={fieldClass('message', true)}>
             <div className="ssr-enquiry__label-row">
               <Label htmlFor={fid('message')} optional>
@@ -516,7 +483,6 @@ function EnquiryFormBody({
             <FieldError id={fid('message-error')} message={err('message')} />
           </div>
 
-          {/* Spam trap: hidden from people and assistive technology */}
           {HONEYPOT_FIELD && (
             <div className="ssr-enquiry__hp" aria-hidden="true">
               <label htmlFor={fid('hp')}>Leave this field empty</label>
@@ -532,7 +498,6 @@ function EnquiryFormBody({
             </div>
           )}
 
-          {/* Contact consent (enquiry only; no marketing) */}
           <div className={fieldClass('consent', true)}>
             <div className="ssr-enquiry__consent">
               <input
@@ -563,7 +528,6 @@ function EnquiryFormBody({
             <FieldError id={fid('consent-error')} message={err('consent')} />
           </div>
 
-          {/* Submit */}
           <div className="ssr-enquiry__field ssr-enquiry__field--full ssr-enquiry__actions">
             {submission.status === 'error' && submission.message && (
               <div className="ssr-enquiry__alert" role="alert">

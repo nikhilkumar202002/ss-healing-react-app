@@ -1,15 +1,3 @@
-/* ==========================================================================
-   Testimonials Bento Grid Component - SS Healing Rays
-   3 Rows x 3 Columns Layout:
-     - Row 1: [Card] [Card] [Image Only]
-     - Row 2: [Card] [Card] [Card]
-     - Row 3: [Card] [Image Only] [Card]
-     - Light grey card background (#f3f4f6)
-     - No border, no box-shadow, no glowing items
-     - Center text aligned
-     - Elements: Stars (Gold) -> Description (Lato) -> Name (Marcellus)
-   ========================================================================== */
-
 .testimonials-section {
     position: relative;
     padding: 6.5rem 0 6.5rem;
@@ -17,7 +5,6 @@
     overflow: hidden;
 }
 
-/* 1. Header Typography */
 .testimonials-header {
     margin-bottom: 3.75rem;
     max-width: 760px;
@@ -51,7 +38,6 @@
     margin-left: 0.25rem;
 }
 
-/* 2. Bento Grid Layout (2 Rows x 3 Columns) */
 .testimonials-bento-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -59,11 +45,10 @@
     gap: 22px;
 }
 
-/* 3. Clean Bento Card */
 .bento-card {
     position: relative;
     border-radius: 24px;
-    background-color: #f3f4f6; /* Clean light grey */
+    background-color: #f3f4f6;
     border: none !important;
     box-shadow: none !important;
     padding: 3rem 2.25rem;
@@ -81,7 +66,6 @@
     box-shadow: none !important;
 }
 
-/* 4. Image-Only Card */
 .bento-card-image-only {
     padding: 0 !important;
     overflow: hidden;
@@ -105,7 +89,6 @@
     transform: scale(1.05);
 }
 
-/* 5. Stars (Centered, Warm Amber Gold) */
 .bento-stars {
     display: flex;
     align-items: center;
@@ -116,7 +99,6 @@
     margin-bottom: 1.25rem;
 }
 
-/* 6. Description in Lato */
 .bento-description {
     font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
     font-size: clamp(1.06rem, 1.25vw, 1.22rem);
@@ -129,7 +111,6 @@
     letter-spacing: -0.01em;
 }
 
-/* 7. Name in Marcellus Font with Secondary Color */
 .bento-name {
     font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
     font-size: 1.3rem;
@@ -140,7 +121,6 @@
     text-align: center;
 }
 
-/* 8. Modality / Service Highlight Subtitle */
 .bento-highlight {
     display: inline-block;
     font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
@@ -152,7 +132,6 @@
     text-align: center;
 }
 
-/* 8. Responsive Breakpoints */
 @media (max-width: 1199.98px) {
     .bento-description {
         font-size: 1.12rem;

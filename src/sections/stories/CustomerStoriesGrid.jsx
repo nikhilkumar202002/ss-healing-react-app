@@ -1,4 +1,3 @@
-// Converted from inline markup in customersstories.php
 import { Link } from 'react-router-dom';
 
 export default function CustomerStoriesGrid() {
@@ -9,7 +8,6 @@ export default function CustomerStoriesGrid() {
       aria-label="Client Testimonials and Experiences"
     >
       <div className="container">
-        {/* Section Header */}
         <div className="testimonials-header text-center mx-auto">
           <p className="testimonials-pretitle">VOICES OF TRANSFORMATION</p>
           <h2 className="testimonials-heading">
@@ -24,7 +22,6 @@ export default function CustomerStoriesGrid() {
             Real reflections from our clients — 33 written journeys and 93 heartfelt messages.
           </p>
         </div>
-        {/* ================= 1. WRITTEN STORIES (4-line clamp) ================= */}
         <div className="cs-block" id="writtenStories">
           <div className="cs-block-head">
             <p className="cs-block-pretitle">
@@ -1131,7 +1128,6 @@ export default function CustomerStoriesGrid() {
             </article>
           </div>
         </div>
-        {/* ================= 2. CLIENT MESSAGES (Slider) ================= */}
         <div className="cs-block" id="messageStories">
           <div className="cs-block-head cs-block-head--split">
             <div>
@@ -3020,7 +3016,6 @@ export default function CustomerStoriesGrid() {
             <div className="swiper-pagination cs-shots-pagination"></div>
           </div>
         </div>
-        {/* Bottom Call to Action Card */}
         <div className="stories-bottom-cta">
           <h3 className="stories-bottom-cta-heading">
             Ready to Write Your Own{" "}

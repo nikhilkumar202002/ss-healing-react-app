@@ -1,8 +1,3 @@
-/**
- * Site-wide configuration (was the variable block at the top of common/header.php
- * and the per-page variables at the top of each PHP page).
- */
-
 export const BRAND_NAME = 'SS Healing Rays';
 export const BRAND_SUBTITLE = 'A Sanctuary for Personal Growth';
 export const SITE_LOGO = '/assets/logo/main-logo-white-border.png';
@@ -42,7 +37,6 @@ export const NAV_ITEMS = [
   { key: 'contact', label: 'Contact', url: '/contact' },
 ];
 
-/** Same "active" rules as header.php */
 export function isNavActive(key, currentPage) {
   return (
     currentPage === key ||
@@ -54,10 +48,6 @@ export function isNavActive(key, currentPage) {
 
 const wa = (number, message) => `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 
-/**
- * One entry per page. `paths` lists every URL that served the page
- * (clean URL + the aliases from .htaccess / router.php).
- */
 export const PAGES = {
   home: {
     paths: ['/'],
@@ -128,7 +118,6 @@ export const PAGES = {
       'Therapeutic Yoga and integrated wellness practices, thoughtfully adapted to the individual at SHAMAA.',
     currentPage: 'shamaa',
     ctaText: 'Book Clarity Call',
-    // Same number as the PHP site used for $whatsapp_url_wellness
     ctaUrl: wa('9966010981', 'Hi, I would like to book a Clarity Call for SHAMAA Therapeutic Yoga.'),
   },
   sravanti: {

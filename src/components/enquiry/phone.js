@@ -3,12 +3,6 @@ import { ENQUIRY_LIMITS } from '@/config/enquiry';
 
 const ALLOWED = /^\+?[0-9\s\-().]*$/;
 
-/**
- * Complete international number ("+919876543210") from the selected country and
- * the number the visitor typed. A number typed with a leading "+" is treated as
- * already international, whatever country is selected. A national trunk prefix
- * ("0") is dropped, except for Italy where the leading 0 is part of the number.
- */
 export function buildInternationalNumber(iso, national) {
   const raw = String(national || '').trim();
   if (!raw) return '';
@@ -19,7 +13,6 @@ export function buildInternationalNumber(iso, national) {
   return `+${country.dial}${digits}`;
 }
 
-/** Error message, or '' when valid. An empty optional number is valid. */
 export function validatePhoneNumber(iso, national, { required = true, label = 'WhatsApp number' } = {}) {
   const raw = String(national || '').trim();
   if (!raw) return required ? `Please enter your ${label}.` : '';

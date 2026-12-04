@@ -1,4 +1,3 @@
-// Converted from products/shamaabanner.php
 export default function ShamaaBanner() {
   return (
     <section
@@ -16,7 +15,6 @@ export default function ShamaaBanner() {
       <div className="container position-relative product-banner-content-wrap">
         <div className="row justify-content-center text-center">
           <div className="col-12 col-lg-11 col-xl-10">
-            {/* Brand Identity: Logo on top and Heading */}
             <div className="ame-hero-brand-header mb-3">
               <div className="ame-hero-logo-wrap mx-auto mb-2">
                 <img
@@ -27,7 +25,6 @@ export default function ShamaaBanner() {
                 />
               </div>
             </div>
-            {/* Hero Title: Strict 2 Lines Layout */}
             <h1 className="product-banner-title mb-3">
               <span className="banner-title-line">Where Yogic Wisdom</span>
               {" "}
@@ -36,13 +33,10 @@ export default function ShamaaBanner() {
                 <em>Art of Healing.</em>
               </span>
             </h1>
-            {/* Story Description Paragraph */}
             <p className="product-banner-subtitle mx-auto mb-4">
               SHAMAA combines the wisdom of yoga and holistic practices to support physical, mental and emotional well-being. With personalized guidance and gentle progression, every individual can begin comfortably, build confidence and grow through consistent practice.
             </p>
-            {/* Action Buttons: Primary WhatsApp Button + Secondary Explore Button */}
             <div className="ame-hero-actions d-flex flex-wrap align-items-center justify-content-center gap-3 pt-2">
-              {/* Button 1: Book a Clarity Call (WhatsApp Link) */}
               <div className="crystal-primary-btn-wrap">
                 <a
                   href="https://wa.me/919966010981?text=Hi%20Sravanti%2C%20I%20would%20like%20to%20book%20a%20Clarity%20Call%20for%20SHAMAA%20Therapeutic%20Yoga%20%26%20Wellness."
@@ -71,7 +65,6 @@ export default function ShamaaBanner() {
                   </span>
                 </a>
               </div>
-              {/* Button 2: Explore Therapeutic Yoga (Frosted Pill CTA) */}
               <a
                 href="#therapeuticYoga"
                 className="btn-hero-crystal-consultation btn-hero-shamaa-explore"

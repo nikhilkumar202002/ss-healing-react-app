@@ -1,11 +1,3 @@
-/**
- * Public enquiry endpoints (no authentication).
- *   GET  /public/service-categories
- *   GET  /public/services?category_id=|founder_id=
- *   GET  /public/services/{slug}
- *   GET  /public/founders
- *   POST /public/enquiries
- */
 import { apiRequest } from '@/lib/api/http';
 import { FOUNDER_PROFILES } from '@/config/enquiry';
 
@@ -37,14 +29,13 @@ export function fetchFounders(options) {
     foundersPromise = apiRequest('/public/founders', options)
       .then((res) => asArray(res.data))
       .catch((err) => {
-        foundersPromise = null; // allow a retry later
+        foundersPromise = null;
         throw err;
       });
   }
   return foundersPromise;
 }
 
-/** Founder id for a profile key ("sravanti"), from config or GET /public/founders. null if unknown. */
 export async function resolveFounderId(key, options) {
   const profile = FOUNDER_PROFILES[key];
   if (!profile) return null;
@@ -55,7 +46,6 @@ export async function resolveFounderId(key, options) {
   return match ? match.id : null;
 }
 
-/** POST is never retried automatically (the backend has no idempotency key). */
 export function submitEnquiry(payload, options) {
   return apiRequest('/public/enquiries', { method: 'POST', body: payload, timeoutMs: 30000, ...options });
 }

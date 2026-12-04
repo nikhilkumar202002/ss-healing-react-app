@@ -1,4 +1,3 @@
-// Converted from inline markup in shamaa.php
 export default function ShamaaWellnessAbout() {
   return (
     <section

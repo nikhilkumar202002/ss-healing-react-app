@@ -1,19 +1,7 @@
-/**
- * Minimal JSON client for the public Laravel API.
- * Never logs request or response bodies (they contain visitors' personal details).
- */
 import { API_BASE_URL } from '@/config/api';
 
 const DEFAULT_TIMEOUT_MS = 20000;
 
-/**
- * kind: 'config'  – API base URL not configured
- *       'network' – offline / DNS / CORS / connection reset
- *       'timeout' – no response within the timeout
- *       'aborted' – cancelled by the caller (stale request)
- *       'http'    – non-2xx response (status, message, errors, retryAfter set)
- *       'invalid' – 2xx response that is not the expected JSON envelope
- */
 export class ApiError extends Error {
   constructor(kind, { status = 0, message = '', errors = null, retryAfter = null } = {}) {
     super(message || kind);

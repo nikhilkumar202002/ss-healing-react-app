@@ -1,4 +1,3 @@
-// Converted from inline markup in shamaa.php
 export default function ShamaaWellnessOfferings() {
   return (
     <section
@@ -6,7 +5,6 @@ export default function ShamaaWellnessOfferings() {
       id="wellnessOfferings"
       aria-label="Therapeutic Yoga – Begin Where You Are"
     >
-      {/* Decorative Corner Leaves */}
       <div className="shamaa-leaf-decoration shamaa-leaf-top-left" aria-hidden="true">
         <img src="/assets/product/shamaa/leaf.png" alt="" className="shamaa-leaf-img" loading="lazy" />
       </div>
@@ -15,7 +13,6 @@ export default function ShamaaWellnessOfferings() {
       </div>
       <div id="therapeuticYoga" className="position-absolute" style={{ top: "-95px" }}></div>
       <div className="container position-relative" style={{ zIndex: "2" }}>
-        {/* Row 1: Left Main Content | Right Hero Image */}
         <div className="row align-items-center g-4 g-lg-5 mb-5 pb-lg-3">
           <div className="col-12 col-lg-6">
             <p className="wellness-pretitle">SHAMAA YOGIC OFFERINGS</p>
@@ -46,7 +43,6 @@ export default function ShamaaWellnessOfferings() {
             </div>
           </div>
         </div>
-        {/* Row 2: Supporting Services (3 Cards with Image) */}
         <div className="shamaa-supporting-services-wrapper pt-3">
           <div className="shamaa-supporting-header text-center max-w-700 mx-auto mb-4 mb-lg-5">
             <p className="wellness-pretitle mb-1">COMPLEMENTARY PRACTICES</p>
@@ -109,14 +105,12 @@ export default function ShamaaWellnessOfferings() {
             </div>
           </div>
         </div>
-        {/* Row 3: Supporting Practices – Smaller Horizontal Cards Carousel */}
         <div className="shamaa-practices-carousel-wrapper mt-5 pt-4 pt-lg-5">
           <div className="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-end mb-4">
             <div>
               <p className="wellness-pretitle mb-1">SUPPORTING PRACTICES</p>
               <h3 className="shamaa-supporting-title">Specialized Practices &amp; Techniques</h3>
             </div>
-            {/* Carousel Nav Arrows */}
             <div className="shamaa-practices-nav d-none d-md-flex align-items-center gap-2 mt-3 mt-md-0">
               <button
                 type="button"
@@ -135,7 +129,6 @@ export default function ShamaaWellnessOfferings() {
               </button>
             </div>
           </div>
-          {/* Swiper Container */}
           <div className="swiper shamaa-practices-swiper" id="shamaaPracticesSwiper">
             <div className="swiper-wrapper">
               <div className="swiper-slide shamaa-practice-slide">
@@ -265,10 +258,8 @@ export default function ShamaaWellnessOfferings() {
                 </div>
               </div>
             </div>
-            {/* Pagination Dots */}
             <div className="swiper-pagination shamaa-practices-pagination mt-4"></div>
           </div>
-          {/* Action Button: Book a Clarity Call on WhatsApp */}
           <div className="shamaa-practices-action text-center mt-4 pt-2">
             <a
               href="https://wa.me/919966010981?text=Hi%20Sravanti%2C%20I%20would%20like%20to%20book%20a%20Clarity%20Call%20for%20SHAMAA%20Therapeutic%20Yoga%20%26%20Supporting%20Practices."

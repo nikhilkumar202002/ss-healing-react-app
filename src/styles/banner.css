@@ -1,15 +1,3 @@
-/* ==========================================================================
-   Hero Banner Swiper Component - SS Healing Rays
-   Matches Screenshot Design:
-     - 100vh Full Viewport Height
-     - Swiper.js Crossfade & Image Ken-Burns Motion
-     - Headline: Playfair Display with Italic Accent Words ("Indulge in Wellness, Surrounded by Elegance")
-     - Subtitle: Sans-serif Clean Description
-     - Dual CTA Buttons: White Pill Primary + Translucent Ghost Secondary
-     - Glassmorphism Navigation & Pill Pagination
-   ========================================================================== */
-
-/* 1. Main Hero Section & Swiper Container */
 .hero-banner-section {
     position: relative;
     width: 100%;
@@ -26,7 +14,6 @@
     position: relative;
 }
 
-/* 2. Slide Layout & Background Images */
 .hero-banner-swiper .swiper-slide {
     position: relative;
     width: 100%;
@@ -51,12 +38,10 @@
     will-change: transform;
 }
 
-/* Ken Burns Subtle Zoom on Active Slide */
 .hero-banner-swiper .swiper-slide-active .banner-bg-img {
     transform: scale(1.08);
 }
 
-/* 3. Slight Black Overlay with Linear Gradient from Bottom to Top */
 .hero-banner-swiper .banner-overlay {
     position: absolute;
     inset: 0;
@@ -73,7 +58,6 @@
     pointer-events: none;
 }
 
-/* 4. Banner Content Wrapper & Alignment */
 .hero-banner-swiper .banner-content {
     position: relative;
     z-index: 10;
@@ -85,11 +69,10 @@
     color: #ffffff;
 }
 
-/* 5. Typography: Headline with Marcellus for unhighlighted text and Playfair Display for highlighted text */
 .hero-banner-swiper .banner-title {
     font-family: var(--brand-font-marcellus, 'Marcellus', serif);
     font-size: clamp(2.35rem, 5.2vw, 4.4rem);
-    font-weight: 500; /* Medium weight */
+    font-weight: 500;
     line-height: 1.18;
     letter-spacing: -0.01em;
     color: #ffffff;
@@ -100,20 +83,18 @@
     transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Highlighted Accent Words in Playfair Display (Italic) */
 .hero-banner-swiper .banner-title em,
 .hero-banner-swiper .banner-title .fst-italic,
 .hero-banner-swiper .banner-title .highlight-serif,
 .hero-banner-swiper .banner-title i {
     font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif) !important;
     font-style: italic !important;
-    font-weight: 500 !important; /* Medium weight */
+    font-weight: 500 !important;
     letter-spacing: 0.02em;
     display: inline-block;
     text-shadow: none !important;
 }
 
-/* Sub-headline / Description in Lato font */
 .hero-banner-swiper .banner-description {
     font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
     font-size: clamp(1.05rem, 1.8vw, 1.25rem);
@@ -128,7 +109,6 @@
     transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.15s, transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.15s;
 }
 
-/* Call to Action Actions Wrapper */
 .hero-banner-swiper .banner-actions {
     display: flex;
     flex-wrap: wrap;
@@ -140,7 +120,6 @@
     transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.28s, transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.28s;
 }
 
-/* Active Slide Staggered Entrance */
 .hero-banner-swiper .swiper-slide-active .banner-title,
 .hero-banner-swiper .swiper-slide-active .banner-description,
 .hero-banner-swiper .swiper-slide-active .banner-actions {
@@ -148,11 +127,6 @@
     transform: translateY(0);
 }
 
-/* ==========================================================================
-   6. Dual CTA Buttons
-   Button 1: White Pill (.Btn-Container / .Btn-Banner-Primary)
-   Button 2: Secondary Button (.Btn-Banner-Ghost) - Clean, NO border radius on base
-   ========================================================================== */
 .Btn-Banner-Primary {
     background-color: #ffffff !important;
     border: 1.5px solid transparent !important;
@@ -161,7 +135,7 @@
 
 .Btn-Banner-Primary .text {
     color: var(--heading-color, #111133) !important;
-    font-weight: 500; /* Medium weight */
+    font-weight: 500;
 }
 
 .Btn-Banner-Primary .icon-Container {
@@ -176,7 +150,6 @@
     font-size: 0 !important;
 }
 
-/* Base Icon Color: Pure White */
 .Btn-Banner-Primary .icon-Container .btn-arrow-svg,
 .Btn-Banner-Primary .icon-Container i {
     color: #ffffff !important;
@@ -210,12 +183,11 @@
     transform: translate(2px, -2px);
 }
 
-/* Button 2: Secondary Button (Reserve Your Suite ↗) - NO outer border */
 .Btn-Banner-Ghost {
     background-color: transparent !important;
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
-    border: none !important; /* Removed outer border */
+    border: none !important;
     border-radius: 0 !important;
     box-shadow: none !important;
     transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -224,7 +196,7 @@
 .Btn-Banner-Ghost .text {
     color: #ffffff !important;
     font-family: var(--brand-font-sans, 'Lato', sans-serif);
-    font-weight: 500; /* Medium weight */
+    font-weight: 500;
 }
 
 .Btn-Banner-Ghost .icon-Container {
@@ -240,7 +212,6 @@
     font-size: 0 !important;
 }
 
-/* Base Icon Color: Pure White */
 .Btn-Banner-Ghost .icon-Container .btn-arrow-svg,
 .Btn-Banner-Ghost .icon-Container i {
     color: #ffffff !important;
@@ -277,7 +248,6 @@
     transform: translate(2px, -2px);
 }
 
-/* 7. Swiper Navigation Controls */
 .hero-banner-section .swiper-button-prev,
 .hero-banner-section .swiper-button-next {
     width: 54px;
@@ -314,12 +284,10 @@
     right: 2rem;
 }
 
-/* 8. Dotted Slider Removed Per Request */
 .hero-banner-section .swiper-pagination {
     display: none !important;
 }
 
-/* 9. Responsive Adjustments */
 @media (max-width: 991.98px) {
     .hero-banner-section .swiper-button-prev,
     .hero-banner-section .swiper-button-next {
@@ -339,7 +307,6 @@
 }
 
 @media (max-width: 767.98px) {
-    /* Mobile Banner Height: 70vh */
     .hero-banner-section {
         height: 70vh !important;
         height: 70dvh !important;
@@ -349,7 +316,7 @@
     }
     .hero-banner-section .swiper-button-prev,
     .hero-banner-section .swiper-button-next {
-        display: none; /* Hide arrows on mobile for clean screen */
+        display: none;
     }
     .hero-banner-swiper .banner-content {
         padding: 0 1.15rem;
@@ -410,9 +377,6 @@
     }
 }
 
-/* ==========================================================================
-   Static Full-Height Hero Banner (e.g., About Us Banner - No Slider Needed)
-   ========================================================================== */
 .static-hero-banner {
     position: relative;
     width: 100%;
@@ -524,7 +488,7 @@
 
 @media (max-width: 991.98px) {
     .static-hero-banner {
-        height: 70vh; /* Responsive 70vh on mobile screens matching request */
+        height: 70vh;
         min-height: 500px;
     }
     .static-hero-banner .banner-title {

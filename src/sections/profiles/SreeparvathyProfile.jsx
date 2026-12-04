@@ -1,4 +1,3 @@
-// Converted from inline markup in sreeparvathy.php
 import { Link } from 'react-router-dom';
 
 export default function SreeparvathyProfile() {
@@ -10,13 +9,7 @@ export default function SreeparvathyProfile() {
     >
       <div className="container">
         <div className="row g-4 g-xl-5 align-items-start">
-          {/*
-            ==============================================================
-            1. LEFT COLUMN: Main Scrollable Content
-            ==============================================================
-          */}
           <div className="col-12 col-lg-7 col-xl-7 profile-content-scroll-col">
-            {/* Breadcrumb Navigation */}
             <nav className="profile-breadcrumb mb-3" aria-label="Breadcrumb">
               <ol className="breadcrumb mb-0">
                 <li className="breadcrumb-item">
@@ -28,7 +21,6 @@ export default function SreeparvathyProfile() {
                 <li className="breadcrumb-item active" aria-current="page">Sreeparvathy C M</li>
               </ol>
             </nav>
-            {/* Practitioner Eyebrow Badge & Title */}
             <div className="profile-pretitle-badge">
               <i className="bi bi-flower1" aria-hidden="true"></i>
               {" "}
@@ -37,7 +29,6 @@ export default function SreeparvathyProfile() {
             <span className="profile-title-tagline d-block">
               Trauma-Informed Wellness Coach • Emotional Wellness Practitioner • Educator &amp; Mentor
             </span>
-            {/* Main Hero Headline */}
             <h1 className="profile-hero-title">
               <span className="d-block">Emotional Wellness. Human Growth.</span>
               {" "}
@@ -45,11 +36,9 @@ export default function SreeparvathyProfile() {
                 <em>Lasting Transformation.</em>
               </span>
             </h1>
-            {/* Lead Paragraph */}
             <p className="profile-lead-sub">
               Helping individuals and organisations build emotional resilience, self-awareness and well-being through trauma-informed coaching, emotional wellness and experiential learning.
             </p>
-            {/* Hero Action Buttons */}
             <div className="profile-hero-actions">
               <a
                 href="https://wa.me/919000606792?text=Hi%20Sreeparvathy%2C%20I%20would%20like%20to%20book%20a%20coaching%20consultation."
@@ -102,7 +91,6 @@ export default function SreeparvathyProfile() {
                 </span>
               </a>
               {" "}
-              {/* Enquiry form limited to this practitioner's services */}
               <button
                 type="button"
                 className="Btn-Container Btn-Profile-Secondary"
@@ -130,11 +118,6 @@ export default function SreeparvathyProfile() {
                 </span>
               </button>
             </div>
-            {/*
-              ==============================================================
-              SECTION 02 — AREAS OF EXPERTISE
-              ==============================================================
-            */}
             <div className="profile-pillars-section mb-5" id="areas-of-expertise">
               <div className="profile-pillars-header mb-4">
                 <div className="profile-pillars-badge">
@@ -148,7 +131,6 @@ export default function SreeparvathyProfile() {
                 </h2>
               </div>
               <div className="profile-pillars-grid">
-                {/* 01 · TRAUMA-INFORMED COACHING */}
                 <div className="profile-pillar-card">
                   <div className="profile-pillar-content">
                     <div className="profile-pillar-header-row">
@@ -160,7 +142,6 @@ export default function SreeparvathyProfile() {
                     </p>
                   </div>
                 </div>
-                {/* 02 · EMOTIONAL WELLNESS & EFT */}
                 <div className="profile-pillar-card">
                   <div className="profile-pillar-content">
                     <div className="profile-pillar-header-row">
@@ -172,7 +153,6 @@ export default function SreeparvathyProfile() {
                     </p>
                   </div>
                 </div>
-                {/* 03 · REIKI & ENERGY HEALING */}
                 <div className="profile-pillar-card">
                   <div className="profile-pillar-content">
                     <div className="profile-pillar-header-row">
@@ -184,7 +164,6 @@ export default function SreeparvathyProfile() {
                     </p>
                   </div>
                 </div>
-                {/* 04 · EMOTIONAL INTELLIGENCE & WORKPLACE WELL-BEING */}
                 <div className="profile-pillar-card">
                   <div className="profile-pillar-content">
                     <div className="profile-pillar-header-row">
@@ -198,11 +177,6 @@ export default function SreeparvathyProfile() {
                 </div>
               </div>
             </div>
-            {/*
-              ==============================================================
-              SECTION 03 — SHORT ABOUT
-              ==============================================================
-            */}
             <div className="profile-story-block" id="about-sreeparvathy">
               <h2 className="profile-section-heading">
                 Understanding People.{" "}
@@ -217,18 +191,12 @@ export default function SreeparvathyProfile() {
                 </p>
               </div>
             </div>
-            {/*
-              ==============================================================
-              SECTION 04 — TWO AUDIENCE PATHWAYS
-              ==============================================================
-            */}
             <div className="profile-story-block" id="audience-pathways">
               <h2 className="profile-section-heading">
                 Supporting{" "}
                 <em>Individuals &amp; Organisations</em>
               </h2>
               <div className="profile-pathways-grid">
-                {/* Pathway 1: For Individuals */}
                 <div className="profile-pathway-card">
                   <div>
                     <span className="profile-pathway-badge">
@@ -241,7 +209,6 @@ export default function SreeparvathyProfile() {
                     </p>
                   </div>
                 </div>
-                {/* Pathway 2: For Organisations & Institutions */}
                 <div className="profile-pathway-card">
                   <div>
                     <span className="profile-pathway-badge">
@@ -256,11 +223,6 @@ export default function SreeparvathyProfile() {
                 </div>
               </div>
             </div>
-            {/*
-              ==============================================================
-              SECTION 05 — TESTIMONIALS & TRAINING HIGHLIGHTS
-              ==============================================================
-            */}
             <div className="profile-testimonials-stream mb-5" id="testimonials">
               <div className="profile-testimonials-header">
                 <div>
@@ -270,10 +232,8 @@ export default function SreeparvathyProfile() {
                   </h3>
                 </div>
               </div>
-              {/* Continuous Scrolling Marquee Track for Personal Testimonials */}
               <div className="profile-testimonials-track-wrapper">
                 <div className="profile-testimonials-marquee">
-                  {/* Testimonial 1 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -285,7 +245,6 @@ export default function SreeparvathyProfile() {
                       <span className="profile-testi-tag">Stress Relief</span>
                     </div>
                   </article>
-                  {/* Testimonial 2 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -297,7 +256,6 @@ export default function SreeparvathyProfile() {
                       <span className="profile-testi-tag">Burnout Recovery</span>
                     </div>
                   </article>
-                  {/* Testimonial 3 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -309,7 +267,6 @@ export default function SreeparvathyProfile() {
                       <span className="profile-testi-tag">Emotional Freedom</span>
                     </div>
                   </article>
-                  {/* Testimonial 4 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -321,7 +278,6 @@ export default function SreeparvathyProfile() {
                       <span className="profile-testi-tag">Nervous System</span>
                     </div>
                   </article>
-                  {/* Testimonial 5 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -333,7 +289,6 @@ export default function SreeparvathyProfile() {
                       <span className="profile-testi-tag">Anxiety Healing</span>
                     </div>
                   </article>
-                  {/* Testimonial 6 */}
                   <article className="profile-testi-card">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -345,7 +300,6 @@ export default function SreeparvathyProfile() {
                       <span className="profile-testi-tag">Inner Sovereignty</span>
                     </div>
                   </article>
-                  {/* DUPLICATE SET FOR SEAMLESS INFINITE LOOP */}
                   <article className="profile-testi-card" aria-hidden="true">
                     <div className="profile-testi-stars">★★★★★</div>
                     <p className="profile-testi-quote">
@@ -414,7 +368,6 @@ export default function SreeparvathyProfile() {
                   </article>
                 </div>
               </div>
-              {/* Distinct Subsection: Training & Facilitation Highlights */}
               <div className="profile-training-highlights-section" id="training-highlights">
                 <h4 className="profile-section-heading mb-2">
                   Training &amp; Facilitation{" "}
@@ -424,7 +377,6 @@ export default function SreeparvathyProfile() {
                   Editorial summaries of institutional and corporate engagements led by Sreeparvathy C M:
                 </p>
                 <div className="profile-highlights-grid">
-                  {/* Highlight 1 */}
                   <div className="profile-highlight-card">
                     <h5 className="profile-highlight-title">Workplace Productivity &amp; Well-being</h5>
                     <span className="profile-highlight-org">
@@ -435,7 +387,6 @@ export default function SreeparvathyProfile() {
                       A corporate session exploring how employee well-being can support focus, energy and productivity.
                     </p>
                   </div>
-                  {/* Highlight 2 */}
                   <div className="profile-highlight-card">
                     <h5 className="profile-highlight-title">Freshers’ Orientation</h5>
                     <span className="profile-highlight-org">
@@ -446,7 +397,6 @@ export default function SreeparvathyProfile() {
                       A practical session for incoming students. Participants described the content as insightful and helpful, highlighting perspectives they had not previously considered.
                     </p>
                   </div>
-                  {/* Highlight 3 */}
                   <div className="profile-highlight-card">
                     <h5 className="profile-highlight-title">Emotional Intelligence</h5>
                     <span className="profile-highlight-org">
@@ -457,7 +407,6 @@ export default function SreeparvathyProfile() {
                       An engaging learning session for a group of trainers, focused on building awareness and applying emotional intelligence in training and professional interactions.
                     </p>
                   </div>
-                  {/* Highlight 4 */}
                   <div className="profile-highlight-card">
                     <h5 className="profile-highlight-title">Mindset Mastery</h5>
                     <span className="profile-highlight-org">
@@ -471,11 +420,6 @@ export default function SreeparvathyProfile() {
                 </div>
               </div>
             </div>
-            {/*
-              ==============================================================
-              SECTION 06 — FINAL CALL TO ACTION
-              ==============================================================
-            */}
             <div className="profile-clarity-section mb-4" id="lets-work-together">
               <h2 className="profile-section-heading">
                 Let’s Work{" "}
@@ -537,7 +481,6 @@ export default function SreeparvathyProfile() {
                 </a>
               </div>
             </div>
-            {/* LinkedIn Discreet Profile Callout */}
             <div className="profile-linkedin-callout">
               <div className="profile-linkedin-text-wrap">
                 <i className="bi bi-linkedin profile-linkedin-icon"></i>
@@ -557,14 +500,8 @@ export default function SreeparvathyProfile() {
               </a>
             </div>
           </div>
-          {/*
-            ==============================================================
-            2. RIGHT COLUMN: Sticky / Static Portrait Image Card
-            ==============================================================
-          */}
           <div className="col-12 col-lg-5 col-xl-5 profile-media-sticky-col">
             <div className="profile-sticky-media-wrap">
-              {/* Portrait Card */}
               <div className="profile-portrait-card">
                 <div className="profile-portrait-frame">
                   <img
@@ -574,13 +511,11 @@ export default function SreeparvathyProfile() {
                   />
                 </div>
               </div>
-              {/* Sticky Quick Actions Card */}
               <div className="profile-sticky-actions-card">
                 <h4 className="profile-sticky-contact-title mt-0">Sreeparvathy C M</h4>
                 <p className="profile-sticky-contact-desc mb-2">
                   Trauma-Informed Wellness Coach • Emotional Wellness Practitioner • Educator &amp; Mentor
                 </p>
-                {/* Profile Meta Details */}
                 <ul className="profile-sticky-meta-list">
                   <li className="profile-sticky-meta-item">
                     <i className="bi bi-whatsapp"></i>

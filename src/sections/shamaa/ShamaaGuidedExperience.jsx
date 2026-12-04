@@ -1,4 +1,3 @@
-// Converted from inline markup in shamaa.php
 export default function ShamaaGuidedExperience() {
   return (
     <section
@@ -9,7 +8,6 @@ export default function ShamaaGuidedExperience() {
       <div id="onlineWellness" className="position-absolute" style={{ top: "-95px" }}></div>
       <div className="container">
         <div className="shamaa-guided-row-content">
-          {/* Section Header (Centered) */}
           <div className="shamaa-guided-header text-center max-w-860 mx-auto mb-5">
             <p className="wellness-pretitle mb-2">PERSONAL GUIDANCE, WHEREVER YOU ARE</p>
             <h2 className="shamaa-guided-heading mb-2">
@@ -68,7 +66,6 @@ export default function ShamaaGuidedExperience() {
       <div className="shamaa-slider-row mt-5 pt-2 pt-lg-4">
         <div className="shamaa-infinite-marquee" aria-label="SHAMAA Experience Visual Journey">
           <div className="shamaa-marquee-track">
-            {/* Track Group A */}
             <div className="shamaa-marquee-group">
               <div className="shamaa-slider-card">
                 <img
@@ -127,7 +124,6 @@ export default function ShamaaGuidedExperience() {
                 />
               </div>
             </div>
-            {/* Track Group B (Duplicated for 100% seamless infinite drift) */}
             <div className="shamaa-marquee-group" aria-hidden="true">
               <div className="shamaa-slider-card">
                 <img
@@ -189,7 +185,6 @@ export default function ShamaaGuidedExperience() {
           </div>
         </div>
       </div>
-      {/* Bottom Action Button (Centered below Image Scrolling) */}
       <div className="shamaa-guided-bottom-action text-center mt-5 pt-2 pt-lg-3 d-flex flex-column align-items-center justify-content-center">
         <a
           href="https://wa.me/919966010981?text=Hi%20Sravanti%2C%20I%20would%20like%20to%20book%20a%20Clarity%20Call%20for%20SHAMAA%20Online%20Wellness%20Sessions."

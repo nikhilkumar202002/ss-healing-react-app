@@ -1,12 +1,3 @@
-/* ==========================================================================
-   Our Identity Section Component - SS Healing Rays (About Us Page)
-   Features:
-     - Full-Width Banner with Background Image (assets/images/about/our-dentity.jpg)
-     - Soft Center Radial Gradient Overlay to ensure crisp readability
-     - Strict 2-Line Headline (Marcellus + Playfair Display Italic Highlight)
-     - Poetic Subtitle and Full-Width Center-Aligned Description
-   ========================================================================== */
-
 .identity-section {
     position: relative;
     padding: clamp(5rem, 7vw, 7rem) 0;
@@ -20,7 +11,6 @@
     overflow: hidden;
 }
 
-/* Center Overlap Radial Gradient (Increased Size & Opacity) */
 .identity-radial-overlay {
     position: absolute;
     top: 50%;
@@ -52,7 +42,6 @@
     padding: 0 clamp(1.5rem, 5vw, 4.5rem);
 }
 
-/* Centered Content Wrap */
 .identity-content-wrap {
     max-width: 1120px;
     width: 100%;
@@ -61,7 +50,6 @@
     text-align: center;
 }
 
-/* Eyebrow Badge (Unified Brand Design) */
 .identity-badge {
     display: inline-flex;
     align-items: center;
@@ -100,7 +88,6 @@
     line-height: 1;
 }
 
-/* Main Heading (Strict 2 Lines) */
 .identity-heading {
     font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
     font-size: clamp(2.1rem, 3.4vw, 3rem);
@@ -127,7 +114,6 @@
     color: var(--secondary-color, #ba436c);
 }
 
-/* Subtitle Tagline */
 .identity-subtitle {
     font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
     font-style: italic;
@@ -140,7 +126,6 @@
     text-wrap: balance;
 }
 
-/* Full-Width Description Paragraph */
 .identity-description-wrap {
     width: 100%;
     max-width: 960px;
@@ -163,7 +148,6 @@
     margin-bottom: 0;
 }
 
-/* Call to Action Button */
 .identity-actions {
     margin-top: clamp(1.75rem, 2.5vw, 2.5rem);
     position: relative;
@@ -227,7 +211,6 @@
     transform: translateY(-1px);
 }
 
-/* Responsive Adaptations */
 @media (max-width: 991.98px) {
     .identity-section {
         padding: clamp(4rem, 6vw, 5rem) 0;

@@ -1,16 +1,9 @@
-/* ==========================================================================
-   Masonry Gallery Grid & Interactive Lightbox Component
-   SS Healing Rays
-   Typography: Marcellus for headings, Playfair Display for highlighted accents
-   ========================================================================== */
-
 .masonry-gallery-section {
     position: relative;
     padding: 5rem 0 6rem;
     background: #ffffff;
 }
 
-/* 1. Header Area */
 .masonry-header {
     margin-bottom: 3.5rem;
 }
@@ -54,7 +47,6 @@
     line-height: 1.6;
 }
 
-/* 2. Pure CSS Columns Masonry Grid (All Images) */
 .masonry-columns {
     column-count: 4;
     column-gap: 22px;
@@ -89,7 +81,6 @@
     }
 }
 
-/* 3. Masonry Item Card */
 .masonry-item {
     break-inside: avoid;
     -webkit-column-break-inside: avoid;
@@ -129,7 +120,6 @@
     transform: scale(1.06);
 }
 
-/* 4. Hover Vignette Overlay */
 .masonry-overlay {
     position: absolute;
     inset: 0;
@@ -166,5 +156,4 @@
     color: #ffffff;
     line-height: 1.3;
 }
-
 

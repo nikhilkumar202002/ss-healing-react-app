@@ -1,4 +1,3 @@
-// Converted from home/counter.php
 export default function Counter() {
   return (
     <section className="counter-section" id="counter" aria-label={"SS Healing Rays Impact & Experience"}>

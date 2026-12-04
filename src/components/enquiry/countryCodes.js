@@ -1,8 +1,3 @@
-/**
- * Country calling codes for the WhatsApp number field. ISO code is the option
- * value because some calling codes are shared (+1 US/Canada, +7 Russia/Kazakhstan).
- * India is the default and listed first; the rest are alphabetical.
- */
 const RAW =
   'IN:India:91|AF:Afghanistan:93|AL:Albania:355|DZ:Algeria:213|AD:Andorra:376|AO:Angola:244|AR:Argentina:54|AM:Armenia:374|' +
   'AU:Australia:61|AT:Austria:43|AZ:Azerbaijan:994|BS:Bahamas:1|BH:Bahrain:973|BD:Bangladesh:880|BB:Barbados:1|BY:Belarus:375|' +

@@ -1,4 +1,3 @@
-// Converted from home/aboutus.php
 import { Link } from 'react-router-dom';
 
 export default function HomeAboutUs() {
@@ -8,7 +7,6 @@ export default function HomeAboutUs() {
         <div className="row align-items-center justify-content-center about-grid-row">
           <div className="col-12 col-lg-auto col-about-content order-2 order-lg-1">
             <div className="about-content">
-              {/* Sacred Lotus Flower Badge (PiFlowerLotusThin) */}
               <div className="about-badge">
                 <svg
                   className="about-badge-icon"
@@ -22,7 +20,6 @@ export default function HomeAboutUs() {
                 </svg>
                 <span>ABOUT SS HEALING RAYS</span>
               </div>
-              {/* Main About Heading: "What Makes Our / Healing Unique." */}
               <h3 className="about-heading">
                 <span className="title-line-1">What Makes Our</span>
                 {" "}
@@ -32,11 +29,9 @@ export default function HomeAboutUs() {
                   <span className="title-highlight">Unique.</span>
                 </span>
               </h3>
-              {/* Compassionate Description */}
               <p className="about-description">
                 We offer a compassionate, non-judgmental space, combining healing modalities to suit your needs and pace. Many clients report meaningful shifts early in their journey. Beyond sessions, we share simple tools to help you navigate life with greater confidence and independence. Our nurturing community offers connection and encouragement along the way. We support you as you find your wings—and celebrate seeing you fly.
               </p>
-              {/* Main Reusable Button Component */}
               <div className="about-actions">
                 <Link to="/aboutus" className="Btn-Container Btn-About-Primary">
                   <span className="text">Learn More</span>
@@ -61,7 +56,6 @@ export default function HomeAboutUs() {
               </div>
             </div>
           </div>
-          {/* Right Column: Parabolic Arch Image Card */}
           <div className="col-12 col-lg-auto col-about-image d-flex justify-content-center order-1 order-lg-2">
             <div className="about-image-card">
               <img src="/assets/images/about-image.jpeg" alt="What Makes Our Healing Unique." loading="lazy" />

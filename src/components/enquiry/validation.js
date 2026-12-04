@@ -1,14 +1,11 @@
 import { ENQUIRY_LIMITS } from '@/config/enquiry';
 import { validatePhoneNumber } from '@/components/enquiry/phone';
 
-// Pragmatic check; Laravel's email:rfc rule remains the source of truth.
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const LINK = /(https?:\/\/|www\.)/gi;
 
-/** Field order, used to focus the first invalid field. */
 export const FIELD_ORDER = ['name', 'email', 'location', 'phone', 'callPhone', 'category', 'service', 'founder', 'message', 'consent'];
 
-/** Laravel error keys → form fields. */
 export const SERVER_FIELD_MAP = {
   name: 'name',
   email: 'email',
@@ -20,11 +17,6 @@ export const SERVER_FIELD_MAP = {
   message: 'message',
 };
 
-/**
- * @param values form values
- * @param ctx { service: selected service object|null, founderFieldVisible: bool }
- * @returns {Record<string,string>} field → message
- */
 export function validateEnquiry(values, { service, founderFieldVisible }) {
   const errors = {};
   const L = ENQUIRY_LIMITS;

@@ -1,14 +1,3 @@
-/* ==========================================================================
-   Individual Journey Approach Component - SS Healing Rays (About Us Page)
-   Layout: Left Column Content | Right Column Sanctuary Image (Equal Height, No Border)
-   Specifications:
-     - Soft sanctuary background (#faf7f5)
-     - Single unified full paragraph description
-     - Right image matches exact height of left column
-     - No border on image or card
-     - Responsive mobile styling
-   ========================================================================== */
-
 .approach-section {
     position: relative;
     padding: 100px 0;
@@ -27,7 +16,6 @@
     }
 }
 
-/* 1. Left Content Column */
 .col-approach-content {
     display: flex;
 }
@@ -40,7 +28,6 @@
     padding: clamp(0.5rem, 1vw, 1.25rem) 0;
 }
 
-/* Eyebrow Badge (Unified Brand Design) */
 .approach-badge {
     display: inline-flex;
     align-items: center;
@@ -72,7 +59,6 @@
     line-height: 1;
 }
 
-/* Main Heading */
 .approach-heading {
     font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
     font-size: clamp(2.1rem, 3.2vw, 2.85rem);
@@ -97,7 +83,6 @@
     margin-top: 0.25rem;
 }
 
-/* Approach Pathways Offerings List */
 .approach-pathways {
     display: flex;
     flex-direction: column;
@@ -154,7 +139,6 @@
     margin: 0;
 }
 
-/* Full Paragraph Description Fallback */
 .approach-description {
     font-family: var(--brand-font-sans, 'Lato', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
     font-size: clamp(1rem, 1.1vw, 1.08rem);
@@ -165,7 +149,6 @@
     letter-spacing: 0.005em;
 }
 
-/* 2. Right Column Image (Equal Height, No Border) */
 .col-approach-image {
     display: flex;
 }
@@ -206,7 +189,6 @@
     transform: scale(1.03);
 }
 
-/* 3. Responsive Breakpoints */
 @media (max-width: 991.98px) {
     .approach-section {
         padding: clamp(3.5rem, 5.5vw, 4.5rem) 0;

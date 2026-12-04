@@ -1,14 +1,3 @@
-/**
- * State and API logic for the enquiry form, shared by every display mode
- * (full page, embedded section, modal).
- *
- * Practitioner handling follows the API only, never hardcoded ids or names:
- *   - one eligible founder            → field hidden, Laravel assigns, no preferred_founder_id sent
- *   - several + requires_founder_selection → visitor must choose (radio buttons)
- *   - several, approved routing rule  → field hidden, Laravel routes
- *     (a founder-profile context still sends that founder as a preference)
- *   - none eligible                   → submission blocked with a friendly message
- */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { DEFAULT_COUNTRY } from '@/components/enquiry/countryCodes';
 import { buildInternationalNumber } from '@/components/enquiry/phone';
@@ -45,7 +34,6 @@ const blankValues = () => ({
   honeypot: '',
 });
 
-/** values key → error key */
 const ERROR_KEY = { country: 'phone', callCountry: 'callPhone', categoryId: 'category', serviceId: 'service', founderId: 'founder' };
 const errorKeyFor = (field) => ERROR_KEY[field] || field;
 
@@ -98,16 +86,6 @@ function interpretSubmitError(err, { founderFieldVisible }) {
   return { fieldErrors: {}, message: 'We couldn’t submit your enquiry. Please try again.' };
 }
 
-/**
- * @param {object} options
- * @param {number} [options.defaultCategoryId]
- * @param {number} [options.defaultServiceId]
- * @param {string} [options.defaultServiceSlug]  preferred over defaultServiceId
- * @param {number} [options.preferredFounderId]  limit to this founder's services and preselect them
- * @param {string} [options.founder]             FOUNDER_PROFILES key, resolved to preferredFounderId
- * @param {boolean} [options.lockService]        keep the preselected category/service fixed
- * @param {string} [options.originPage]          defaults to the current pathname
- */
 export function useEnquiryForm(options = {}) {
   const {
     defaultCategoryId,
@@ -128,7 +106,6 @@ export function useEnquiryForm(options = {}) {
   const [submission, setSubmission] = useState({ status: 'idle', message: '', enquiryNo: '' });
   const [reloadKey, setReloadKey] = useState(0);
 
-  // Founder scope: { founderId, services } when opened from a practitioner profile.
   const scopeRef = useRef({ founderId: null, services: null });
   const servicesReq = useRef({ id: 0, controller: null });
   const submittingRef = useRef(false);
@@ -143,7 +120,6 @@ export function useEnquiryForm(options = {}) {
     [preferredFounderId]
   );
 
-  /** Load the services of a category. Stale responses are aborted/ignored. */
   const loadServices = useCallback(
     async (categoryId, { selectServiceId } = {}) => {
       servicesReq.current.controller?.abort();
@@ -178,7 +154,7 @@ export function useEnquiryForm(options = {}) {
       if (selectServiceId) {
         const match = items.find((s) => sameId(s.id, selectServiceId));
         setValues((v) => {
-          if (!sameId(v.categoryId, categoryId)) return v; // visitor moved on meanwhile
+          if (!sameId(v.categoryId, categoryId)) return v;
           if (!match) return { ...v, serviceId: '', founderId: '' };
           const keepFounder = v.founderId && (match.eligible_founders || []).some((f) => sameId(f.id, v.founderId));
           return { ...v, serviceId: String(match.id), founderId: keepFounder ? v.founderId : defaultFounderFor(match) };
@@ -188,7 +164,6 @@ export function useEnquiryForm(options = {}) {
     [defaultFounderFor]
   );
 
-  // Initial load (and "Try again"): categories, founder scope and any preselected service.
   useEffect(() => {
     const controller = new AbortController();
     const { signal } = controller;
@@ -215,7 +190,7 @@ export function useEnquiryForm(options = {}) {
         if (!founderId && founder) {
           founderId = await resolveFounderId(founder, { signal }).catch((err) => {
             if (isAbortError(err)) throw err;
-            return null; // unknown founder: fall back to the general form
+            return null;
           });
         }
 
@@ -230,7 +205,7 @@ export function useEnquiryForm(options = {}) {
         let presetService = preset?.service || null;
         let presetFailed = Boolean(preset?.failed);
         if (presetService && scopedServices && !scopedServices.some((s) => sameId(s.id, presetService.id))) {
-          presetService = null; // not offered by this practitioner
+          presetService = null;
           presetFailed = true;
         }
 
@@ -263,8 +238,6 @@ export function useEnquiryForm(options = {}) {
       controller.abort();
       req.controller?.abort();
     };
-    // Options are fixed for the lifetime of a form instance (the parent remounts it with a new key).
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [reloadKey]);
 
   const selectedService = services.items.find((s) => sameId(s.id, values.serviceId)) || null;
@@ -298,7 +271,6 @@ export function useEnquiryForm(options = {}) {
     clearErrors([errorKeyFor(field)]);
   };
 
-  /** Re-check one field when the visitor leaves it (only once something was typed). */
   const handleBlur = (field) => {
     const key = errorKeyFor(field);
     const value = values[field];
@@ -333,8 +305,6 @@ export function useEnquiryForm(options = {}) {
     if (founderFieldVisible) {
       payload.preferred_founder_id = Number(values.founderId);
     } else if (eligible.length > 1) {
-      // Shared service with an approved routing rule: only pass on a preference that
-      // came from the page context (e.g. a practitioner profile). Laravel decides.
       const preferred = scopeRef.current.founderId || Number(preferredFounderId) || null;
       if (preferred && eligible.some((f) => sameId(f.id, preferred))) payload.preferred_founder_id = Number(preferred);
     }
@@ -343,7 +313,6 @@ export function useEnquiryForm(options = {}) {
     return payload;
   };
 
-  /** @returns {Promise<{ok: boolean, invalid?: Record<string,string>}>} */
   const submit = async () => {
     if (submittingRef.current) return { ok: false };
 
@@ -360,13 +329,12 @@ export function useEnquiryForm(options = {}) {
     try {
       const res = await submitEnquiry(buildPayload());
       setSubmission({ status: 'success', message: '', enquiryNo: res?.data?.enquiry_no || '' });
-      setValues(blankValues()); // reset only after a confirmed success
+      setValues(blankValues());
       return { ok: true };
     } catch (err) {
       const { fieldErrors, message } = interpretSubmitError(err, { founderFieldVisible });
       setErrors(fieldErrors);
       setSubmission({ status: 'error', message, enquiryNo: '' });
-      // Catalogue may have changed (service deactivated, practitioner mapping updated): refresh it.
       const serviceProblem =
         err instanceof ApiError &&
         err.kind === 'http' &&

@@ -7,7 +7,6 @@ export default function CustomerStoriesPage() {
       <main className="stories-page-wrapper">
         <CustomerStoriesGrid />
       </main>
-      {/* Lightbox Modal for Full-Size Screenshot View */}
       <TestimonialImageModal />
     </>
   );

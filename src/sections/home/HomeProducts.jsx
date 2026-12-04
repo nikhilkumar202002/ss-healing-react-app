@@ -1,11 +1,9 @@
-// Converted from home/product.php
 import { Link } from 'react-router-dom';
 
 export default function HomeProducts() {
   return (
     <section className="product-section position-relative" id="products">
       <div className="container">
-        {/* Section Header (Clean 2-line layout) */}
         <div className="product-header text-center">
           <div className="product-badge mb-3">
             <span className="badge-icon" aria-hidden="true">
@@ -22,12 +20,10 @@ export default function HomeProducts() {
             </span>
           </h2>
         </div>
-        {/* 2 Products Cards Grid */}
         <div className="product-cards-container">
           <div className="row justify-content-center g-4 g-lg-5">
             <div className="col-12 col-md-6 product-card-col" id="crystals">
               <div className="product-card">
-                {/* 1. Top Image + Overlapping Center Logo */}
                 <div className="product-media-wrapper">
                   <div className="product-image-frame">
                     <img
@@ -45,7 +41,6 @@ export default function HomeProducts() {
                     />
                   </div>
                 </div>
-                {/* 2. Bottom Content Section */}
                 <div className="product-content">
                   <div className="product-details">
                     <span className="product-subheading">Signature Crystal Collection</span>
@@ -81,7 +76,6 @@ export default function HomeProducts() {
             </div>
             <div className="col-12 col-md-6 product-card-col" id="wellbeing">
               <div className="product-card">
-                {/* 1. Top Image + Overlapping Center Logo */}
                 <div className="product-media-wrapper">
                   <div className="product-image-frame">
                     <img
@@ -99,7 +93,6 @@ export default function HomeProducts() {
                     />
                   </div>
                 </div>
-                {/* 2. Bottom Content Section */}
                 <div className="product-content">
                   <div className="product-details">
                     <span className="product-subheading">The Yoga &amp; Mindful Movement Center</span>

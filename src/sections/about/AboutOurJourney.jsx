@@ -1,4 +1,3 @@
-// Converted from about-us/aboutusourjourney.php
 import { Link } from 'react-router-dom';
 
 export default function AboutOurJourney() {
@@ -11,9 +10,7 @@ export default function AboutOurJourney() {
       >
         <div id="ourJourney" className="position-absolute" style={{ top: "-90px" }}></div>
         <div className="container journey-container">
-          {/* Flanked 3-Part Hero: Left Float Image | Center Content & Accordion | Right Float Image */}
           <div className="journey-layout-grid">
-            {/* Left Floating Image (Desktop) */}
             <div className="journey-float-wrapper journey-float-left-wrap d-none d-lg-flex">
               <div
                 className="journey-float-card journey-float-left"
@@ -29,10 +26,8 @@ export default function AboutOurJourney() {
                 </div>
               </div>
             </div>
-            {/* Center Column: Eyebrow, Heading, Lead & 4-Item Accordion */}
             <div className="journey-content-center">
               <div className="journey-content-wrap text-center">
-                {/* Eyebrow Badge (Centered) */}
                 <div className="journey-badge mb-3 mx-auto">
                   <span className="badge-icon" aria-hidden="true">
                     <svg
@@ -49,17 +44,14 @@ export default function AboutOurJourney() {
                   {" "}
                   <span className="badge-text">OUR JOURNEY</span>
                 </div>
-                {/* Main Heading: Strict 2 Lines Layout (Centered) */}
                 <h2 className="journey-heading text-center mb-3">
                   <span className="heading-line-1">From Personal Transformation</span>
                   {" "}
                   <span className="heading-line-2 title-highlight fst-italic">to Shared Purpose</span>
                 </h2>
-                {/* Lead Paragraph (Centered) */}
                 <p className="journey-lead-desc text-center mx-auto mb-4">
                   A personal journey of seeking balance and well-being that evolved into a shared purpose: helping others discover their own path to growth.
                 </p>
-                {/* Mobile Floating Images Row (visible < lg) */}
                 <div className="journey-floats-mobile d-flex d-lg-none justify-content-center gap-3 mb-4">
                   <div className="journey-float-card journey-float-card-sm" title="SS Healing Rays Founders">
                     <div className="journey-float-inner">
@@ -82,7 +74,6 @@ export default function AboutOurJourney() {
                     </div>
                   </div>
                 </div>
-                {/* Interactive Accordion (Centered Container, Items text-start) */}
                 <div className="journey-accordion text-start mx-auto" id="journeyAccordion">
                   <div className="journey-acc-item is-active" id="acc-item-beginning">
                     <button
@@ -239,7 +230,6 @@ export default function AboutOurJourney() {
                 </div>
               </div>
             </div>
-            {/* Right Floating Image (Desktop) */}
             <div className="journey-float-wrapper journey-float-right-wrap d-none d-lg-flex">
               <div
                 className="journey-float-card journey-float-right"
@@ -256,10 +246,8 @@ export default function AboutOurJourney() {
               </div>
             </div>
           </div>
-          {/* Bottom Card: Our Shared Vision */}
           <div className="journey-vision-card">
             <div className="row align-items-center g-4">
-              {/* Left Sub-Column: Shared Vision Heading & Text */}
               <div className="col-12 col-lg-6 vision-left-col">
                 <div className="vision-left-content">
                   <div className="vision-header d-flex align-items-center gap-3 mb-3">
@@ -281,10 +269,8 @@ export default function AboutOurJourney() {
                   </p>
                 </div>
               </div>
-              {/* Right Sub-Column: Âme Crystals & Shamaa Cards */}
               <div className="col-12 col-lg-6 vision-right-col">
                 <div className="vision-cards-stack">
-                  {/* Card 1: Âme Crystals */}
                   <Link to="/ame-crystals" className="vision-brand-link" title="Explore Âme Crystals">
                     <span className="vision-brand-logo-circle" aria-hidden="true">
                       <img
@@ -299,7 +285,6 @@ export default function AboutOurJourney() {
                     </div>
                   </Link>
                   {" "}
-                  {/* Card 2: Shamaa */}
                   <Link to="/shamaa" className="vision-brand-link" title="Explore Shamaa">
                     <span className="vision-brand-logo-circle" aria-hidden="true">
                       <img
@@ -319,7 +304,6 @@ export default function AboutOurJourney() {
           </div>
         </div>
       </section>
-      {/* Lightweight Interactive Accordion Script */}
     </>
   );
 }

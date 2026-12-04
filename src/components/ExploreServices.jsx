@@ -1,8 +1,3 @@
-/**
- * Explore Other Services (was common/explore-services.php)
- * Shown at the bottom of each service page. Lists buttons to the other
- * service pages, hiding the one currently being viewed.
- */
 import { Fragment } from 'react';
 import Button from '@/components/Button';
 

@@ -1,4 +1,3 @@
-// Converted from about-us/aboutthehealing.php
 export default function AboutTheHealing() {
   return (
     <section
@@ -8,7 +7,6 @@ export default function AboutTheHealing() {
     >
       <div className="container">
         <div className="row align-items-center justify-content-center about-healing-row">
-          {/* Left Column: Single Visual Showcase Image */}
           <div className="col-12 col-lg-6 d-flex justify-content-center justify-content-lg-end align-items-center">
             <div className="about-healing-image-wrapper">
               <div className="about-healing-image-card">
@@ -20,10 +18,8 @@ export default function AboutTheHealing() {
               </div>
             </div>
           </div>
-          {/* Right Column: Heading & Content Box (Vertically Centered) */}
           <div className="col-12 col-lg-6 d-flex flex-column justify-content-center">
             <div className="about-healing-content w-100">
-              {/* Eyebrow Badge */}
               <div className="about-healing-badge mb-3">
                 <span className="badge-icon" aria-hidden="true">
                   <svg
@@ -40,7 +36,6 @@ export default function AboutTheHealing() {
                 {" "}
                 <span className="badge-text">Who We Are</span>
               </div>
-              {/* Main Heading (2-Line Balanced Layout) */}
               <h2 className="about-healing-heading">
                 <span className="about-healing-title-line">More Than a Healing Centre</span>
                 {" "}
@@ -48,7 +43,6 @@ export default function AboutTheHealing() {
                   <span className="title-highlight">A journey of learning, transformation and shared purpose.</span>
                 </span>
               </h2>
-              {/* Description Paragraphs */}
               <div className="about-healing-description w-100">
                 <p>
                   Founded by{" "}

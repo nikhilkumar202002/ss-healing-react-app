@@ -1,4 +1,3 @@
-// Converted from home/gallery.php
 import { Link } from 'react-router-dom';
 
 export default function HomeGallery() {
@@ -8,7 +7,6 @@ export default function HomeGallery() {
       id="gallery"
       aria-label="Photo Gallery of Sacred Healing Moments"
     >
-      {/* 1. Section Header (Centered with internal spacing) */}
       <div className="gallery-header text-center mx-auto">
         <h2 className="gallery-heading">
           Moments of Connection, Learning &amp;{" "}
@@ -16,12 +14,9 @@ export default function HomeGallery() {
         </h2>
         <p className="gallery-description">A glimpse into our community, shared experiences and milestones.</p>
       </div>
-      {/* 2. Dual Continuous Sliders (Full-Bleed, Opposite Directions, Smooth & Slow) */}
       <div className="gallery-sliders-wrapper">
-        {/* Slider Row 1: Drifts to Left (Opposite of Row 2) */}
         <div className="gallery-slider-row" data-direction="left">
           <div className="gallery-track gallery-track-left">
-            {/* Set A */}
             <div className="gallery-track-group">
               <div className="gallery-slide-card">
                 <img
@@ -136,7 +131,6 @@ export default function HomeGallery() {
                 />
               </div>
             </div>
-            {/* Set B (Duplicated for 100% seamless infinite drift) */}
             <div className="gallery-track-group" aria-hidden="true">
               <div className="gallery-slide-card">
                 <img
@@ -253,10 +247,8 @@ export default function HomeGallery() {
             </div>
           </div>
         </div>
-        {/* Slider Row 2: Drifts to Right (Opposite of Row 1) */}
         <div className="gallery-slider-row" data-direction="right">
           <div className="gallery-track gallery-track-right">
-            {/* Set A */}
             <div className="gallery-track-group">
               <div className="gallery-slide-card">
                 <img
@@ -371,7 +363,6 @@ export default function HomeGallery() {
                 />
               </div>
             </div>
-            {/* Set B (Duplicated for 100% seamless infinite drift) */}
             <div className="gallery-track-group" aria-hidden="true">
               <div className="gallery-slide-card">
                 <img
@@ -489,7 +480,6 @@ export default function HomeGallery() {
           </div>
         </div>
       </div>
-      {/* 3. Bottom Action with Main Button */}
       <div className="gallery-action text-center">
         <Link
           to="/customersstories"

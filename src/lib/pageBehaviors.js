@@ -1,4 +1,3 @@
-
 import Swiper from 'swiper/bundle';
 import { Modal, Offcanvas } from 'bootstrap';
 
@@ -14,9 +13,6 @@ function smoothScrollTo(targetEl) {
   window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
 }
 
-/* ------------------------------------------------------------------ header.js */
-
-/** Smooth-scroll in-page "#section" links (installed once for the whole app). */
 export function initGlobalBehaviors() {
   const onClick = (e) => {
     const link = e.target.closest('a[href*="#"]');
@@ -37,7 +33,6 @@ export function initGlobalBehaviors() {
       const targetEl = document.getElementById(targetId);
       if (targetEl) {
         e.preventDefault();
-        // close the mobile drawer if the link was inside it
         const drawer = document.getElementById('mobileDrawer');
         if (drawer && drawer.contains(link)) Offcanvas.getInstance(drawer)?.hide();
         smoothScrollTo(targetEl);
@@ -49,7 +44,6 @@ export function initGlobalBehaviors() {
   return () => document.removeEventListener('click', onClick);
 }
 
-/** Smooth scroll when a page is opened with #hash in the URL. */
 export function scrollToHash(hash) {
   const id = decodeURIComponent(hash.replace(/^#/, ''));
   if (!id) return noop;
@@ -60,7 +54,6 @@ export function scrollToHash(hash) {
   return () => clearTimeout(t);
 }
 
-/** Close the mobile drawer / any open modal before showing a new page (no full reload in a SPA). */
 export function closeOverlays() {
   document.querySelectorAll('.offcanvas.show').forEach((el) => Offcanvas.getInstance(el)?.hide());
   document.querySelectorAll('.modal.show').forEach((el) => Modal.getInstance(el)?.hide());
@@ -70,7 +63,6 @@ export function closeOverlays() {
   document.body.style.removeProperty('padding-right');
 }
 
-/* ------------------------------------------------------------------ banner.js */
 function initHeroBanner() {
   const container = document.querySelector('.hero-banner-swiper');
   if (!container) return noop;
@@ -123,7 +115,6 @@ function initHeroBanner() {
   return () => swiper.destroy(true, true);
 }
 
-/* ---------------------------------------------------------------- services.js */
 function initServicesCarousel() {
   const el = document.querySelector('.services-swiper');
   if (!el) return noop;
@@ -146,7 +137,6 @@ function initServicesCarousel() {
   return () => swiper.destroy(true, true);
 }
 
-/* -------------------------------------------------------------- cta-banner.js */
 function initCtaBanner() {
   const el = document.querySelector('.cta-banner-swiper');
   if (!el) return noop;
@@ -155,13 +145,12 @@ function initCtaBanner() {
     speed: 1600,
     effect: 'fade',
     fadeEffect: { crossFade: true },
-    allowTouchMove: false, // Ambient background
+    allowTouchMove: false,
     autoplay: { delay: 4500, disableOnInteraction: false },
   });
   return () => swiper.destroy(true, true);
 }
 
-/* ----------------------------------------------------------------- counter.js */
 function initCounters() {
   const sections = document.querySelectorAll('#counter, #aboutCenter, .about-healing-stats, [data-counter-section]');
   if (!sections.length) return noop;
@@ -181,7 +170,7 @@ function initCounters() {
       const update = (currentTime) => {
         if (cancelled) return;
         const progress = Math.min((currentTime - startTime) / duration, 1);
-        const easeOut = progress * (2 - progress); // ease-out quad
+        const easeOut = progress * (2 - progress);
         el.textContent = Math.floor(easeOut * target);
         if (progress < 1) requestAnimationFrame(update);
         else el.textContent = target;
@@ -220,7 +209,6 @@ function initCounters() {
   };
 }
 
-/* ---------------------------------------------------- about-us/aboutusbanner.php */
 function initAboutBannerScroll() {
   const banner = document.getElementById('aboutBanner');
   if (!banner) return noop;
@@ -237,7 +225,6 @@ function initAboutBannerScroll() {
   return () => links.forEach((link) => link.removeEventListener('click', onClick));
 }
 
-/* ------------------------------------------------ about-us/aboutusourjourney.php */
 function initJourneyAccordion() {
   const headers = document.querySelectorAll('.journey-acc-header');
   if (!headers.length) return noop;
@@ -247,7 +234,6 @@ function initJourneyAccordion() {
     const toggle = item.querySelector('.journey-acc-toggle');
     const isExpanded = this.getAttribute('aria-expanded') === 'true';
 
-    // Close all other items (accordion behaviour)
     document.querySelectorAll('.journey-acc-item').forEach((other) => {
       if (other !== item) {
         other.classList.remove('is-active');
@@ -269,14 +255,13 @@ function initJourneyAccordion() {
       item.classList.add('is-active');
       this.setAttribute('aria-expanded', 'true');
       bodyWrap.style.display = 'block';
-      toggle.textContent = '−'; // &minus;
+      toggle.textContent = '−';
     }
   };
   headers.forEach((h) => h.addEventListener('click', onClick));
   return () => headers.forEach((h) => h.removeEventListener('click', onClick));
 }
 
-/* ------------------------------------------------------- products/amestories.php */
 function initAmeTestimonials() {
   const el = document.getElementById('ameTestimonialsSwiper');
   if (!el) return noop;
@@ -302,7 +287,6 @@ function initAmeTestimonials() {
   };
 }
 
-/* ------------------------------------------------------------------ shamaa.php */
 function initShamaaPractices() {
   const el = document.getElementById('shamaaPracticesSwiper');
   if (!el) return noop;
@@ -324,7 +308,6 @@ function initShamaaPractices() {
   return () => swiper.destroy(true, true);
 }
 
-/* -------------------------------------------------------- customersstories.php */
 function initCustomerStories() {
   const root = document.getElementById('customerStoriesGrid');
   if (!root) return noop;
@@ -334,11 +317,9 @@ function initCustomerStories() {
     cleanups.push(() => el.removeEventListener(ev, fn, opts));
   };
 
-  // --- Written stories filter ---
   const filterBtns = document.querySelectorAll('#writtenStories .stories-filter-btn');
   const writtenCards = document.querySelectorAll('.cs-written-card');
 
-  // --- 4-line clamp: show "Read more" only when text overflows ---
   const refreshReadMore = () => {
     writtenCards.forEach((card) => {
       if (card.hidden) return;
@@ -378,7 +359,6 @@ function initCustomerStories() {
   let alive = true;
   if (document.fonts) document.fonts.ready.then(() => alive && refreshReadMore());
 
-  // --- Lightbox for message screenshots ---
   const modalElement = document.getElementById('testimonialImageModal');
   const modalImg = document.getElementById('modalTestimonialImg');
   const bsModal = modalElement ? Modal.getOrCreateInstance(modalElement) : null;
@@ -389,7 +369,6 @@ function initCustomerStories() {
     });
   });
 
-  // --- Message screenshots slider ---
   let swiper = null;
   const shots = document.getElementById('csShotsSwiper');
   if (shots) {
@@ -417,10 +396,6 @@ function initCustomerStories() {
   };
 }
 
-/* Service enquiries: the React enquiry modal (src/components/enquiry/EnquiryModal.jsx)
-   replaced common/serviceform.php, including its ?service=… auto-open. */
-
-/* ----------------------------------------------- common/productenquiryform.php */
 function initProductEnquiryForm() {
   const phoneInput = document.getElementById('productEnquiryPhone');
   const whatsappInput = document.getElementById('productEnquiryWhatsapp');
@@ -429,7 +404,6 @@ function initProductEnquiryForm() {
   const modalEl = document.getElementById('productEnquiryModal');
   if (!phoneInput || !whatsappInput || !sameAsPhoneCheck) return noop;
 
-  // Sync WhatsApp number with Phone number when checkbox is toggled
   const onCheck = function () {
     if (this.checked) {
       whatsappInput.value = phoneInput.value;
@@ -440,12 +414,10 @@ function initProductEnquiryForm() {
       whatsappInput.classList.remove('synced-field');
     }
   };
-  // Live sync while typing phone number if checkbox is checked
   const onPhone = function () {
     if (sameAsPhoneCheck.checked) whatsappInput.value = this.value;
   };
 
-  // Dynamic pre-selection when opening the modal from various buttons
   const onShow = (event) => {
     const triggerBtn = event.relatedTarget;
     if (!triggerBtn || !productSelect) return;
@@ -486,7 +458,6 @@ function initProductEnquiryForm() {
   };
 }
 
-/* ------------------------------------------------------------------------- */
 const PAGE_BEHAVIORS = [
   initHeroBanner,
   initServicesCarousel,
@@ -500,7 +471,6 @@ const PAGE_BEHAVIORS = [
   initProductEnquiryForm,
 ];
 
-/** Run every behaviour for the page currently on screen; returns one cleanup. */
 export function initPageBehaviors() {
   const cleanups = PAGE_BEHAVIORS.map((init) => {
     try {

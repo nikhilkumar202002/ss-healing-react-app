@@ -14,23 +14,8 @@ export default function ShamaaPage() {
         <ShamaaWellnessAbout />
         <ShamaaWellnessOfferings />
         <ShamaaGuidedExperience />
-        {/*
-          ==========================================================================
-          5. Enduring Transformation (4 Pillars, Full Width 50px Padding, No Container)
-          ==========================================================================
-        */}
         <ShamaaEnduringTransformation />
-        {/*
-          ==========================================================================
-          6. Frequently Asked Questions (Section 6 - Accordion)
-          ==========================================================================
-        */}
         <ShamaaFaq />
-        {/*
-          ==========================================================================
-          7. Dedicated CTA Section ("Yoga Is for Everyone. Begin Where You Are.")
-          ==========================================================================
-        */}
         <ShamaaCta />
       </main>
     </>

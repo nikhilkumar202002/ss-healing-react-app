@@ -1,4 +1,3 @@
-// Converted from inline markup in customersstories.php
 export default function TestimonialImageModal() {
   return (
     <div

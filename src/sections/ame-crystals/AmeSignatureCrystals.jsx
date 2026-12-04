@@ -1,4 +1,3 @@
-// Converted from products/productbanner.php
 export default function AmeSignatureCrystals() {
   return (
     <section
@@ -8,14 +7,11 @@ export default function AmeSignatureCrystals() {
     >
       <div className="container">
         <div className="row align-items-center g-4 g-lg-5 signature-crystal-row">
-          {/* Left Column: Content & Actions */}
           <div className="col-12 col-lg-6 signature-crystal-col-content">
             <div className="signature-crystal-content">
-              {/* Headline (Balanced Layout with Playfair Italic Highlight) */}
               <h2 className="signature-crystal-heading">
                 <span className="heading-line heading-single-line">Crystal with a purpose.</span>
               </h2>
-              {/* Story Description Paragraphs */}
               <div className="signature-crystal-description">
                 <p>
                   We don't see crystals merely as beautiful stones or accessories. We see them as meaningful companions in one's personal journey. Depending on what you are navigating, a crystal can serve as a reminder, a motivator, a source of comfort or a symbol of protection and encouragement.
@@ -30,7 +26,6 @@ export default function AmeSignatureCrystals() {
               </div>
             </div>
           </div>
-          {/* Right Column: Gallery Crystal Image Card */}
           <div className="col-12 col-lg-6 signature-crystal-col-media d-flex justify-content-center justify-content-lg-end">
             <div className="signature-crystal-media-wrapper w-100">
               <div className="signature-crystal-image-card">

@@ -1,16 +1,9 @@
-/* ==========================================================================
-   Full Service Cards Component - SS Healing Rays
-   3-Column Grid Layout (Desktop) | 2-Column (Tablet) | 1-Column (Mobile)
-   Clean Flat Aesthetic: NO box-shadows, subtle borders, elegant typography
-   ========================================================================== */
-
 .service-cards-section {
     position: relative;
     padding: 5.5rem 0 6.5rem;
     background-color: #ffffff;
 }
 
-/* 1. Section Header (Optional intro) */
 .service-cards-header {
     margin-bottom: 3.5rem;
 }
@@ -51,13 +44,11 @@
     margin: 0 auto;
 }
 
-/* 2. Main 3-Column Grid Row */
 .service-cards-row {
     --bs-gutter-x: 2rem;
     --bs-gutter-y: 2rem;
 }
 
-/* 3. Service Item Card: Flat, No Box-Shadow */
 .service-card-col,
 .service-item-card {
     scroll-margin-top: 100px;
@@ -85,7 +76,6 @@
     -webkit-box-shadow: none !important;
 }
 
-/* 4. Card Media (Top Image) - Increased Height for visual impact */
 .service-item-media {
     position: relative;
     width: 100%;
@@ -107,12 +97,10 @@
     transform: scale(1.05);
 }
 
-/* Workshop 01 – Energy Routine: keep the top of the photo in frame */
 #workshop-energy-routine .service-item-media img {
     object-position: center top;
 }
 
-/* 5. Card Body: Heading & Description */
 .service-item-body {
     padding: 1.65rem 1.75rem 1.75rem;
     display: flex;
@@ -165,7 +153,6 @@
     margin-bottom: 0;
 }
 
-/* 6. Enquire Button: Main Action Button (.Btn-Container from common/button.php) */
 .service-item-actions {
     margin-top: auto;
     width: 100%;
@@ -224,7 +211,6 @@
     transform: rotate(45deg);
 }
 
-/* 7. Workshop Cards: Natural Width Pill Button (No Full Width) */
 .workshop-item-actions {
     margin-top: auto;
     width: 100%;
@@ -284,9 +270,6 @@
     transform: rotate(45deg);
 }
 
-/* ==========================================================================
-   Responsive Breakpoints
-   ========================================================================== */
 @media (max-width: 991.98px) {
     .service-cards-section {
         padding: 4.5rem 0 5rem;

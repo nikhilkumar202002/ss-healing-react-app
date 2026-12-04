@@ -1,13 +1,3 @@
-/* ==========================================================================
-   Philosophy Section Component - SS Healing Rays (About Us Page)
-   Specifications:
-     - Pure White Background (#ffffff)
-     - 4-Card Grid (01 to 04)
-     - Soft lilac/blush tinted cards with smooth hover elevation
-     - Marcellus + Playfair Display italic headline
-     - Clean typography and balanced spacing
-   ========================================================================== */
-
 .philosophy-section {
     position: relative;
     padding: clamp(5rem, 7.5vw, 7.5rem) 0;
@@ -16,14 +6,12 @@
     width: 100%;
 }
 
-/* 1. Centered Header */
 .philosophy-header {
     max-width: 860px;
     margin: 0 auto clamp(2.75rem, 4.5vw, 4rem);
     text-align: center;
 }
 
-/* Eyebrow Badge (Unified Brand Design) */
 .philosophy-badge {
     display: inline-flex;
     align-items: center;
@@ -83,7 +71,6 @@
     text-wrap: balance;
 }
 
-/* 2. Four Cards Grid */
 .philosophy-grid {
     row-gap: 1.75rem;
 }
@@ -118,7 +105,6 @@
                 0 4px 12px rgba(17, 17, 51, 0.04);
 }
 
-/* Card Number Tag */
 .philosophy-card-top {
     display: flex;
     align-items: center;
@@ -143,7 +129,6 @@
     color: var(--primary-color, #82387a);
 }
 
-/* Card Icon Accent */
 .philosophy-card-icon {
     width: 36px;
     height: 36px;
@@ -163,7 +148,6 @@
     transform: rotate(15deg);
 }
 
-/* Card Title */
 .philosophy-card-title {
     font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
     font-size: clamp(1.22rem, 1.4vw, 1.35rem);
@@ -174,7 +158,6 @@
     letter-spacing: -0.01em;
 }
 
-/* Card Description */
 .philosophy-card-desc {
     font-family: var(--brand-font-sans, 'Lato', system-ui, -apple-system, sans-serif);
     font-size: 0.98rem;
@@ -184,7 +167,6 @@
     margin: 0;
 }
 
-/* Responsive Adaptations */
 @media (max-width: 1199.98px) {
     .philosophy-card {
         padding: 1.85rem 1.4rem;

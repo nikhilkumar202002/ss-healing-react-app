@@ -1,4 +1,3 @@
-// Converted from products/CrystalGuide.php
 export default function CrystalGuide() {
   return (
     <section
@@ -7,15 +6,12 @@ export default function CrystalGuide() {
       aria-label="Crystal Guide"
     >
       <div className="container crystal-guide-container">
-        {/* Section Header (Centered) */}
         <div className="row justify-content-center mb-4 mb-lg-5 crystal-guide-header-row">
           <div className="col-12 col-lg-8 text-center">
             <h2 className="crystal-guide-heading mb-0">Crystal Guide</h2>
           </div>
         </div>
-        {/* 2 Columns Image Grid */}
         <div className="row g-4 g-lg-5 justify-content-center crystal-guide-grid">
-          {/* Column 1: Guide Image 1 */}
           <div className="col-12 col-md-6 d-flex justify-content-center">
             <div className="crystal-guide-card w-100 position-relative overflow-hidden">
               <img
@@ -27,7 +23,6 @@ export default function CrystalGuide() {
               />
             </div>
           </div>
-          {/* Column 2: Guide Image 2 */}
           <div className="col-12 col-md-6 d-flex justify-content-center">
             <div className="crystal-guide-card w-100 position-relative overflow-hidden">
               <img
