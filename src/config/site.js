@@ -46,16 +46,14 @@ export function isNavActive(key, currentPage) {
   );
 }
 
-const wa = (number, message) => `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
-
 export const PAGES = {
   home: {
     paths: ['/'],
     title: 'SS Healing Rays | Restore Your Natural Vitality & Inner Peace',
     description: 'Transformative energy healing, chakra alignment, and personalized holistic wellness sessions.',
     currentPage: 'home',
-    ctaText: 'Chat with us',
-    ctaUrl: WHATSAPP_MAIN,
+    ctaText: 'Enquire Now',
+    ctaUrl: '#enquiryModal',
     preloader: true,
   },
   about: {
@@ -63,8 +61,8 @@ export const PAGES = {
     title: 'About Us | SS Healing Rays',
     description: 'Discover the mission, certified master healers, and sacred philosophy behind SS Healing Rays.',
     currentPage: 'about',
-    ctaText: 'Chat with us',
-    ctaUrl: WHATSAPP_MAIN,
+    ctaText: 'Enquire Now',
+    ctaUrl: '#enquiryModal',
   },
   ameCrystals: {
     paths: ['/ame-crystals'],
@@ -72,7 +70,7 @@ export const PAGES = {
     description:
       'Inspired by the French word âme (soul), Âme Crystals brings together authentic, intention-charged natural crystals and sacred stones from Mother Earth.',
     currentPage: 'ame-crystals',
-    ctaText: 'Book Consultation',
+    ctaText: 'Enquire Now',
     ctaUrl: '#enquiryModal',
   },
   contact: {
@@ -81,8 +79,8 @@ export const PAGES = {
     description:
       'Reserve your place for holistic healing sessions, retreats, or certified wellness courses with SS Healing Rays.',
     currentPage: 'contact',
-    ctaText: 'Chat with us',
-    ctaUrl: WHATSAPP_MAIN,
+    ctaText: 'Enquire Now',
+    ctaUrl: '#enquiryModal',
   },
   course: {
     paths: ['/course', '/courses'],
@@ -99,8 +97,8 @@ export const PAGES = {
     description:
       'Watch client video testimonials, read genuine WhatsApp message feedback, and explore 33 authentic healing stories across Âme Crystals, Reiki, EFT, and SHAMAA Yoga at SS Healing Rays.',
     currentPage: 'customer-stories',
-    ctaText: 'Chat with us',
-    ctaUrl: WHATSAPP_MAIN,
+    ctaText: 'Enquire Now',
+    ctaUrl: '#enquiryModal',
   },
   services: {
     paths: ['/services', '/service'],
@@ -108,7 +106,7 @@ export const PAGES = {
     description:
       'Experience transformative energy healing, Reiki, EFT, trauma recovery, and certified holistic training sessions.',
     currentPage: 'services',
-    ctaText: 'Book Your Spot',
+    ctaText: 'Enquire Now',
     ctaUrl: '#enquiryModal',
   },
   shamaa: {
@@ -117,8 +115,8 @@ export const PAGES = {
     description:
       'Therapeutic Yoga and integrated wellness practices, thoughtfully adapted to the individual at SHAMAA.',
     currentPage: 'shamaa',
-    ctaText: 'Book Clarity Call',
-    ctaUrl: wa('9966010981', 'Hi, I would like to book a Clarity Call for SHAMAA Therapeutic Yoga.'),
+    ctaText: 'Enquire Now',
+    ctaUrl: '#enquiryModal',
   },
   sravanti: {
     paths: ['/sravanti'],
@@ -127,8 +125,8 @@ export const PAGES = {
     description:
       'Awaken your inner balance with Sravanti through integrated Energy Healing, Emotional Well-being, Meditation, and Therapeutic Yoga at SS Healing Rays.',
     currentPage: 'about',
-    ctaText: 'Book Clarity Call',
-    ctaUrl: wa('919966010981', 'Hi Sravanti, I would like to book a one-on-one Clarity Call.'),
+    ctaText: 'Enquire Now',
+    ctaUrl: '#enquiryModal',
   },
   sreeparvathy: {
     paths: ['/sreeparvathy'],
@@ -137,8 +135,8 @@ export const PAGES = {
     description:
       'Emotional Wellness. Human Growth. Lasting Transformation. Helping individuals and organisations build emotional resilience, self-awareness and well-being.',
     currentPage: 'about',
-    ctaText: 'Book Consultation',
-    ctaUrl: wa('919000606792', 'Hi Sreeparvathy, I would like to book a coaching consultation.'),
+    ctaText: 'Enquire Now',
+    ctaUrl: '#enquiryModal',
   },
   training: {
     paths: ['/training', '/trainings'],

@@ -11,7 +11,7 @@ export default function AmeStories() {
             <div className="col-12 col-lg-5 ame-stories-intro-media d-flex flex-column justify-content-center">
               <div className="ame-stories-image-card position-relative overflow-hidden w-100 h-100 flex-grow-1">
                 <img
-                  src="/assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.40 PM.jpeg"
+                  src="/assets/product/when-your-right-crystal.jpeg"
                   alt="When the Right Crystal Finds Its Soulmate"
                   className="ame-stories-intro-img"
                   loading="lazy"

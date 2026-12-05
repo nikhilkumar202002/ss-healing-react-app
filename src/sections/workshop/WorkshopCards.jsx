@@ -248,7 +248,7 @@ export default function WorkshopCards() {
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
                     data-bs-target="#enquiryModal"
-                    data-service-slug="relaxation-workshop"
+                    data-service-slug="yoga-and-mind-relaxation-workshop"
                     aria-label={"Enquire about Yogic & Mind Relaxation Workshop"}
                   >
                     <span className="text">Enquire Now</span>
@@ -508,7 +508,7 @@ export default function WorkshopCards() {
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
                     data-bs-target="#enquiryModal"
-                    data-service-slug="money-manifestation-workshop"
+                    data-service-slug="align-and-manifest-workshop"
                     aria-label={"Enquire about Align & Manifest Programme Workshop"}
                   >
                     <span className="text">Enquire Now</span>
@@ -560,7 +560,7 @@ export default function WorkshopCards() {
                     className="Btn-Container Btn-Workshop-Card"
                     data-bs-toggle="modal"
                     data-bs-target="#enquiryModal"
-                    data-service-slug="abundance-program-workshop"
+                    data-service-slug="abundance-workshop"
                     aria-label="Enquire about Abundance Programme Workshop"
                   >
                     <span className="text">Enquire Now</span>

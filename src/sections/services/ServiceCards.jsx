@@ -351,7 +351,7 @@ export default function ServiceCards() {
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
                     data-bs-target="#enquiryModal"
-                    data-service-slug="trauma-healing"
+                    data-service-slug="trauma-informed-support"
                     aria-label="Enquire about Trauma-Informed Support"
                   >
                     <span className="text">Enquire Now</span>
@@ -455,7 +455,7 @@ export default function ServiceCards() {
                     className="Btn-Container Btn-Card-Main w-100 justify-content-between"
                     data-bs-toggle="modal"
                     data-bs-target="#enquiryModal"
-                    data-service-slug="meditations"
+                    data-service-slug="guided-meditation"
                     aria-label={"Enquire about Guided Meditation & Alpha Meditation"}
                   >
                     <span className="text">Enquire Now</span>

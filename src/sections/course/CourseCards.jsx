@@ -21,7 +21,7 @@ export default function CourseCards() {
               <div className="training-image-card">
                 <div className="training-image-wrap">
                   <img
-                    src="/assets/Course/spadan.jpeg"
+                    src="/assets/Course/spadan.webp"
                     alt="SPANDAN – A Personal Transformation and Conscious Living Journey with Sreeparvathy"
                     className="training-program-img"
                     loading="lazy"

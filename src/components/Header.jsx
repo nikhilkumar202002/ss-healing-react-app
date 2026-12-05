@@ -22,7 +22,7 @@ const ChevronDown = ({ className, size }) => (
 
 const ucfirst = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
-export default function Header({ currentPage = 'home', ctaText = 'Chat with us', ctaUrl }) {
+export default function Header({ currentPage = 'home', ctaText = 'Enquire Now', ctaUrl = '#enquiryModal' }) {
   useEffect(() => {
     const header = document.getElementById('siteHeader');
     if (!header) return undefined;

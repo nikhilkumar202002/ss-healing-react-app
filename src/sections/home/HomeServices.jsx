@@ -100,11 +100,11 @@ export default function HomeServices() {
                   <div className="service-image-box">
                     <img
                       src="/assets/images/services/Crystal Healing.jpg"
-                      alt="Crystal Healing"
+                      alt="Crystal Healing &amp; Crystal Spa"
                       loading="lazy"
                     />
                   </div>
-                  <h3 className="service-card-title">Crystal Healing</h3>
+                  <h3 className="service-card-title">Crystal Healing &amp; Crystal Spa</h3>
                 </div>
               </a>
             </div>
