@@ -1,5 +1,6 @@
 import Swiper from 'swiper/bundle';
 import { Modal, Offcanvas } from 'bootstrap';
+import { smoothScrollTo as scrollWithLenis } from '@/lib/smoothScroll';
 
 const noop = () => {};
 
@@ -9,8 +10,7 @@ function headerOffset() {
 }
 
 function smoothScrollTo(targetEl) {
-  const offsetPosition = targetEl.getBoundingClientRect().top + window.pageYOffset - headerOffset() - 16;
-  window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+  scrollWithLenis(targetEl, { offset: -(headerOffset() + 16) });
 }
 
 export function initGlobalBehaviors() {
@@ -217,7 +217,7 @@ function initAboutBannerScroll() {
     const target = document.getElementById('ourJourney') || document.getElementById('ourPurpose');
     if (target) {
       e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      smoothScrollTo(target);
       window.history.pushState(window.history.state, '', window.location.pathname + window.location.search + '#ourJourney');
     }
   };

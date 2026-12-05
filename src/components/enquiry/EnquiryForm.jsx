@@ -4,6 +4,7 @@ import { COUNTRY_CODES, findCountry } from '@/components/enquiry/countryCodes';
 import { FIELD_ORDER } from '@/components/enquiry/validation';
 import { useEnquiryForm } from '@/components/enquiry/useEnquiryForm';
 import { ENQUIRY_LIMITS, HONEYPOT_FIELD, PRIVACY_POLICY_URL } from '@/config/enquiry';
+import { smoothScrollTo } from '@/lib/smoothScroll';
 
 const DEFAULT_HEADING = (
   <>
@@ -195,7 +196,7 @@ function EnquiryFormBody({
 
   const goHome = () => {
     onBeforeHome?.();
-    if (pathname === '/') window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (pathname === '/') smoothScrollTo(0);
     else navigate('/');
   };
 
