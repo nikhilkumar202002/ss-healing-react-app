@@ -1169,17 +1169,9 @@ export default function CustomerStoriesGrid() {
               <div className="swiper-wrapper">
                 {TOP_MESSAGE_SCREENSHOTS.map((src) => (
                   <div className="swiper-slide cs-shot-slide" key={src}>
-                    <button
-                      type="button"
-                      className="cs-shot-card masonry-screenshot-click"
-                      data-full-src={src}
-                      aria-label="View full message"
-                    >
+                    <div className="cs-shot-card">
                       <img src={src} alt="Client feedback message on WhatsApp" className="cs-shot-img" loading="lazy" />
-                      <span className="masonry-zoom-pill">
-                        <i className="bi bi-arrows-fullscreen"></i> Tap to Zoom
-                      </span>
-                    </button>
+                    </div>
                   </div>
                 ))}
               </div>

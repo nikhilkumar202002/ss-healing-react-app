@@ -1,5 +1,4 @@
 import CustomerStoriesGrid from '@/sections/stories/CustomerStoriesGrid';
-import TestimonialImageModal from '@/sections/stories/TestimonialImageModal';
 
 export default function CustomerStoriesPage() {
   return (
@@ -7,7 +6,6 @@ export default function CustomerStoriesPage() {
       <main className="stories-page-wrapper">
         <CustomerStoriesGrid />
       </main>
-      <TestimonialImageModal />
     </>
   );
 }

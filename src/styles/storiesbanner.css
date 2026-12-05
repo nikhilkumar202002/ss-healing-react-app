@@ -790,7 +790,7 @@
     background: #f3f4f6;
     border-radius: 30px;
     overflow: hidden;
-    cursor: pointer;
+    cursor: grab;
     aspect-ratio: var(--cs-screen-ratio);
 }
 
@@ -800,22 +800,6 @@
     object-fit: cover;
     object-position: top center;
     display: block;
-}
-
-.cs-shot-slide .masonry-zoom-pill {
-    opacity: 0;
-    bottom: 16px;
-    right: 50%;
-    transform: translateX(50%);
-    transition: opacity 0.3s ease;
-}
-
-.cs-shot-slide.swiper-slide-active .masonry-zoom-pill {
-    opacity: 1;
-}
-
-.cs-shot-slide.swiper-slide-active .cs-shot-card:hover .masonry-zoom-pill {
-    background: rgba(186, 67, 108, 0.95);
 }
 
 /* Phone frame over the centred slide */

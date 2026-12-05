@@ -359,19 +359,6 @@ function initCustomerStories() {
   let alive = true;
   if (document.fonts) document.fonts.ready.then(() => alive && refreshReadMore());
 
-  const modalElement = document.getElementById('testimonialImageModal');
-  const modalImg = document.getElementById('modalTestimonialImg');
-  const bsModal = modalElement ? Modal.getOrCreateInstance(modalElement) : null;
-  document.querySelectorAll('.masonry-screenshot-click').forEach((trigger) => {
-    on(trigger, 'click', function () {
-      // In the phone slider, a side screenshot slides to the centre instead of opening.
-      const slide = this.closest('.cs-shot-slide');
-      if (slide && !slide.classList.contains('swiper-slide-active')) return;
-      if (modalImg) modalImg.src = this.getAttribute('data-full-src');
-      if (bsModal) bsModal.show();
-    });
-  });
-
   let swiper = null;
   const shots = document.getElementById('csShotsSwiper');
   if (shots) {
@@ -399,7 +386,6 @@ function initCustomerStories() {
     alive = false;
     cleanups.forEach((fn) => fn());
     if (swiper) swiper.destroy(true, true);
-    if (bsModal) bsModal.dispose();
   };
 }
 
