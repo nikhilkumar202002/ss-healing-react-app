@@ -8,9 +8,8 @@ export default function AboutOurIdentity() {
       style={{ backgroundImage: "url('/assets/banner/about-banner-cta.jpg')" }}
       aria-label="Our Identity - A Ray of Light on Every Journey"
     >
-      <div className="identity-radial-overlay" aria-hidden="true"></div>
-      <div className="container-fluid identity-container position-relative">
-        <div className="identity-content-wrap mx-auto text-center">
+      <div className="container identity-container position-relative">
+        <div className="identity-content-wrap identity-card mx-auto text-center">
           <div className="identity-badge mb-3">
             <span className="badge-icon" aria-hidden="true">
               <svg

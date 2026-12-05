@@ -258,3 +258,25 @@
     }
 }
 
+
+/* Content sits in a white card inside the page container */
+.identity-container {
+    max-width: 1320px;
+    padding-left: calc(var(--bs-gutter-x, 1.5rem) * 0.5);
+    padding-right: calc(var(--bs-gutter-x, 1.5rem) * 0.5);
+}
+
+.identity-card {
+    max-width: 980px;
+    background: #ffffff;
+    border-radius: 28px;
+    padding: clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 5vw, 4.5rem);
+    box-shadow: 0 24px 60px rgba(42, 20, 40, 0.14);
+}
+
+@media (max-width: 767.98px) {
+    .identity-card {
+        border-radius: 20px;
+        padding: 2.25rem 1.25rem;
+    }
+}

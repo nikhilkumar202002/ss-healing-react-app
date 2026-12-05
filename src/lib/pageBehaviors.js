@@ -364,6 +364,9 @@ function initCustomerStories() {
   const bsModal = modalElement ? Modal.getOrCreateInstance(modalElement) : null;
   document.querySelectorAll('.masonry-screenshot-click').forEach((trigger) => {
     on(trigger, 'click', function () {
+      // In the phone slider, a side screenshot slides to the centre instead of opening.
+      const slide = this.closest('.cs-shot-slide');
+      if (slide && !slide.classList.contains('swiper-slide-active')) return;
       if (modalImg) modalImg.src = this.getAttribute('data-full-src');
       if (bsModal) bsModal.show();
     });
@@ -372,18 +375,22 @@ function initCustomerStories() {
   let swiper = null;
   const shots = document.getElementById('csShotsSwiper');
   if (shots) {
+    // Phone mockup slider: the centred screenshot sits inside the phone frame,
+    // the others fade out on either side (see .cs-phone-stage in storiesbanner.css).
     swiper = new Swiper(shots, {
-      slidesPerView: 1.25,
-      spaceBetween: 14,
+      slidesPerView: 'auto',
+      centeredSlides: true,
+      spaceBetween: 28,
       grabCursor: true,
       loop: true,
-      autoplay: { delay: 3500, disableOnInteraction: false, pauseOnMouseEnter: true },
-      pagination: { el: '.cs-shots-pagination', clickable: true, dynamicBullets: true },
+      speed: 650,
+      slideToClickedSlide: true,
+      autoplay: { delay: 4000, disableOnInteraction: false, pauseOnMouseEnter: true },
+      pagination: { el: '.cs-shots-pagination', clickable: true },
       navigation: { nextEl: '.cs-shots-next', prevEl: '.cs-shots-prev' },
       breakpoints: {
-        576: { slidesPerView: 2.2, spaceBetween: 16 },
-        768: { slidesPerView: 3, spaceBetween: 18 },
-        1200: { slidesPerView: 4, spaceBetween: 22 },
+        768: { spaceBetween: 48 },
+        1200: { spaceBetween: 64 },
       },
     });
   }

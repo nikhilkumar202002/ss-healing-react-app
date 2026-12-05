@@ -40,6 +40,7 @@ import '@/styles/profile.css';
 import '@/styles/storiesbanner.css';
 import '@/styles/footer.css';
 import '@/styles/extracted-inline.css';
+import '@/styles/image-focus.css';
 import '@/styles/enquiry.css';
 
 import App from '@/App';

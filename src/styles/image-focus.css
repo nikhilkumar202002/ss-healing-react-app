@@ -1,0 +1,13 @@
+/*
+ * Focal points for portrait photos shown in landscape cards (Services, Home
+ * services slider, Training). object-fit: cover crops from the centre by
+ * default, which cut off people's heads; these keep faces in frame.
+ * Keyed by file name, so every place an image is used gets the same focus.
+ */
+#pageContent img[src$="/services/Reiki Healing.jpg"] { object-position: 50% 15%; }
+#pageContent img[src$="/services/Angel-Healing.jpg"] { object-position: 50% 0%; }
+#pageContent img[src$="/services/Energy healing.jpg"] { object-position: 50% 25%; }
+#pageContent img[src$="/services/EFT.jpg"] { object-position: 50% 25%; }
+#pageContent img[src$="/services/Counselling.jpg"] { object-position: 50% 20%; }
+#pageContent img[src$="/services/Personal-Transformation.jpg"] { object-position: 50% 10%; }
+#pageContent img[src$="/services/Guided Meditation.jpg"] { object-position: 50% 15%; }
