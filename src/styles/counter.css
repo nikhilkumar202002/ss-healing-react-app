@@ -173,3 +173,46 @@
     }
 }
 
+
+/* Compact variant: counters inside a content column (About › Who We Are) */
+.counter-grid--compact {
+    margin-top: 2rem;
+    border-top: 1px solid var(--counter-border-color);
+}
+
+.counter-grid--compact .counter-row {
+    padding: 1.25rem 0;
+}
+
+.counter-grid--compact .counter-col {
+    padding: 0 0.5rem;
+}
+
+.counter-grid--compact .counter-number {
+    font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+    margin-bottom: 0.3rem;
+}
+
+.counter-grid--compact .counter-label {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    max-width: 180px;
+}
+
+@media (max-width: 767.98px) {
+    .counter-grid--compact .counter-row {
+        padding: 1rem 0;
+    }
+
+    .counter-grid--compact .counter-col:not(:last-child) {
+        margin-bottom: 1.25rem;
+    }
+
+    .counter-grid--compact .counter-number {
+        font-size: 2rem;
+    }
+
+    .counter-grid--compact .counter-label {
+        font-size: 0.88rem;
+    }
+}

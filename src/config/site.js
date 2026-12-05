@@ -3,8 +3,8 @@ export const BRAND_SUBTITLE = 'A Sanctuary for Personal Growth';
 export const SITE_LOGO = '/assets/logo/main-logo-white-border.png';
 export const FAVICON_LOGO = '/assets/logo/main-logo.png';
 
-export const PHONE_1 = { label: '+91 90006 06792', tel: '+919000606792' };
-export const PHONE_2 = { label: '+91 99660 10981', tel: '+919966010981' };
+export const PHONE_1 = { name: 'Sreeparvathy', label: '+91 90006 06792', tel: '+919000606792' };
+export const PHONE_2 = { name: 'Sravanti', label: '+91 99660 10981', tel: '+919966010981' };
 
 export const WHATSAPP_MAIN = 'https://wa.me/919000606792';
 export const CONTACT_EMAIL = 'sshealingrays@gmail.com';

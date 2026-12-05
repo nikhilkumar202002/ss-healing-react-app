@@ -105,12 +105,14 @@ export default function Header({ currentPage = 'home', ctaText = 'Enquire Now', 
 
               <div className="col-6 col-lg-5 order-2 order-lg-3 d-flex justify-content-end align-items-center gap-2 gap-md-3">
                 <div className="header-phone-group d-none d-xl-inline-flex align-items-center gap-2">
-                  <a href={`tel:${PHONE_1.tel}`} className="header-phone-link" title={`Call ${PHONE_1.label}`}>
-                    <i className="bi bi-telephone-fill"></i>
+                  <i className="bi bi-telephone-fill header-phone-icon" aria-hidden="true"></i>
+                  <a href={`tel:${PHONE_1.tel}`} className="header-phone-link" title={`Call ${PHONE_1.name}: ${PHONE_1.label}`}>
+                    <span className="header-phone-name">{PHONE_1.name}</span>
                     <span>{PHONE_1.label}</span>
                   </a>{' '}
                   <span className="header-phone-divider text-muted opacity-50">/</span>{' '}
-                  <a href={`tel:${PHONE_2.tel}`} className="header-phone-link" title={`Call ${PHONE_2.label}`}>
+                  <a href={`tel:${PHONE_2.tel}`} className="header-phone-link" title={`Call ${PHONE_2.name}: ${PHONE_2.label}`}>
+                    <span className="header-phone-name">{PHONE_2.name}</span>
                     <span>{PHONE_2.label}</span>
                   </a>
                 </div>
@@ -214,11 +216,15 @@ export default function Header({ currentPage = 'home', ctaText = 'Enquire Now', 
             <div className="d-flex flex-column gap-2 mb-3">
               <a href={`tel:${PHONE_1.tel}`} className="d-flex align-items-center gap-2 text-decoration-none text-secondary small">
                 <i className="bi bi-telephone text-secondary-color"></i>
-                <span>{PHONE_1.label}</span>
+                <span>
+                  <span className="fw-semibold">{PHONE_1.name}:</span> {PHONE_1.label}
+                </span>
               </a>{' '}
               <a href={`tel:${PHONE_2.tel}`} className="d-flex align-items-center gap-2 text-decoration-none text-secondary small">
                 <i className="bi bi-telephone text-secondary-color"></i>
-                <span>{PHONE_2.label}</span>
+                <span>
+                  <span className="fw-semibold">{PHONE_2.name}:</span> {PHONE_2.label}
+                </span>
               </a>
             </div>
             <Button

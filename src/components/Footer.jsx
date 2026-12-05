@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { PHONE_1, PHONE_2 } from '@/config/site';
 
 export default function Footer() {
   return (
@@ -66,9 +67,13 @@ export default function Footer() {
               <li className="footer-contact-item">
                 <i className="bi bi-telephone" aria-hidden="true"></i>
                 <div className="d-flex flex-column gap-1">
-                  <a href="tel:+919000606792">+91 90006 06792</a>
+                  <span>
+                    {PHONE_1.name}: <a href={`tel:${PHONE_1.tel}`}>{PHONE_1.label}</a>
+                  </span>
                   {" "}
-                  <a href="tel:+919966010981">+91 99660 10981</a>
+                  <span>
+                    {PHONE_2.name}: <a href={`tel:${PHONE_2.tel}`}>{PHONE_2.label}</a>
+                  </span>
                 </div>
               </li>
               <li className="footer-contact-item">

@@ -1,3 +1,5 @@
+import { CounterGrid } from '@/sections/home/Counter';
+
 export default function AboutTheHealing() {
   return (
     <section
@@ -55,6 +57,7 @@ export default function AboutTheHealing() {
                   We bring together different modalities and practical approaches through personal sessions, courses, workshops and wellness initiatives—guided by each person's needs.
                 </p>
               </div>
+              <CounterGrid className="counter-grid--compact about-healing-counters" />
             </div>
           </div>
         </div>

@@ -395,8 +395,22 @@ cite,
     color: var(--primary-color);
 }
 
-.header-phone-link i {
+.header-phone-link i,
+.header-phone-icon {
     color: var(--secondary-color);
+}
+
+.header-phone-link {
+    display: inline-flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.header-phone-name {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #94a3b8;
+    letter-spacing: 0.02em;
 }
 
 .btn-brand-cta {

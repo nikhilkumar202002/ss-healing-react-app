@@ -27,10 +27,10 @@ export default function ContactPage() {
                   <div>
                     <span className="ssr-contact-info__label">Call us</span>
                     <span className="ssr-contact-info__value d-block">
-                      <a href={`tel:${PHONE_1.tel}`}>{PHONE_1.label}</a>
+                      <strong>{PHONE_1.name}:</strong> <a href={`tel:${PHONE_1.tel}`}>{PHONE_1.label}</a>
                     </span>
                     <span className="ssr-contact-info__value d-block">
-                      <a href={`tel:${PHONE_2.tel}`}>{PHONE_2.label}</a>
+                      <strong>{PHONE_2.name}:</strong> <a href={`tel:${PHONE_2.tel}`}>{PHONE_2.label}</a>
                     </span>
                   </div>
                 </li>
