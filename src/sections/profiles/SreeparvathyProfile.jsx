@@ -1,4 +1,10 @@
-import { Link } from 'react-router-dom';
+import {
+  ProfileButton,
+  ProfileClosing,
+  ProfileDisclosure,
+  ProfileHero,
+  ProfileRow,
+} from '@/components/profile/ProfileLayout';
 
 const DISCOVERY_CALL_URL =
   'https://wa.me/919000606792?text=Hi%20Sreeparvathy%2C%20I%20would%20like%20to%20book%20a%20discovery%20call.';
@@ -7,22 +13,18 @@ const CORPORATE_TRAINING_URL =
 
 const EXPERTISE = [
   {
-    num: '01',
     title: 'Transformational & Mindset Coaching',
     text: 'Helping individuals recognise what holds them back, reconnect with their strengths and move towards greater clarity, confidence and personal freedom.',
   },
   {
-    num: '02',
     title: 'Emotional Intelligence & Professional Development',
     text: 'Developing self-awareness, emotional self-management, empathy and relationship management to strengthen personal effectiveness and professional relationships.',
   },
   {
-    num: '03',
     title: 'Corporate Training & Leadership Development',
     text: 'Experiential learning programmes for organisations focusing on emotional intelligence, communication, resilience, team effectiveness, conflict management and leadership development.',
   },
   {
-    num: '04',
     title: "Women's Leadership & Growth",
     text: 'Supporting women to navigate the complexities of leadership, overcome the invisible weight of expectations and self-doubt, and lead with confidence, clarity and authenticity. Helping women rise professionally without losing themselves in the process.',
   },
@@ -80,233 +82,80 @@ const DETAILS = [
   },
 ];
 
+function Actions({ trainingLabel }) {
+  return (
+    <>
+      <ProfileButton href={DISCOVERY_CALL_URL} external title="Book a discovery call on WhatsApp">
+        Book a Discovery Call
+      </ProfileButton>
+      <ProfileButton href={CORPORATE_TRAINING_URL} variant="secondary" title="Email a corporate training enquiry">
+        {trainingLabel}
+      </ProfileButton>
+    </>
+  );
+}
+
 export default function SreeparvathyProfile() {
   return (
-    <section
-      className="profile-section profile-section--simple position-relative"
-      id="sreeparvathyProfile"
-      aria-label="Sreeparvathy C M Personal Profile Details"
-    >
-      <div className="container">
-        <div className="row g-4 g-xl-5 align-items-center profile-intro-row">
-          <div className="col-12 col-lg-7">
-            <nav className="profile-breadcrumb mb-3" aria-label="Breadcrumb">
-              <ol className="breadcrumb mb-0">
-                <li className="breadcrumb-item">
-                  <Link to="/">Home</Link>
-                </li>
-                <li className="breadcrumb-item">
-                  <Link to="/aboutus">About Us</Link>
-                </li>
-                <li className="breadcrumb-item active" aria-current="page">Sreeparvathy C M</li>
-              </ol>
-            </nav>
-            <div className="profile-pretitle-badge">
-              <span>Sreeparvathy C M</span>
-            </div>
-            <span className="profile-title-tagline d-block">
-              Transformational Coach • Emotional Intelligence Coach • Corporate Trainer
-            </span>
-            <h1 className="profile-hero-title">
-              Building Self-Awareness. Strengthening People.{" "}
-              <em>Transforming Potential.</em>
-            </h1>
-            <div className="profile-lead-sub">
-              <p className="mb-3">
-                I work with individuals, professionals and organisations to unlock human potential through transformational coaching, emotional intelligence and experiential learning.
-              </p>
-              <p className="mb-3">
-                My work focuses on helping people understand themselves, manage their emotions, recognise limiting patterns and develop the confidence and clarity to move forward.
-              </p>
-              <p className="mb-0">
-                Drawing from coaching, emotional intelligence, trauma-informed practices and holistic wellness, I bring together diverse disciplines to create meaningful and sustainable transformation.
-              </p>
-            </div>
-            <div className="profile-hero-actions">
-              <a
-                href={DISCOVERY_CALL_URL}
-                className="Btn-Container Btn-Profile-Primary"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Book a discovery call on WhatsApp"
-              >
-                <span className="text">Book a Discovery Call</span>
-                <span className="icon-Container">
-                  <svg
-                    className="btn-arrow-svg"
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
-                </span>
-              </a>
-              {" "}
-              <a
-                href={CORPORATE_TRAINING_URL}
-                className="Btn-Container Btn-Profile-Secondary"
-                title="Email a corporate training enquiry"
-              >
-                <span className="text">Corporate Training Enquiry</span>
-                <span className="icon-Container">
-                  <svg
-                    className="btn-arrow-svg"
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
-                </span>
-              </a>
-            </div>
-          </div>
-          <div className="col-12 col-lg-5">
-            <div className="profile-portrait-card">
-              <div className="profile-portrait-frame">
-                <img
-                  src="/assets/images/profile/sreeparvathi.jpg"
-                  alt="Sreeparvathy C M – Transformational Coach, Emotional Intelligence Coach and Corporate Trainer"
-                  className="profile-portrait-img"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
+    <article className="pp" id="sreeparvathyProfile" aria-label="Sreeparvathy C M profile">
+      <ProfileHero
+        name="Sreeparvathy C M"
+        roles={['Transformational Coach', 'Emotional Intelligence Coach', 'Corporate Trainer']}
+        statement="Building Self-Awareness. Strengthening People. Transforming Potential."
+        image="/assets/images/profile/sreeparvathi.jpg"
+        imageAlt="Sreeparvathy C M, Transformational Coach, Emotional Intelligence Coach and Corporate Trainer"
+        actions={<Actions trainingLabel="Corporate Training Enquiry" />}
+      >
+        <p>
+          I work with individuals, professionals and organisations to unlock human potential through transformational coaching, emotional intelligence and experiential learning.
+        </p>
+        <p>
+          My work focuses on helping people understand themselves, manage their emotions, recognise limiting patterns and develop the confidence and clarity to move forward.
+        </p>
+        <p>
+          Drawing from coaching, emotional intelligence, trauma-informed practices and holistic wellness, I bring together diverse disciplines to create meaningful and sustainable transformation.
+        </p>
+      </ProfileHero>
 
-        <div className="profile-simple-body">
-          <div className="profile-story-block" id="areas-of-expertise">
-            <h2 className="profile-section-heading">
-              Areas of{" "}
-              <em>Expertise</em>
-            </h2>
-            <div className="profile-expertise-list">
+      <div className="pp-body">
+        <div className="container">
+          <ProfileRow id="areas-of-expertise" title="Areas of Expertise">
+            <div className="pp-blocks">
               {EXPERTISE.map((area) => (
-                <div className="profile-expertise-item" key={area.num}>
-                  <span className="profile-expertise-num">{area.num}</span>
-                  <div>
-                    <h3 className="profile-expertise-title">{area.title}</h3>
-                    <p className="profile-expertise-text">{area.text}</p>
-                  </div>
+                <div className="pp-block" key={area.title}>
+                  <h3 className="pp-block-title">{area.title}</h3>
+                  <p>{area.text}</p>
                 </div>
               ))}
             </div>
-          </div>
+          </ProfileRow>
 
-          <div className="profile-story-block" id="my-approach">
-            <h2 className="profile-section-heading">
-              My{" "}
-              <em>Approach</em>
-            </h2>
-            <p className="profile-story-text">
-              <strong>Transformation begins with understanding what is happening within.</strong>
-            </p>
-            <p className="profile-story-text mb-2">My approach combines:</p>
-            <ul className="profile-approach-list">
+          <ProfileRow id="my-approach" title="My Approach">
+            <p className="pp-lead">Transformation begins with understanding what is happening within.</p>
+            <p>My approach combines:</p>
+            <ul className="pp-list">
               {APPROACH.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <p className="profile-story-text">
+            <p>
               I help people identify their blocks, recognise their potential and develop the inner resources to create lasting change.
             </p>
-          </div>
+          </ProfileRow>
 
-          <div className="profile-story-block profile-details-group" id="more-details">
+          <ProfileRow id="more-details" title="In Detail">
             {DETAILS.map((section) => (
-              <details className="profile-details" key={section.title}>
-                <summary className="profile-details-summary">
-                  <span>{section.title}</span>
-                  <i className="bi bi-chevron-down profile-details-icon" aria-hidden="true"></i>
-                </summary>
-                <ul className="profile-details-list">
-                  {section.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </details>
+              <ProfileDisclosure key={section.title} title={section.title} items={section.items} />
             ))}
-          </div>
-
-          <div className="profile-clarity-section mb-4" id="lets-work-together">
-            <h2 className="profile-section-heading">
-              Let’s Work{" "}
-              <em>Together</em>
-            </h2>
-            <p className="profile-clarity-desc">
-              Whether you are looking for personal transformation, leadership development or organisational training, let’s explore how we can work together.
-            </p>
-            <div className="profile-clarity-actions">
-              <a
-                href={DISCOVERY_CALL_URL}
-                className="Btn-Container Btn-Profile-Primary"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Book a discovery call on WhatsApp"
-              >
-                <span className="text">Book a Discovery Call</span>
-                <span className="icon-Container">
-                  <svg
-                    className="btn-arrow-svg"
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
-                </span>
-              </a>
-              {" "}
-              <a
-                href={CORPORATE_TRAINING_URL}
-                className="Btn-Container Btn-Profile-Secondary"
-                title="Email a corporate training enquiry"
-              >
-                <span className="text">Explore Corporate Training</span>
-                <span className="icon-Container">
-                  <svg
-                    className="btn-arrow-svg"
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
-                </span>
-              </a>
-            </div>
-          </div>
+          </ProfileRow>
         </div>
       </div>
-    </section>
+
+      <ProfileClosing
+        title="Let's Work Together"
+        text="Whether you are looking for personal transformation, leadership development or organisational training, let's explore how we can work together."
+        actions={<Actions trainingLabel="Explore Corporate Training" />}
+      />
+    </article>
   );
 }

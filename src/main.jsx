@@ -37,6 +37,7 @@ import '@/styles/galleryimages.css';
 import '@/styles/faq.css';
 import '@/styles/contact.css';
 import '@/styles/profile.css';
+import '@/styles/profile-pro.css';
 import '@/styles/storiesbanner.css';
 import '@/styles/footer.css';
 import '@/styles/extracted-inline.css';

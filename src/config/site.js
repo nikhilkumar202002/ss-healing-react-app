@@ -121,9 +121,9 @@ export const PAGES = {
   sravanti: {
     paths: ['/sravanti'],
     title:
-      'Sravanti – Energy Healing Practitioner, Inner Transformation Coach & Therapeutic Yoga Teacher | SS Healing Rays',
+      'Sravanti – Energy Healing Practitioner, Inner Transformation Guide & Certified Therapeutic Yoga Teacher | SS Healing Rays',
     description:
-      'Awaken your inner balance with Sravanti through integrated Energy Healing, Emotional Well-being, Meditation, and Therapeutic Yoga at SS Healing Rays.',
+      'Integrating Energy, Emotional Well-being & Yoga for Holistic Growth. Personalised sessions with Sravanti in Reiki, EFT, Crystal Therapy, Meditation and Therapeutic Yoga.',
     currentPage: 'about',
     ctaText: 'Enquire Now',
     ctaUrl: '#enquiryModal',
@@ -131,9 +131,9 @@ export const PAGES = {
   sreeparvathy: {
     paths: ['/sreeparvathy'],
     title:
-      'Sreeparvathy C M – Trauma-Informed Wellness Coach, Emotional Wellness Practitioner & Educator | SS Healing Rays',
+      'Sreeparvathy C M – Transformational Coach, Emotional Intelligence Coach & Corporate Trainer | SS Healing Rays',
     description:
-      'Emotional Wellness. Human Growth. Lasting Transformation. Helping individuals and organisations build emotional resilience, self-awareness and well-being.',
+      'Building Self-Awareness. Strengthening People. Transforming Potential. Transformational coaching, emotional intelligence and corporate training for individuals and organisations.',
     currentPage: 'about',
     ctaText: 'Enquire Now',
     ctaUrl: '#enquiryModal',
