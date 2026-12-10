@@ -334,7 +334,7 @@ export default function WorkshopCards() {
               <div className="service-item-media">
                 <img
                   src="/assets/workshop/Language-of-Crystals.jpeg"
-                  alt="Language of Crystals – Introductory Workshop at SS Healing Rays"
+                  alt="Language of Crystals Workshop at SS Healing Rays"
                   loading="lazy"
                 />
               </div>
@@ -343,7 +343,7 @@ export default function WorkshopCards() {
                 <h3 className="service-item-title">Language of Crystals</h3>
                 <div className="service-item-desc">
                   <p>
-                    An introductory and educational workshop exploring crystals, their traditional associations, ways to understand and care for them, and common myths and beliefs. Suitable for crystal enthusiasts and beginners, the workshop helps participants build a more mindful relationship with their crystals and understand how to choose and use them according to their personal intentions.
+                    An educational introductory workshop exploring crystals, their traditional associations, ways to understand and care for them, and common myths and beliefs. Suitable for crystal enthusiasts and beginners, the workshop helps participants build a more mindful relationship with their crystals and understand how to choose and use them according to their personal intentions.
                   </p>
                 </div>
                 <div className="service-item-actions workshop-item-actions">
@@ -353,7 +353,7 @@ export default function WorkshopCards() {
                     data-bs-toggle="modal"
                     data-bs-target="#enquiryModal"
                     data-service-slug="language-of-crystals-workshop"
-                    aria-label="Enquire about Language of Crystals – Introductory Workshop"
+                    aria-label="Enquire about Language of Crystals Workshop"
                   >
                     <span className="text">Enquire Now</span>
                     <span className="icon-Container">

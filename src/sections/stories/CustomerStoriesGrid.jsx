@@ -1,7 +1,10 @@
 import { Link } from 'react-router-dom';
 
-// The 10 client messages shown in the phone slider (long, full-screen chats).
+// The client messages shown in the phone slider (long, full-screen chats).
+// Featured first: Sharad's story (testimonial-2 is the opening, testimonial-1 continues it).
 const TOP_MESSAGE_SCREENSHOTS = [
+  '/assets/testimonials/testimonial-2.jpeg',
+  '/assets/testimonials/testimonial-1.jpeg',
   '/assets/testimonials/IMG-20260726-WA0020.jpg',
   '/assets/testimonials/IMG-20260726-WA0047.jpg',
   '/assets/testimonials/IMG-20260726-WA0058.jpg',
@@ -13,6 +16,10 @@ const TOP_MESSAGE_SCREENSHOTS = [
   '/assets/testimonials/Screenshot_20260725_000349_WhatsApp.jpg',
   '/assets/testimonials/Screenshot_20261004_083149_WhatsApp.jpg',
 ];
+
+// Instagram story highlight with client testimonials.
+const INSTAGRAM_TESTIMONIALS_URL =
+  'https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTA1ODM1NTcxMDA0NTc1?story_media_id=3937086287232302053_58719311430&lqvp=MWQ0YjBqdHl5MzVobQ==';
 
 export default function CustomerStoriesGrid() {
   return (
@@ -1181,6 +1188,55 @@ export default function CustomerStoriesGrid() {
               <span className="cs-phone-notch"></span>
             </div>
           </div>
+        </div>
+        <div className="cs-block" id="instagramStories">
+          <div className="cs-block-head">
+            <p className="cs-block-pretitle">
+              <i className="bi bi-instagram"></i>
+              {" "}Instagram Testimonials
+            </p>
+            <h3 className="cs-block-title">
+              Shared on{" "}
+              <em>Instagram</em>
+            </h3>
+          </div>
+          <a
+            href={INSTAGRAM_TESTIMONIALS_URL}
+            className="cs-insta-card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View client testimonials on Instagram (opens in a new tab)"
+          >
+            <div className="cs-insta-icon" aria-hidden="true">
+              <i className="bi bi-instagram"></i>
+            </div>
+            <div className="cs-insta-body">
+              <h4 className="cs-insta-title">More stories from our community</h4>
+              <p className="cs-insta-desc">
+                See more heartfelt testimonials from our clients, saved in our Instagram story highlights.
+              </p>
+            </div>
+            <span className="Btn-Container Btn-Profile-Primary cs-insta-btn">
+              <span className="text">View on Instagram</span>
+              <span className="icon-Container">
+                <svg
+                  className="btn-arrow-svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </span>
+            </span>
+          </a>
         </div>
         <div className="stories-bottom-cta">
           <h3 className="stories-bottom-cta-heading">

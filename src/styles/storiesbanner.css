@@ -868,3 +868,73 @@
     .cs-block-head--split { align-items: flex-start; }
     .cs-slider-btn { width: 40px; height: 40px; }
 }
+
+/* Instagram testimonials */
+.cs-insta-card {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 1.75rem 2rem;
+    border-radius: 24px;
+    background: #fff;
+    border: 1px solid rgba(186, 67, 108, 0.18);
+    box-shadow: 0 12px 32px rgba(17, 17, 51, 0.06);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cs-insta-card:hover,
+.cs-insta-card:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(17, 17, 51, 0.1);
+    color: inherit;
+}
+
+.cs-insta-icon {
+    flex-shrink: 0;
+    width: 72px;
+    height: 72px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    font-size: 2.1rem;
+    color: #fff;
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+
+.cs-insta-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.cs-insta-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--heading-color, #111133);
+    margin: 0 0 0.35rem;
+}
+
+.cs-insta-desc {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+}
+
+.cs-insta-btn {
+    flex-shrink: 0;
+}
+
+@media (max-width: 767.98px) {
+    .cs-insta-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.1rem;
+        padding: 1.75rem 1.25rem;
+    }
+}
