@@ -1,15 +1,95 @@
 import { Link } from 'react-router-dom';
 
+const DISCOVERY_CALL_URL =
+  'https://wa.me/919000606792?text=Hi%20Sreeparvathy%2C%20I%20would%20like%20to%20book%20a%20discovery%20call.';
+const CORPORATE_TRAINING_URL =
+  'mailto:sreeparvathy.coach@gmail.com?subject=Corporate%20Training%20Enquiry%20-%20Sreeparvathy%20C%20M';
+
+const EXPERTISE = [
+  {
+    num: '01',
+    title: 'Transformational & Mindset Coaching',
+    text: 'Helping individuals recognise what holds them back, reconnect with their strengths and move towards greater clarity, confidence and personal freedom.',
+  },
+  {
+    num: '02',
+    title: 'Emotional Intelligence & Professional Development',
+    text: 'Developing self-awareness, emotional self-management, empathy and relationship management to strengthen personal effectiveness and professional relationships.',
+  },
+  {
+    num: '03',
+    title: 'Corporate Training & Leadership Development',
+    text: 'Experiential learning programmes for organisations focusing on emotional intelligence, communication, resilience, team effectiveness, conflict management and leadership development.',
+  },
+  {
+    num: '04',
+    title: "Women's Leadership & Growth",
+    text: 'Supporting women to navigate the complexities of leadership, overcome the invisible weight of expectations and self-doubt, and lead with confidence, clarity and authenticity. Helping women rise professionally without losing themselves in the process.',
+  },
+];
+
+const APPROACH = [
+  'Coaching and reflective inquiry',
+  'Emotional intelligence frameworks',
+  'Trauma-informed understanding',
+  'Mindset and behavioural practices',
+  'Holistic wellness techniques',
+];
+
+const DETAILS = [
+  {
+    title: 'Coaching Approach',
+    items: [
+      'Understanding the individual’s present situation, challenges and goals.',
+      'Identifying emotional patterns, limiting beliefs and areas where the person feels stuck.',
+      'Building self-awareness and recognising existing strengths and untapped potential.',
+      'Developing practical strategies, personal agency and the confidence to take purposeful action.',
+      'Supporting sustainable change so clients can move forward with greater independence, clarity and freedom.',
+    ],
+  },
+  {
+    title: 'Training & Leadership Expertise',
+    items: [
+      'Emotional intelligence: self-awareness, emotional self-management, empathy and relationship management.',
+      'Leadership development and leadership presence.',
+      "Women's leadership: navigating expectations, visibility, confidence and the often-unseen emotional load of leadership.",
+      'Communication, interpersonal effectiveness and workplace relationships.',
+      'Resilience, stress management and workplace well-being.',
+      'Team effectiveness, collaboration and conflict management.',
+    ],
+  },
+  {
+    title: 'Holistic Toolkit',
+    items: [
+      'Trauma-informed coaching practices.',
+      'Emotional Freedom Techniques (EFT).',
+      'Reiki and energy-based wellness practices.',
+      'Breathwork, meditation and relaxation practices.',
+      'Mind-body awareness and other holistic well-being techniques.',
+    ],
+  },
+  {
+    title: 'Experience & Credentials',
+    items: [
+      '15+ years of experience in education, training and mentoring.',
+      'Certified training and coaching credentials.',
+      'Emotional Intelligence training and certification.',
+      'Experience in trauma-informed coaching and emotional wellness.',
+      'Training and practice across holistic wellness and healing modalities.',
+    ],
+  },
+];
+
 export default function SreeparvathyProfile() {
   return (
     <section
-      className="profile-section position-relative"
+      className="profile-section profile-section--simple position-relative"
       id="sreeparvathyProfile"
       aria-label="Sreeparvathy C M Personal Profile Details"
     >
       <div className="container">
-        <div className="row g-4 g-xl-5 align-items-start">
-          <div className="col-12 col-lg-7 col-xl-7 profile-content-scroll-col">
+        <div className="row g-4 g-xl-5 align-items-center profile-intro-row">
+          <div className="col-12 col-lg-7">
             <nav className="profile-breadcrumb mb-3" aria-label="Breadcrumb">
               <ol className="breadcrumb mb-0">
                 <li className="breadcrumb-item">
@@ -22,31 +102,35 @@ export default function SreeparvathyProfile() {
               </ol>
             </nav>
             <div className="profile-pretitle-badge">
-              <i className="bi bi-flower1" aria-hidden="true"></i>
-              {" "}
               <span>Sreeparvathy C M</span>
             </div>
             <span className="profile-title-tagline d-block">
-              Trauma-Informed Wellness Coach • Emotional Wellness Practitioner • Educator &amp; Mentor
+              Transformational Coach • Emotional Intelligence Coach • Corporate Trainer
             </span>
             <h1 className="profile-hero-title">
-              <span className="d-block">Emotional Wellness. Human Growth.</span>
-              {" "}
-              <span className="d-block">
-                <em>Lasting Transformation.</em>
-              </span>
+              Building Self-Awareness. Strengthening People.{" "}
+              <em>Transforming Potential.</em>
             </h1>
-            <p className="profile-lead-sub">
-              Helping individuals and organisations build emotional resilience, self-awareness and well-being through trauma-informed coaching, emotional wellness and experiential learning.
-            </p>
+            <div className="profile-lead-sub">
+              <p className="mb-3">
+                I work with individuals, professionals and organisations to unlock human potential through transformational coaching, emotional intelligence and experiential learning.
+              </p>
+              <p className="mb-3">
+                My work focuses on helping people understand themselves, manage their emotions, recognise limiting patterns and develop the confidence and clarity to move forward.
+              </p>
+              <p className="mb-0">
+                Drawing from coaching, emotional intelligence, trauma-informed practices and holistic wellness, I bring together diverse disciplines to create meaningful and sustainable transformation.
+              </p>
+            </div>
             <div className="profile-hero-actions">
               <a
-                href="https://wa.me/919000606792?text=Hi%20Sreeparvathy%2C%20I%20would%20like%20to%20book%20a%20coaching%20consultation."
+                href={DISCOVERY_CALL_URL}
                 className="Btn-Container Btn-Profile-Primary"
                 target="_blank"
                 rel="noopener noreferrer"
+                title="Book a discovery call on WhatsApp"
               >
-                <span className="text">Book a Coaching Consultation</span>
+                <span className="text">Book a Discovery Call</span>
                 <span className="icon-Container">
                   <svg
                     className="btn-arrow-svg"
@@ -67,11 +151,11 @@ export default function SreeparvathyProfile() {
               </a>
               {" "}
               <a
-                href="mailto:sreeparvathy.coach@gmail.com?subject=Training%20Needs%20Discussion%20-%20Sreeparvathy%20C%20M"
+                href={CORPORATE_TRAINING_URL}
                 className="Btn-Container Btn-Profile-Secondary"
-                title="Email for Organisational Training Discussion"
+                title="Email a corporate training enquiry"
               >
-                <span className="text">Schedule Training Discussion</span>
+                <span className="text">Corporate Training Enquiry</span>
                 <span className="icon-Container">
                   <svg
                     className="btn-arrow-svg"
@@ -89,537 +173,136 @@ export default function SreeparvathyProfile() {
                     <polyline points="7 7 17 7 17 17"></polyline>
                   </svg>
                 </span>
-              </a>
-              {" "}
-              <button
-                type="button"
-                className="Btn-Container Btn-Profile-Secondary"
-                data-bs-toggle="modal"
-                data-bs-target="#enquiryModal"
-                data-founder="sreeparvathy"
-              >
-                <span className="text">Connect With Me</span>
-                <span className="icon-Container">
-                  <svg
-                    className="btn-arrow-svg"
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
-                </span>
-              </button>
-            </div>
-            <div className="profile-pillars-section mb-5" id="areas-of-expertise">
-              <div className="profile-pillars-header mb-4">
-                <div className="profile-pillars-badge">
-                  <i className="bi bi-compass"></i>
-                  {" "}
-                  <span>Core Domains</span>
-                </div>
-                <h2 className="profile-section-heading mb-0">
-                  Areas of{" "}
-                  <em>Expertise</em>
-                </h2>
-              </div>
-              <div className="profile-pillars-grid">
-                <div className="profile-pillar-card">
-                  <div className="profile-pillar-content">
-                    <div className="profile-pillar-header-row">
-                      <h4>01 • Trauma-Informed Coaching</h4>
-                      <span className="profile-pillar-badge-num">Coaching</span>
-                    </div>
-                    <p>
-                      Understand emotional patterns, release limiting beliefs and build inner resilience. A gentle, safe and attuned holding space honoring nervous system safety and lasting sovereignty.
-                    </p>
-                  </div>
-                </div>
-                <div className="profile-pillar-card">
-                  <div className="profile-pillar-content">
-                    <div className="profile-pillar-header-row">
-                      <h4>02 • Emotional Wellness &amp; EFT</h4>
-                      <span className="profile-pillar-badge-num">Somatic EFT</span>
-                    </div>
-                    <p>
-                      Develop emotional awareness, manage stress and cultivate inner balance through gentle meridian tapping combined with mindful cognitive reframing.
-                    </p>
-                  </div>
-                </div>
-                <div className="profile-pillar-card">
-                  <div className="profile-pillar-content">
-                    <div className="profile-pillar-header-row">
-                      <h4>03 • Reiki &amp; Energy Healing</h4>
-                      <span className="profile-pillar-badge-num">Energy Healing</span>
-                    </div>
-                    <p>
-                      Usui Reiki, Karuna Reiki and holistic energy practices for personal well-being, auric rejuvenation and grounded subtle peace.
-                    </p>
-                  </div>
-                </div>
-                <div className="profile-pillar-card">
-                  <div className="profile-pillar-content">
-                    <div className="profile-pillar-header-row">
-                      <h4>04 • Emotional Intelligence &amp; Workplace Well-being</h4>
-                      <span className="profile-pillar-badge-num">Workplace</span>
-                    </div>
-                    <p>
-                      Bringing emotional awareness, resilience and healthier human connections into professional environments, team dynamics and leadership development.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="profile-story-block" id="about-sreeparvathy">
-              <h2 className="profile-section-heading">
-                Understanding People.{" "}
-                <em>Enabling Growth.</em>
-              </h2>
-              <p className="profile-story-text">
-                With over 13 years of experience in education and mentoring, Sreeparvathy brings together human understanding, emotional wellness and holistic practices to support meaningful personal and professional growth.
-              </p>
-              <div className="profile-quote-callout">
-                <p>
-                  “Her approach combines trauma-informed coaching, EFT, Reiki and experiential learning, helping individuals and organisations navigate emotional demands with greater awareness and resilience.”
-                </p>
-              </div>
-            </div>
-            <div className="profile-story-block" id="audience-pathways">
-              <h2 className="profile-section-heading">
-                Supporting{" "}
-                <em>Individuals &amp; Organisations</em>
-              </h2>
-              <div className="profile-pathways-grid">
-                <div className="profile-pathway-card">
-                  <div>
-                    <span className="profile-pathway-badge">
-                      <i className="bi bi-person"></i>
-                      {" "}Personal Path
-                    </span>
-                    <h4 className="profile-pathway-title">For Individuals</h4>
-                    <p className="profile-pathway-desc">
-                      Personalised support for emotional wellness, self-awareness and healing. Compassionate 1-on-1 coaching designed around your personal emotional triggers and nervous system recovery.
-                    </p>
-                  </div>
-                </div>
-                <div className="profile-pathway-card">
-                  <div>
-                    <span className="profile-pathway-badge">
-                      <i className="bi bi-building"></i>
-                      {" "}Institutional Path
-                    </span>
-                    <h4 className="profile-pathway-title">For Organisations &amp; Institutions</h4>
-                    <p className="profile-pathway-desc">
-                      Experiential learning and wellness engagements focused on emotional intelligence, resilience and workplace well-being to strengthen teams, educators and professionals.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="profile-testimonials-stream mb-5" id="testimonials">
-              <div className="profile-testimonials-header">
-                <div>
-                  <h3 className="profile-section-heading mb-0">
-                    Stories of Growth &amp;{" "}
-                    <em>Transformation</em>
-                  </h3>
-                </div>
-              </div>
-              <div className="profile-testimonials-track-wrapper">
-                <div className="profile-testimonials-marquee">
-                  <article className="profile-testi-card">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “Working with Sreeparvathy changed how I respond to stress completely. For years I was living in constant fight-or-flight. Her trauma-informed holding space and EFT tapping gave me my peace back.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Ananya Sharma</span>
-                      {" "}
-                      <span className="profile-testi-tag">Stress Relief</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “The clarity call was the turning point for my burnout. Sreeparvathy listened without judgment and guided me through gentle tapping that dissolved knots of grief talk therapy never reached.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Pooja Krishnan</span>
-                      {" "}
-                      <span className="profile-testi-tag">Burnout Recovery</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “Every session with Sreeparvathy feels like stepping into an oasis. She helped me unburden emotional baggage from childhood and set firm, loving boundaries without guilt.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Meera Nambiar</span>
-                      {" "}
-                      <span className="profile-testi-tag">Emotional Freedom</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “As a healthcare professional, my nervous system was chronically overloaded. Sreeparvathy's blend of Reiki and somatic EFT brought profound stillness back into my daily routine.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Dr. Shalini Varma</span>
-                      {" "}
-                      <span className="profile-testi-tag">Nervous System</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “I used to experience daily panic surges. Her 1-on-1 coaching gave me practical daily grounding tools that restored my confidence and inner sovereignty.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Divya Menon</span>
-                      {" "}
-                      <span className="profile-testi-tag">Anxiety Healing</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “Sreeparvathy holds space with unmatched compassion. If you are struggling with overwhelm, her coaching is the greatest gift of healing you can give yourself.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Ritika Sengupta</span>
-                      {" "}
-                      <span className="profile-testi-tag">Inner Sovereignty</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card" aria-hidden="true">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “Working with Sreeparvathy changed how I respond to stress completely. For years I was living in constant fight-or-flight. Her trauma-informed holding space and EFT tapping gave me my peace back.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Ananya Sharma</span>
-                      {" "}
-                      <span className="profile-testi-tag">Stress Relief</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card" aria-hidden="true">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “The clarity call was the turning point for my burnout. Sreeparvathy listened without judgment and guided me through gentle tapping that dissolved knots of grief talk therapy never reached.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Pooja Krishnan</span>
-                      {" "}
-                      <span className="profile-testi-tag">Burnout Recovery</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card" aria-hidden="true">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “Every session with Sreeparvathy feels like stepping into an oasis. She helped me unburden emotional baggage from childhood and set firm, loving boundaries without guilt.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Meera Nambiar</span>
-                      {" "}
-                      <span className="profile-testi-tag">Emotional Freedom</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card" aria-hidden="true">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “As a healthcare professional, my nervous system was chronically overloaded. Sreeparvathy's blend of Reiki and somatic EFT brought profound stillness back into my daily routine.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Dr. Shalini Varma</span>
-                      {" "}
-                      <span className="profile-testi-tag">Nervous System</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card" aria-hidden="true">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “I used to experience daily panic surges. Her 1-on-1 coaching gave me practical daily grounding tools that restored my confidence and inner sovereignty.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Divya Menon</span>
-                      {" "}
-                      <span className="profile-testi-tag">Anxiety Healing</span>
-                    </div>
-                  </article>
-                  <article className="profile-testi-card" aria-hidden="true">
-                    <div className="profile-testi-stars">★★★★★</div>
-                    <p className="profile-testi-quote">
-                      “Sreeparvathy holds space with unmatched compassion. If you are struggling with overwhelm, her coaching is the greatest gift of healing you can give yourself.”
-                    </p>
-                    <div className="profile-testi-footer">
-                      <span className="profile-testi-name">Ritika Sengupta</span>
-                      {" "}
-                      <span className="profile-testi-tag">Inner Sovereignty</span>
-                    </div>
-                  </article>
-                </div>
-              </div>
-              <div className="profile-training-highlights-section" id="training-highlights">
-                <h4 className="profile-section-heading mb-2">
-                  Training &amp; Facilitation{" "}
-                  <em>Highlights</em>
-                </h4>
-                <p className="profile-story-text mb-3">
-                  Editorial summaries of institutional and corporate engagements led by Sreeparvathy C M:
-                </p>
-                <div className="profile-highlights-grid">
-                  <div className="profile-highlight-card">
-                    <h5 className="profile-highlight-title">Workplace Productivity &amp; Well-being</h5>
-                    <span className="profile-highlight-org">
-                      <i className="bi bi-briefcase"></i>
-                      {" "}GQ Engagement
-                    </span>
-                    <p className="profile-highlight-desc">
-                      A corporate session exploring how employee well-being can support focus, energy and productivity.
-                    </p>
-                  </div>
-                  <div className="profile-highlight-card">
-                    <h5 className="profile-highlight-title">Freshers’ Orientation</h5>
-                    <span className="profile-highlight-org">
-                      <i className="bi bi-mortarboard"></i>
-                      {" "}Engineering College, Palakkad, Kerala
-                    </span>
-                    <p className="profile-highlight-desc">
-                      A practical session for incoming students. Participants described the content as insightful and helpful, highlighting perspectives they had not previously considered.
-                    </p>
-                  </div>
-                  <div className="profile-highlight-card">
-                    <h5 className="profile-highlight-title">Emotional Intelligence</h5>
-                    <span className="profile-highlight-org">
-                      <i className="bi bi-people"></i>
-                      {" "}Trainers’ Development Session
-                    </span>
-                    <p className="profile-highlight-desc">
-                      An engaging learning session for a group of trainers, focused on building awareness and applying emotional intelligence in training and professional interactions.
-                    </p>
-                  </div>
-                  <div className="profile-highlight-card">
-                    <h5 className="profile-highlight-title">Mindset Mastery</h5>
-                    <span className="profile-highlight-org">
-                      <i className="bi bi-lightbulb"></i>
-                      {" "}Trainers’ Development Session
-                    </span>
-                    <p className="profile-highlight-desc">
-                      A session for trainers exploring mindset, self-awareness and the role of empowering perspectives in personal and professional growth.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="profile-clarity-section mb-4" id="lets-work-together">
-              <h2 className="profile-section-heading">
-                Let’s Work{" "}
-                <em>Together</em>
-              </h2>
-              <p className="profile-clarity-desc">
-                Whether you are seeking personal emotional wellness support or looking to strengthen the capabilities and well-being of your people, let’s explore how we can work together.
-              </p>
-              <div className="profile-clarity-actions">
-                <a
-                  href="https://wa.me/919000606792?text=Hi%20Sreeparvathy%2C%20I%20would%20like%20to%20book%20a%20coaching%20consultation."
-                  className="Btn-Container Btn-Profile-Primary"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span className="text">Book a Coaching Consultation</span>
-                  <span className="icon-Container">
-                    <svg
-                      className="btn-arrow-svg"
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="7" y1="17" x2="17" y2="7"></line>
-                      <polyline points="7 7 17 7 17 17"></polyline>
-                    </svg>
-                  </span>
-                </a>
-                {" "}
-                <a
-                  href="mailto:sreeparvathy.coach@gmail.com?subject=Training%20Needs%20Discussion%20-%20Sreeparvathy%20C%20M"
-                  className="Btn-Container Btn-Profile-Secondary"
-                  title="Email for Organisational Training Discussion"
-                >
-                  <span className="text">Schedule Training Discussion</span>
-                  <span className="icon-Container">
-                    <svg
-                      className="btn-arrow-svg"
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="7" y1="17" x2="17" y2="7"></line>
-                      <polyline points="7 7 17 7 17 17"></polyline>
-                    </svg>
-                  </span>
-                </a>
-              </div>
-            </div>
-            <div className="profile-linkedin-callout">
-              <div className="profile-linkedin-text-wrap">
-                <i className="bi bi-linkedin profile-linkedin-icon"></i>
-                <p className="profile-linkedin-note">
-                  For my detailed professional background, experience and credentials, connect with me on LinkedIn.
-                </p>
-              </div>
-              <a
-                href="https://www.linkedin.com/in/sreeparvathy-c-m/"
-                className="profile-linkedin-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>View LinkedIn Profile</span>
-                {" "}
-                <i className="bi bi-arrow-right"></i>
               </a>
             </div>
           </div>
-          <div className="col-12 col-lg-5 col-xl-5 profile-media-sticky-col">
-            <div className="profile-sticky-media-wrap">
-              <div className="profile-portrait-card">
-                <div className="profile-portrait-frame">
-                  <img
-                    src="/assets/images/profile/sreeparvathi.jpg"
-                    alt={"Sreeparvathy C M – Trauma-Informed Wellness Coach & Educator"}
-                    className="profile-portrait-img"
-                  />
-                </div>
+          <div className="col-12 col-lg-5">
+            <div className="profile-portrait-card">
+              <div className="profile-portrait-frame">
+                <img
+                  src="/assets/images/profile/sreeparvathi.jpg"
+                  alt="Sreeparvathy C M – Transformational Coach, Emotional Intelligence Coach and Corporate Trainer"
+                  className="profile-portrait-img"
+                />
               </div>
-              <div className="profile-sticky-actions-card">
-                <h4 className="profile-sticky-contact-title mt-0">Sreeparvathy C M</h4>
-                <p className="profile-sticky-contact-desc mb-2">
-                  Trauma-Informed Wellness Coach • Emotional Wellness Practitioner • Educator &amp; Mentor
-                </p>
-                <ul className="profile-sticky-meta-list">
-                  <li className="profile-sticky-meta-item">
-                    <i className="bi bi-whatsapp"></i>
-                    {" "}
-                    <a
-                      href="https://wa.me/919000606792?text=Hi%20Sreeparvathy%2C%20I%20would%20like%20to%20book%20a%20coaching%20consultation."
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <strong>+91 90006 06792</strong>
-                    </a>
-                  </li>
-                  <li className="profile-sticky-meta-item">
-                    <i className="bi bi-envelope"></i>
-                    {" "}
-                    <a href="mailto:sreeparvathy.coach@gmail.com">sreeparvathy.coach@gmail.com</a>
-                  </li>
-                  <li className="profile-sticky-meta-item">
-                    <i className="bi bi-linkedin"></i>
-                    {" "}
-                    <a
-                      href="https://www.linkedin.com/in/sreeparvathy-c-m/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Connect on LinkedIn
-                    </a>
-                  </li>
-                  <li className="profile-sticky-meta-item">
-                    <i className="bi bi-instagram"></i>
-                    {" "}
-                    <a
-                      href="https://www.instagram.com/heal_sreeparvathy/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      @heal_sreeparvathy
-                    </a>
-                  </li>
-                  <li className="profile-sticky-meta-item">
-                    <i className="bi bi-globe"></i>
-                    {" "}
-                    <span>Online Worldwide | In-person / Onsite</span>
-                  </li>
-                  <li className="profile-sticky-meta-item">
-                    <i className="bi bi-mortarboard"></i>
-                    {" "}
-                    <span>13+ Years in Education &amp; Mentoring</span>
-                  </li>
+            </div>
+          </div>
+        </div>
+
+        <div className="profile-simple-body">
+          <div className="profile-story-block" id="areas-of-expertise">
+            <h2 className="profile-section-heading">
+              Areas of{" "}
+              <em>Expertise</em>
+            </h2>
+            <div className="profile-expertise-list">
+              {EXPERTISE.map((area) => (
+                <div className="profile-expertise-item" key={area.num}>
+                  <span className="profile-expertise-num">{area.num}</span>
+                  <div>
+                    <h3 className="profile-expertise-title">{area.title}</h3>
+                    <p className="profile-expertise-text">{area.text}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="profile-story-block" id="my-approach">
+            <h2 className="profile-section-heading">
+              My{" "}
+              <em>Approach</em>
+            </h2>
+            <p className="profile-story-text">
+              <strong>Transformation begins with understanding what is happening within.</strong>
+            </p>
+            <p className="profile-story-text mb-2">My approach combines:</p>
+            <ul className="profile-approach-list">
+              {APPROACH.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p className="profile-story-text">
+              I help people identify their blocks, recognise their potential and develop the inner resources to create lasting change.
+            </p>
+          </div>
+
+          <div className="profile-story-block profile-details-group" id="more-details">
+            {DETAILS.map((section) => (
+              <details className="profile-details" key={section.title}>
+                <summary className="profile-details-summary">
+                  <span>{section.title}</span>
+                  <i className="bi bi-chevron-down profile-details-icon" aria-hidden="true"></i>
+                </summary>
+                <ul className="profile-details-list">
+                  {section.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
                 </ul>
-                <div className="profile-sticky-btn-group profile-sticky-btn-row d-flex flex-row align-items-center gap-2 mt-3">
-                  <a
-                    href="https://wa.me/919000606792?text=Hi%20Sreeparvathy%2C%20I%20would%20like%20to%20book%20a%20coaching%20consultation."
-                    className="Btn-Container Btn-Profile-Sticky-WA"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title="Book a Coaching Consultation"
+              </details>
+            ))}
+          </div>
+
+          <div className="profile-clarity-section mb-4" id="lets-work-together">
+            <h2 className="profile-section-heading">
+              Let’s Work{" "}
+              <em>Together</em>
+            </h2>
+            <p className="profile-clarity-desc">
+              Whether you are looking for personal transformation, leadership development or organisational training, let’s explore how we can work together.
+            </p>
+            <div className="profile-clarity-actions">
+              <a
+                href={DISCOVERY_CALL_URL}
+                className="Btn-Container Btn-Profile-Primary"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Book a discovery call on WhatsApp"
+              >
+                <span className="text">Book a Discovery Call</span>
+                <span className="icon-Container">
+                  <svg
+                    className="btn-arrow-svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
                   >
-                    <span className="text">Book Consultation</span>
-                    <span className="icon-Container">
-                      <svg
-                        className="btn-arrow-svg"
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2.6"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        aria-hidden="true"
-                      >
-                        <line x1="7" y1="17" x2="17" y2="7"></line>
-                        <polyline points="7 7 17 7 17 17"></polyline>
-                      </svg>
-                    </span>
-                  </a>
-                  {" "}
-                  <a
-                    href="mailto:sreeparvathy.coach@gmail.com?subject=Training%20Needs%20Discussion%20-%20Sreeparvathy%20C%20M"
-                    className="Btn-Container Btn-Profile-Sticky-Enquire"
-                    title="Schedule a Training Needs Discussion"
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </span>
+              </a>
+              {" "}
+              <a
+                href={CORPORATE_TRAINING_URL}
+                className="Btn-Container Btn-Profile-Secondary"
+                title="Email a corporate training enquiry"
+              >
+                <span className="text">Explore Corporate Training</span>
+                <span className="icon-Container">
+                  <svg
+                    className="btn-arrow-svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
                   >
-                    <span className="text">Training Enquiry</span>
-                    <span className="icon-Container">
-                      <svg
-                        className="btn-arrow-svg"
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2.6"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        aria-hidden="true"
-                      >
-                        <line x1="7" y1="17" x2="17" y2="7"></line>
-                        <polyline points="7 7 17 7 17 17"></polyline>
-                      </svg>
-                    </span>
-                  </a>
-                </div>
-              </div>
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </span>
+              </a>
             </div>
           </div>
         </div>
