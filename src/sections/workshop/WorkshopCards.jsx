@@ -328,22 +328,22 @@ export default function WorkshopCards() {
           </div>
           <div
             className="col-12 col-md-6 col-lg-4 d-flex align-items-stretch mb-4"
-            id="workshop-language-of-crystals-webinar"
+            id="workshop-language-of-crystals-introductory"
           >
             <article className="service-item-card workshop-item-card">
               <div className="service-item-media">
                 <img
                   src="/assets/workshop/Language-of-Crystals.jpeg"
-                  alt="Language of Crystals – Webinar Workshop at SS Healing Rays"
+                  alt="Language of Crystals – Introductory Workshop at SS Healing Rays"
                   loading="lazy"
                 />
               </div>
               <div className="service-item-body">
                 <span className="service-item-number">07.</span>
-                <h3 className="service-item-title">Language of Crystals – Webinar</h3>
+                <h3 className="service-item-title">Language of Crystals</h3>
                 <div className="service-item-desc">
                   <p>
-                    An introductory and educational webinar exploring crystals, their traditional associations, ways to understand and care for them, and common myths and beliefs. Suitable for crystal enthusiasts and beginners, the webinar helps participants build a more mindful relationship with their crystals and understand how to choose and use them according to their personal intentions.
+                    An introductory and educational workshop exploring crystals, their traditional associations, ways to understand and care for them, and common myths and beliefs. Suitable for crystal enthusiasts and beginners, the workshop helps participants build a more mindful relationship with their crystals and understand how to choose and use them according to their personal intentions.
                   </p>
                 </div>
                 <div className="service-item-actions workshop-item-actions">
@@ -353,7 +353,7 @@ export default function WorkshopCards() {
                     data-bs-toggle="modal"
                     data-bs-target="#enquiryModal"
                     data-service-slug="language-of-crystals-workshop"
-                    aria-label="Enquire about Language of Crystals – Webinar Workshop"
+                    aria-label="Enquire about Language of Crystals – Introductory Workshop"
                   >
                     <span className="text">Enquire Now</span>
                     <span className="icon-Container">
