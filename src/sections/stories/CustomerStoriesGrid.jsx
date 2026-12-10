@@ -1,20 +1,20 @@
 import { Link } from 'react-router-dom';
 
 // The client messages shown in the phone slider (long, full-screen chats).
-// Featured first: Sharad's story (testimonial-2 is the opening, testimonial-1 continues it).
+// Featured first: Sharad's story (testimonial-01 is the opening, testimonial-02 continues it).
 const TOP_MESSAGE_SCREENSHOTS = [
-  '/assets/testimonials/testimonial-2.jpeg',
-  '/assets/testimonials/testimonial-1.jpeg',
-  '/assets/testimonials/IMG-20260726-WA0020.jpg',
-  '/assets/testimonials/IMG-20260726-WA0047.jpg',
-  '/assets/testimonials/IMG-20260726-WA0058.jpg',
-  '/assets/testimonials/Screenshot_20240802_111828_WhatsApp.jpg',
-  '/assets/testimonials/Screenshot_20241116_201444_WhatsApp.jpg',
-  '/assets/testimonials/Screenshot_20251212_224722_WhatsApp.jpg',
-  '/assets/testimonials/Screenshot_20251213_093150_WhatsApp.jpg',
-  '/assets/testimonials/Screenshot_20260112_233723_WhatsApp.jpg',
-  '/assets/testimonials/Screenshot_20260725_000349_WhatsApp.jpg',
-  '/assets/testimonials/Screenshot_20261004_083149_WhatsApp.jpg',
+  '/assets/testimonials/testimonial-01.jpg',
+  '/assets/testimonials/testimonial-02.jpg',
+  '/assets/testimonials/testimonial-03.jpg',
+  '/assets/testimonials/testimonial-04.jpg',
+  '/assets/testimonials/testimonial-05.jpg',
+  '/assets/testimonials/testimonial-06.jpg',
+  '/assets/testimonials/testimonial-07.jpg',
+  '/assets/testimonials/testimonial-08.jpg',
+  '/assets/testimonials/testimonial-09.jpg',
+  '/assets/testimonials/testimonial-10.jpg',
+  '/assets/testimonials/testimonial-11.jpg',
+  '/assets/testimonials/testimonial-12.jpg',
 ];
 
 // Instagram story highlight with client testimonials.
