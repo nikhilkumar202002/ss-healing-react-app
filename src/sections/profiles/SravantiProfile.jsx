@@ -52,10 +52,10 @@ export default function SravantiProfile() {
     <article className="pp" id="sravantiProfile" aria-label="Sravanti profile">
       <ProfileHero
         name="Sravanti"
-        roles={['Energy Healing Practitioner', 'Inner Transformation Guide', 'Certified Therapeutic Yoga Teacher']}
+        roles={['Energy Healing Practitioner', 'Holistic Transformation Coach', 'Certified Therapeutic Yoga Teacher']}
         statement="Integrating Energy, Emotional Well-being & Yoga for Holistic Growth"
         image="/assets/images/profile/sravanti.jpg"
-        imageAlt="Sravanti, Energy Healing Practitioner, Inner Transformation Guide and Certified Therapeutic Yoga Teacher"
+        imageAlt="Sravanti, Energy Healing Practitioner, Holistic Transformation Coach and Certified Therapeutic Yoga Teacher"
         actions={<Actions />}
         footer={
           <ul className="pp-contact">

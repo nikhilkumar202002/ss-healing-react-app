@@ -19,7 +19,7 @@ export const NAV_ITEMS = [
     url: '/services',
     children: [
       { label: 'Healing Services', url: '/services' },
-      { label: 'Training', url: '/training' },
+      { label: 'Holistic Training', url: '/training' },
       { label: 'Holistic Transformation Program', url: '/course' },
       { label: 'Workshops', url: '/workshop' },
     ],
@@ -121,7 +121,7 @@ export const PAGES = {
   sravanti: {
     paths: ['/sravanti'],
     title:
-      'Sravanti – Energy Healing Practitioner, Inner Transformation Guide & Certified Therapeutic Yoga Teacher | SS Healing Rays',
+      'Sravanti – Energy Healing Practitioner, Holistic Transformation Coach & Certified Therapeutic Yoga Teacher | SS Healing Rays',
     description:
       'Integrating Energy, Emotional Well-being & Yoga for Holistic Growth. Personalised sessions with Sravanti in Reiki, EFT, Crystal Therapy, Meditation and Therapeutic Yoga.',
     currentPage: 'about',
